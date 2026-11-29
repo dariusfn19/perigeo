@@ -1,0 +1,307 @@
+{
+  "number": 26,
+  "week": 48,
+  "date": "2026-11-29",
+  "dateLabel": "Domingo, 29 de noviembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Zelenski se declara listo para congelar la guerra en la línea de contacto, sin reconocer anexiones, mientras Rusia y Ucrania se golpean la energía: diez civiles muertos en Ucrania, una subestación de Kyiv alcanzada y tres instalaciones petroleras rusas en llamas.",
+      "Netanyahu ofrece a Eisenkot que sea él quien estrene la jefatura de un Gobierno de unidad con rotación, y ambos se sientan hoy a negociar; en el Golfo, Irán denuncia un ataque de un dron estadounidense contra un pesquero y Pakistán envía tropas a Arabia Saudí.",
+      "España vota hoy con los sondeos dando a PP y Vox la llave de la mayoría y Tarragona —seis diputados— en la calculadora; esta noche, la Shenzhou-23 trae de vuelta al primer astronauta extranjero que ha pasado por la estación china."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Rusia, 28–29 nov",
+        "title": "Zelenski ofrece congelar el frente mientras la guerra se libra contra la energía",
+        "dek": "El presidente ucraniano acepta parar en la línea de contacto, pero no reconocer la anexión de ningún territorio; en el mismo fin de semana, ambos bandos multiplican los ataques contra refinerías, subestaciones y centrales.",
+        "body": [
+          "En una entrevista con Al Jazeera grabada en Kyiv y emitida este domingo, Volodímir Zelenski dijo que Ucrania está dispuesta a detener los combates a lo largo de «la línea de contacto», pero que nunca reconocerá formalmente la anexión rusa de los territorios ocupados: las casas, las ciudades y los pueblos ucranianos «son nuestros», aunque estén destruidos. Según el presidente, Vladímir Putin no ha mostrado ninguna voluntad de retirar sus tropas, de modo que la posición de Kyiv se resume en parar donde están y pasar a la diplomacia. Advirtió también de que, si Ucrania ofreciera tierra a cambio de paz, Putin podría intentar «ir más allá». Pidió a Washington más sanciones contra Moscú y un nuevo gran paquete de ayuda militar, y aprovechó la entrevista para tranquilizar a Libia tras el ataque ucraniano contra un buque ruso en el puerto de Bengasi: Kyiv, aseguró, respeta su soberanía y no apuntó ni contra su población ni contra sus puertos. Rusia ocupa en torno al 19 % de Ucrania, Crimea incluida, aunque su avance se ha frenado este año.",
+          "Sobre el terreno, el fin de semana ha sido de castigo mutuo a la infraestructura energética. El Ministerio de Defensa ucraniano informó el sábado de ataques contra la refinería de Novoshajtinsk, en Rostov —alcanzada por segunda vez en cinco días—, contra LPDS Samara, un gran nudo de transporte, almacenamiento y mezcla de crudo, y contra la estación de bombeo de Nurlino, en Bashkortostán. Moscú asegura haber derribado 1.246 drones ucranianos en una sola noche, una de las cifras más altas de la guerra, y el alcalde Serguéi Sobianin contó 462 aparatos dirigidos contra la región de Moscú desde el viernes por la tarde. En sentido contrario, Rusia confirmó ataques contra una subestación de Kyiv y una central térmica de su región —Vitali Klitschko avisó de posibles cortes de luz y agua— y los drones rusos mataron al menos a diez civiles, siete de ellos en una empresa de Nizhyn, en Chernígov. El viernes, el ministro de Exteriores, Andrí Sibiga, presentó una propuesta de alto el fuego en el mar Negro para proteger las exportaciones de grano; Moscú quiere incluir el transporte de petróleo, que Kyiv reserva para una tregua energética más amplia."
+        ],
+        "quote": {
+          "text": "Paremos aquí y vayamos a la diplomacia.",
+          "author": "Volodímir Zelenski · Presidente de Ucrania, en Al Jazeera"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_%2831-12-2025%29_%28cropped%29.jpg",
+          "alt": "Volodímir Zelenski, con camisa oscura, durante su mensaje de fin de año de 2025",
+          "credit": "Servicio de prensa de la Presidencia de Ucrania · Wikimedia Commons · CC BY 4.0",
+          "caption": "Zelenski, en su mensaje de Nochevieja de 2025. Casi un año después, ofrece congelar el frente sin ceder soberanía."
+        },
+        "link": {
+          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
+          "source": "Al Jazeera"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            { "value": "1.246", "label": "drones ucranianos que Rusia dice haber derribado en una noche" },
+            { "value": "462", "label": "aparatos lanzados contra la región de Moscú desde el viernes, según Sobianin" },
+            { "value": "10", "label": "civiles muertos por drones rusos en Ucrania el sábado" },
+            { "value": "≈ 19 %", "label": "del territorio ucraniano bajo ocupación rusa, Crimea incluida" }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Una tregua que todos mencionan y nadie firma",
+          "columns": [
+            { "label": "Contexto", "text": "Congelar el frente sin reconocimiento jurídico es la fórmula que Kyiv lleva semanas defendiendo, y encaja con la idea de un alto el fuego «en la línea de contacto» que circula en las conversaciones mediadas por Washington. El problema es el orden: Zelenski ya ha admitido que Rusia no aceptará una tregua sin un acuerdo marco previo, y Moscú tampoco quiere un alto el fuego energético. Mientras tanto, ambos bandos usan los ataques contra refinerías y redes eléctricas como palanca negociadora a las puertas del invierno y del quinto aniversario de la invasión." },
+            { "label": "Qué vigilar", "text": "Primero, si Rusia responde a la propuesta del mar Negro o insiste en meter el petróleo en el paquete. Segundo, el ataque masivo contra la red eléctrica ucraniana que Zelenski lleva días anunciando. Tercero, el efecto colateral de la guerra naval en el Mediterráneo: tras los reproches de Roma por el ataque en Libia, Kyiv necesita evitar que sus golpes a la flota rusa le cuesten apoyos en el sur de Europa." }
+          ],
+          "key": "La fórmula «congelar sin reconocer» es la misma lógica de no reconocimiento que el derecho internacional aplica a las anexiones por la fuerza. Si tu TFG compara regímenes normativos, es un buen paralelo: el control de facto no crea título, ni en la Tierra ni, según el artículo II del Tratado del Espacio, en la Luna."
+        },
+        {
+          "type": "analysis",
+          "title": "El Golfo, cada vez más cerca de Europa",
+          "columns": [
+            { "label": "Contexto", "text": "Irán niega estar detrás del dron que el jueves mató en Kuwait a dos técnicos italianos de una empresa europea de defensa, Antonio Saccoccio, de 65 años, y Emanuele Lo Russo, de 36, y habla de una operación de «falsa bandera» para arrastrar a los europeos a la guerra que EE.UU. e Israel iniciaron el 28 de febrero. Italia y Kuwait sostienen que el dron era iraní. En paralelo, Pakistán despidió el sábado a un contingente de tropas que reforzará las defensas de Arabia Saudí frente a los hutíes, sin precisar cifras ni duración, días después de que Islamabad, Riad y Ankara invocaran la Declaración Conjunta de La Meca, que considera un ataque contra uno como un ataque contra todos." },
+            { "label": "Qué implica", "text": "Riccardo Alcaro, del Istituto Affari Internazionali, cree que la respuesta europea seguirá siendo condenar los ataques y revisar la seguridad del personal que mantiene radares y sistemas complejos en bases del Golfo. Pero el caso expone una paradoja: Europa no participa oficialmente en la guerra y, sin embargo, sus contratistas ya son objetivo. El despliegue paquistaní, por su parte, convierte la alianza de La Meca en algo más que una declaración, aunque Pakistán y Turquía insisten en que su papel es defender el reino, no atacar Yemen." }
+          ],
+          "key": "La dependencia de técnicos europeos para mantener sistemas de defensa en terceros países es la cara terrestre de la dependencia de capacidades que estudias en órbita: quien mantiene el sistema queda expuesto al conflicto."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Israel, 28–29 nov",
+              "title": "Netanyahu ofrece a Eisenkot el primer turno de un Gobierno de unidad",
+              "text": "El primer ministro en funciones escribió en X que, ante la «gravedad del peligro existencial», renuncia al principio de que gobierne el partido más votado y acepta que Gadi Eisenkot sea primer ministro primero, con él como suplente. Eisenkot respondió que estaba dispuesto a comprobar «en 24 horas» si el Likud va en serio, y este domingo ambos se reunieron en el cuartel general del Ejército en Tel Aviv. Eisenkot, que acusa a Netanyahu de bloquear la negociación para forzar nuevas elecciones, se ha comprometido a presentar Gobierno antes del 6 de diciembre sin pedir la prórroga de 14 días. Las elecciones del 27 de octubre dejaron a Netanyahu y sus aliados con 53 escaños y a Eisenkot y sus socios previsibles, con 48.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness", "source": "Al Jazeera" }
+            },
+            {
+              "kicker": "Irán · Ormuz, 28–29 nov",
+              "title": "Un petrolero arde tras chocar con una mina y Teherán denuncia un dron contra un pesquero",
+              "text": "La Marina iraní informó de que un petrolero se incendió al tocar una mina en la zona del estrecho y, horas después, el Ejército aseguró que un dron estadounidense atacó frente a Sirik una barca de pesca con tres personas a bordo. Teherán promete romper el bloqueo naval de EE.UU. a sus puertos y mantener las restricciones en Ormuz mientras Washington no acepte sus condiciones. En Yemen, medios hutíes denuncian bombardeos de la coalición saudí sobre el distrito de Bani al-Harith, en Saná.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg/1280px-ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg",
+                "alt": "Vista nocturna desde la Estación Espacial Internacional del golfo de Omán y el estrecho de Ormuz, con las luces de las ciudades costeras",
+                "credit": "NASA / Tim Kopra · Dominio público",
+                "caption": "El golfo de Omán y el estrecho de Ormuz, de noche, vistos desde la ISS."
+              },
+              "link": { "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues", "source": "Al Jazeera" }
+            },
+            {
+              "kicker": "Taiwán · China, 28–29 nov",
+              "title": "El partido de Lai dobla su poder local y Pekín insiste en la «reunificación»",
+              "text": "El Partido Democrático Progresista ganó 10 de las 22 alcaldías y jefaturas de condado, el doble que en 2022 y su mejor resultado en una década; recupera Taichung, la segunda ciudad más poblada, tras ocho años. El Kuomintang retiene Taipéi: Chiang Wan-an derrota a Puma Shen, diputado al que la policía china busca por «separatismo». La Oficina para Asuntos de Taiwán respondió que ningún cambio interno alterará la «tendencia» hacia la reunificación; Taipéi pidió a Pekín dialogar con su Gobierno electo. Entre el viernes y el sábado, Taiwán contó 33 aviones militares chinos alrededor de la isla.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains", "source": "Al Jazeera" }
+            },
+            {
+              "kicker": "Palestina, 28 nov",
+              "title": "Ocho países piden a Abbas votar antes de abril",
+              "text": "Los ministros de Exteriores de Australia, Bélgica, Canadá, Francia, Luxemburgo, Noruega, Polonia y Reino Unido reclaman a la Autoridad Palestina elecciones en el primer trimestre de 2027, en lugar del 11 de septiembre fijado por Mahmud Abbas, de 90 años, que gobierna por decreto desde 2009. Las legislativas, las primeras desde 2006, debían celebrarse este sábado. Advierten de que su apoyo a la ANP «va de la mano» de las reformas. España, que reconoció el Estado palestino en 2024, no figura entre los firmantes.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections", "source": "Al Jazeera" }
+            },
+            {
+              "kicker": "Suiza · Defensa, hoy",
+              "title": "Los suizos deciden si relajan su veto a la exportación de armas",
+              "text": "Referéndum sobre la reforma de la Ley de Material de Guerra, aprobada por el Parlamento con apoyo del Gobierno: permitiría vender a 36 países socios —UE, Reino Unido, EE.UU., Australia, Japón— aunque estén en conflicto, y eliminaría el permiso automático para reexportar. Los envíos a Ucrania seguirían prohibidos. La izquierda y las ONG la ven como una amenaza a la neutralidad; los sondeos del 18 de noviembre daban ventaja ajustada al sí. Las urnas cierran a mediodía y los resultados llegan esta tarde.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality", "source": "Al Jazeera" }
+            },
+            {
+              "kicker": "Albania, 28 nov",
+              "title": "Gases y cócteles molotov en el Día de la Independencia",
+              "text": "La policía usó cañones de agua y gas lacrimógeno contra miles de manifestantes en Tirana; hubo 35 heridos y se incendió el interior del Ministerio de Medio Ambiente. Es la última protesta de la llamada Revolución Flamenco, que nació en mayo contra un hotel de lujo en una reserva natural vinculado a la familia de Trump y que exige la dimisión de Edi Rama, uno de los candidatos más avanzados a entrar en la UE.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government", "source": "Al Jazeera" }
+            },
+            {
+              "kicker": "Corte Penal Internacional, 30 nov",
+              "title": "Duterte se sienta mañana en el banquillo de La Haya",
+              "text": "El expresidente filipino, de 81 años, afronta desde el lunes el juicio por crímenes de lesa humanidad por la guerra contra las drogas, que según la policía dejó unos 6.200 muertos y según organizaciones de derechos humanos, entre 20.000 y 30.000. Niega los cargos. Filipinas abandonó el Estatuto de Roma en 2019, pero la Corte se declaró competente para los hechos de 2011 a 2019.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open", "source": "Al Jazeera" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "6",
+        "statLabel": "diputados elige hoy Tarragona, además de tres senadores: 626.161 electores de la demarcación están llamados a las urnas hasta las 20.00",
+        "title": "España vota con PP y Vox a las puertas de la mayoría y Tarragona en la calculadora",
+        "body": [
+          "Los colegios abrieron a las 9.00 y cierran a las 20.00; los primeros resultados oficiales llegarán sobre las 21.00 y el panorama debería estar claro antes de medianoche. Pedro Sánchez fue el primer candidato en votar, poco después de las 9.15 en el colegio Nuestra Señora del Buen Consejo de Madrid, y dijo tener «buenas sensaciones»: augura una «movilización histórica» y una participación «masiva» que, según él, desmontará las «noticias falsas» sobre una supuesta manipulación del voto en el extranjero. Alberto Núñez Feijóo pidió votar «no con miedo, sino con memoria» y avisó de que el resultado será «inapelable». Algunos sondeos proyectan una participación de hasta el 74 %, niveles que no se ven desde hace décadas. La mayoría de encuestas privadas daba al PP la primera posición y a la suma con Vox los 176 escaños de la mayoría absoluta; el CIS, la excepción, situaba al PSOE en cabeza.",
+          "Tarragona llega como plaza disputada. Los sondeos colocan al PSC como primera fuerza con dos escaños asegurados; en todas las elecciones en las que los socialistas han sacado tres diputados en la demarcación superaron el 34 % de los votos, la misma frontera que Iván Redondo señala a escala nacional para que Sánchez pueda retener la Moncloa. La lista socialista, encabezada por Ione Montalvo, gerente del Hospital Joan XXIII, aspira incluso a cuatro. El bloque conservador nunca ha ganado en Tarragona, pero podría sumar dos diputados —uno del PP y otro de Vox— por primera vez desde 2016; Vox, con Jordi de la Fuente, busca su primer escaño por la provincia y un sitio en el Senado gracias al pacto con el PP, que no presenta candidatura a la Cámara Alta aquí. ERC (Norma Pujol) quiere recuperar el segundo escaño perdido en 2023; Junts (Josep Maria Cruset) defiende una representación que el espacio convergente mantiene desde 1982, y Front Ampli (Ester Roca), el diputado que conserva."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Elecciones_CyL_2022_05.jpg/1280px-Elecciones_CyL_2022_05.jpg",
+          "alt": "Una persona deposita su papeleta en una urna transparente en un colegio electoral",
+          "credit": "MiguelAlanCS · Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "Una urna en un colegio electoral español. Hoy hay más de 38 millones de electores llamados a votar."
+        },
+        "link": {
+          "url": "https://www.diaridetarragona.com/tarragona/276866/sanchez-feijoo-juegan-hoy-futuro-tarragona-calculadora.html",
+          "source": "Diari de Tarragona"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "El sondeo que va a contracorriente",
+          "note": "Estimación de voto del último barómetro del CIS, en % (23 nov)",
+          "bars": [
+            { "label": "PP + Vox", "value": 40.3, "display": "40,3", "highlight": false },
+            { "label": "PSOE", "value": 34.4, "display": "34,4", "highlight": true },
+            { "label": "PP", "value": 24.7, "display": "24,7", "highlight": false },
+            { "label": "Vox", "value": 15.6, "display": "15,6", "highlight": false }
+          ],
+          "footnote": "Fuente: CIS, barómetro publicado el 23 de noviembre, vía Diari de Tarragona. La mayoría de las encuestas privadas difundidas antes de la veda situaban al PP como primera fuerza."
+        },
+        {
+          "type": "analysis",
+          "title": "Lo que se decide esta noche",
+          "columns": [
+            { "label": "Contexto", "text": "Sánchez convocó ocho meses antes de tiempo, después de que el Congreso tumbara sus medidas contra la subida de los alquileres y los desahucios; España tiene un déficit de unas 750.000 viviendas y en noviembre vivió su primera huelga general desde 2012. Vox ha hecho campaña con la inmigración —acabar con la regularización y la «remigración»— y llega con la posibilidad de entrar en un Gobierno nacional por primera vez desde la dictadura. PP y Vox ya gobiernan juntos en cuatro comunidades." },
+            { "label": "Qué vigilar", "text": "La participación de las 14.00 y las 18.00: Sánchez necesita una movilización excepcional para compensar lo que dicen los sondeos. Después, los últimos escaños en juego en unas veintitrés provincias, Tarragona y Lleida incluidas. Y la posición de Junts, que en el tramo final descartó apoyar a un bloque conservador con Vox dentro. Fuera de España también se mira: si Sánchez pierde, solo Dinamarca, Lituania y Malta quedarían con líderes de centroizquierda en la UE." }
+          ],
+          "key": "Si votas en Reus, tu papeleta al Senado tiene un efecto poco habitual: sin candidatura del PP en Tarragona, el voto conservador se concentra en Vox. Mira esta noche el reparto de los tres senadores además de los seis diputados."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Tarragona · Participación",
+              "title": "Dime tu código postal y te diré si votas",
+              "text": "Un análisis del Diari cruza renta y voto en 2023: en la sección de Campclar con menos ingresos —10.943 euros por unidad de consumo y un 60,5 % de pobreza— solo votó el 36,1 %, ganó el PSOE con el 49,7 % y Vox logró el 24,3 %. Junto al Institut Antoni de Martí i Franquès, con 34.664 euros de renta, la participación llegó al 77,9 % y ganó el PP. La abstención de los barrios humildes es una de las incógnitas de hoy.",
+              "link": { "url": "https://www.diaridetarragona.com/tarragona/276853/voto-vecino-tarragona-pasadas-elecciones-generales.html", "source": "Diari de Tarragona" }
+            },
+            {
+              "kicker": "Camp de Tarragona · Industria, 27 nov",
+              "title": "La química del Camp: «Somos el vegano de la gran barbacoa del mundo»",
+              "text": "La asamblea anual de la AEQT, en Vila-seca, retrató a un sector que emplea a unas 44.000 personas en el territorio y que se siente acorralado entre China, los aranceles de Trump y la descarbonización. El director del ICIQ, Emilio Palomares, propuso que Tarragona sea el centro europeo de pruebas de tecnologías basadas en CO₂: «O lo hacemos nosotros o lo hará el País Vasco». Pide agilizar permisos y continuidad en las políticas, sea cual sea el Gobierno que salga hoy.",
+              "link": { "url": "https://www.diaridetarragona.com/economia/276804/industria-quimica-tarragona-vegano-gran-barbacoa-mundo.html", "source": "Diari de Tarragona" }
+            },
+            {
+              "kicker": "Canarias · Migración, 27 nov",
+              "title": "Ocho muertos en un cayuco en la recta final de la campaña",
+              "text": "Al menos ocho personas aparecieron muertas en una embarcación que llegaba a Canarias, en un mes de llegadas récord al archipiélago. La inmigración ha sido el eje de la campaña de Vox, que empezó precisamente en las islas, y de la defensa de Sánchez, que este año regularizó a cerca de un millón de personas.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands", "source": "Al Jazeera" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "China · Pakistán · Tiangong, 28–29 nov",
+        "title": "La Shenzhou-23 trae esta noche al primer astronauta extranjero de la estación china",
+        "dek": "Tras el relevo de tripulaciones del sábado, el paquistaní Muhammad Zeeshan Ali vuelve a la Tierra con dos taikonautas; un tercero se queda un año en órbita.",
+        "body": [
+          "Las tripulaciones de la Shenzhou-23 y la Shenzhou-24 celebraron el sábado la ceremonia de traspaso de «las llaves» de la estación Tiangong, según la Agencia China de Vuelos Espaciales Tripulados (CMSA). Muhammad Zeeshan Ali, el primer astronauta extranjero que pisa la estación china, regresará en la cápsula Shenzhou-23 junto a Zhang Zhiyuan, que comandará el regreso, y Li Jiaying —Lai Ka-ying en cantonés—, la primera persona de Hong Kong en ir al espacio. Es la primera vez que China baja solo a dos de los tres taikonautas que subieron en una misma Shenzhou: el comandante original, Zhu Yangzhu, se queda para un experimento de estancia de un año con Tang Hongbo y Wu Yi. La CMSA solo habla de un aterrizaje «en los próximos días» en Dongfeng, en Mongolia Interior; los avisos de cierre del espacio aéreo apuntan a esta noche, entre las 22.06 y las 22.36 hora peninsular, sin confirmación oficial.",
+          "El vuelo de Ali se ha diseñado como gesto diplomático: el primer ministro Shehbaz Sharif y el jefe del Ejército, el mariscal de campo Asim Munir, hablaron con él por videollamada el sábado, y el ministro de Planificación, Ahsan Iqbal, lo llamó «un regalo» para los 75 años de relaciones con Pekín. La tripulación bajará además un «regalo misterioso» desde la estación."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Tiangong_Space_Station_Rendering_2022.10.jpg/1280px-Tiangong_Space_Station_Rendering_2022.10.jpg",
+          "alt": "Recreación de la estación espacial china Tiangong en órbita, con sus módulos en forma de T y sus paneles solares",
+          "credit": "Shujianyang · Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "Recreación de la estación Tiangong en su configuración completa de tres módulos."
+        },
+        "link": {
+          "url": "https://www.pakistantoday.com.pk/2026/11/28/shenzhou-23-and-shenzhou-24-astronauts-complete-in-orbit-handover-as-pakistani-astronaut-prepares-for-return-to-earth",
+          "source": "Pakistan Today / CMSA"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "La agenda orbital de las próximas semanas",
+          "note": "Hora peninsular · fechas sujetas a cambios",
+          "items": [
+            { "when": "Hoy 16.47", "title": "NG-25 · NASA", "text": "Un Falcon 9 lanza el carguero Cygnus XL de Northrop Grumman hacia la ISS desde Cabo Cañaveral." },
+            { "when": "Hoy 22.06*", "title": "Shenzhou-23 · China", "text": "Aterrizaje en Dongfeng con el paquistaní Muhammad Zeeshan Ali a bordo.", "highlight": true },
+            { "when": "9 dic", "title": "BepiColombo · ESA–JAXA", "text": "Separación del orbitador japonés Mio en Mercurio." },
+            { "when": "21 dic", "title": "Lunar Reactor-1 · NASA", "text": "Cierre de propuestas para el primer reactor de fisión destinado a la Luna." }
+          ],
+          "footnote": "* Ventana estimada a partir de avisos de cierre del espacio aéreo (SpacePolicyOnline); la CMSA no ha dado hora oficial. Fuentes: NASA (23 y 28 nov), ESA vía The Register (24 nov)."
+        },
+        {
+          "type": "analysis",
+          "title": "Una plaza en órbita como servicio diplomático",
+          "columns": [
+            { "label": "Contexto", "text": "La visita de Ali dura apenas unos días, pero el formato es nuevo: China amplió a un año la estancia de uno de sus taikonautas precisamente para liberar un asiento de vuelta para un socio. Pakistán ya había volado con China a la Luna —su cubesat ICUBE-Q viajó con Chang’e-6 en 2024— y es uno de los socios más estrechos del programa espacial chino, que Pekín proyecta también hacia la Estación Internacional de Investigación Lunar (ILRS) que impulsa con Moscú." },
+            { "label": "Qué implica", "text": "Pekín demuestra que puede ofrecer lo mismo que Washington en Artemis —acceso humano a una infraestructura propia— a países que no están en los Acuerdos Artemis. Cada plaza ofrecida consolida una red de clientes y aliados para la fase lunar. Europa, en cambio, sigue comprando sus asientos: el italiano Luca Parmitano volará en Artemis III gracias a los módulos de servicio de Orión que aporta la ESA." }
+          ],
+          "key": "Para tu TFG, compara los dos modelos de reparto de plazas: Artemis las intercambia por hardware (ESA) y Tiangong las otorga como gesto político (Pakistán). Ninguno de los dos da a Europa una capacidad tripulada propia."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "ESA · JAXA · Mercurio, 24–27 nov",
+              "title": "BepiColombo entra en órbita de Mercurio con menos margen del previsto",
+              "text": "Un fallo de software en el guiado de actitud y el control de propulsores cortó el 21 de noviembre la maniobra de inserción: debía durar 37 minutos y logró en torno al 77 % del cambio de velocidad previsto. La sonda quedó en modo seguro y en una órbita de 75 horas en lugar de 58. Los ingenieros ya tienen una solución y la ESA mantiene la separación de los dos orbitadores el 9 de diciembre, aunque reconoce que queda menos margen ante futuros problemas.",
+              "link": { "url": "https://www.theregister.com/science/2026/11/24/bepicolombo-takes-the-long-way-around-mercury-after-software-glitch/5311825", "source": "The Register" }
+            },
+            {
+              "kicker": "NASA · ISS, hoy",
+              "title": "Cygnus XL sube a la ISS en un cohete de SpaceX",
+              "text": "El carguero de Northrop Grumman de la misión NG-25 ya está sobre un Falcon 9 en la plataforma 40 de Cabo Cañaveral para despegar a las 10.47 hora del este de EE.UU. La NASA cifra en un 75 % la probabilidad de buen tiempo; la ventana de reserva es el lunes. Lleva, entre otras cargas, investigación sobre cultivos en el espacio. La misma semana en que Europa decide si financia un segundo carguero propio, la ISS sigue dependiendo de vehículos y lanzadores estadounidenses.",
+              "link": { "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/", "source": "NASA" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "25.900 millones de km",
+            "text": "Un día-luz: la distancia que alcanzó la Voyager 1 el 18 de noviembre, tras 49 años de viaje. Su señal tarda ya 24 horas en llegar a la Tierra."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              { "when": "Hoy", "what": "España · Cierre de urnas (20.00) y escrutinio · Suiza · Resultado del referéndum sobre armas" },
+              { "when": "30 nov", "what": "La Haya · Arranca el juicio a Duterte en la CPI" },
+              { "when": "1 dic", "what": "Estonia · Cierre de los pasos fronterizos con Rusia" },
+              { "when": "6 dic", "what": "Israel · Plazo de Eisenkot para formar Gobierno · 9 dic, separación de BepiColombo" }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Tratado del Espacio Ultraterrestre (1967), artículo II, sobre la no apropiación, y la doctrina del no reconocimiento de adquisiciones territoriales por la fuerza (Resolución 2625 de la Asamblea General): útiles para contrastar el debate ucraniano con el régimen lunar.",
+                "Compara los acuerdos de cooperación de la ILRS con la sección 10 de los Acuerdos Artemis para ver qué ofrece cada bloque a sus socios."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "La NASA busca socios industriales para Lunar Reactor-1, un sistema de fisión de 20 kWe que debe estar listo para lanzar en 2030; las propuestas cierran el 21 de diciembre. Las piezas no nucleares —radiadores, conversión de potencia, integración térmica— son un nicho donde los proveedores europeos pueden entrar como subcontratistas."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Al Jazeera (27–29 nov), Al Jazeera/Reuters (28 nov), Diari de Tarragona (27–29 nov), Pakistan Today/CMSA (28 nov), SpacePolicyOnline (29 nov), The Register y SpaceNews (24 y 27 nov), NASA (19, 23 y 28 nov), CIS (23 nov). El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 29.11.2026."
+}
