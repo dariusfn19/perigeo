@@ -1,0 +1,284 @@
+{
+  "number": 27,
+  "week": 49,
+  "date": "2026-11-30",
+  "dateLabel": "Lunes, 30 de noviembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Zelenski llama «compromiso muy grande» a su oferta de congelar la guerra en la línea de contacto sin reconocer anexiones y Trump habla de «progreso», mientras en Ormuz la Guardia Revolucionaria dice que un tercer petrolero ha chocado con una mina y el tráfico sigue muy por debajo de lo normal.",
+      "El PP gana las generales con 132 escaños pero necesita a Vox, que sube a 52: juntos suman 184, ocho por encima de la mayoría absoluta. Pedro Sánchez deja la secretaría general del PSOE, que pasa a manos de una gestora hasta mayo, y sigue como presidente en funciones.",
+      "En Tarragona, PSC y ERC empatan a dos diputados, Junts se queda fuera y Vox entra por primera vez; en el espacio, la Shenzhou-23 aterriza en Mongolia Interior con el primer astronauta extranjero que ha pasado por la estación china."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Rusia · EE.UU., 29–30 nov",
+        "title": "Zelenski ofrece congelar el frente y Trump ve «progreso»",
+        "dek": "Kyiv acepta parar los combates en la línea actual sin reconocer la soberanía rusa sobre los territorios ocupados. Moscú ha rechazado hasta ahora cualquier congelación del frente.",
+        "body": [
+          "En una entrevista con Al Jazeera emitida el domingo, Volodímir Zelenski formuló su propuesta con más claridad que nunca: alto el fuego en la línea de contacto, paso a la diplomacia y ningún reconocimiento de las anexiones. Admitió que asume que Putin «no quiere salir» de suelo ucraniano y que por eso propone «parar aquí». Donald Trump respondió hablando de «progreso», aunque sin explicar cómo se aplicaría la tregua ni si cambia la posición de Washington, según el <em>Kyiv Post</em>.",
+          "El Kremlin no ha contestado directamente a la oferta del domingo, pero su postura es conocida. Según la prensa que siguió la reunión, Putin dijo a Steve Witkoff y Jared Kushner el 12 de noviembre que para Rusia «solo hay una línea divisoria: la frontera estatal», y su asesor Yuri Ushakov rechazó este mismo mes congelar el frente. Dmitri Peskov ha confirmado que habrá otra ronda de contactos mediada por EE.UU. en Abu Dabi, todavía sin fecha. Mientras tanto, la guerra sigue contra la energía: la noche del sábado al domingo Rusia lanzó 140 drones de ataque contra Dnipró, Vínnytsia, Rivne y Sumi, según la Fuerza Aérea ucraniana, y drones ucranianos provocaron incendios en zonas industriales de Nizhnekamsk (Tartaristán) y Togliatti (Samara)."
+        ],
+        "quote": {
+          "text": "Alto el fuego en la línea de contacto. ¿Es un compromiso? Claro, un compromiso muy grande.",
+          "author": "Volodímir Zelenski · Presidente de Ucrania, a Al Jazeera"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Zelensky_2025.jpg",
+          "alt": "Volodímir Zelenski, con ropa oscura de estilo militar, durante una visita oficial a Estados Unidos",
+          "credit": "Oficina del Presidente de Ucrania · Wikimedia Commons · Dominio público",
+          "caption": "Zelenski durante su visita de trabajo a Estados Unidos, en diciembre de 2025."
+        },
+        "link": {
+          "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
+          "source": "Meduza / Al Jazeera"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Congelar no es reconocer",
+          "columns": [
+            { "label": "Contexto", "text": "La fórmula de Zelenski —parar donde están las tropas sin ceder la soberanía— recuerda a la del armisticio coreano o a la de Chipre: el conflicto se congela, pero el estatus jurídico de los territorios queda abierto. Para Kyiv es la forma de detener la destrucción de su red eléctrica sin firmar una cesión que su Constitución prohíbe. Para Moscú supone renunciar a la parte de Donetsk y Zaporiyia que aún no controla y que reclama como propia." },
+            { "label": "Qué vigilar", "text": "Primero, si la ronda de Abu Dabi tiene fecha y si Rusia acepta, como dijo Witkoff, que haya representantes europeos en la mesa, algo que Moscú ha desmentido en ocasiones. Segundo, si Washington convierte el «progreso» de Trump en presión real sobre el Kremlin o en presión sobre Kyiv. Tercero, el invierno: cada ataque contra subestaciones aumenta el coste de esperar." }
+          ],
+          "key": "La distinción entre control de hecho y soberanía de derecho es la misma que articula el régimen lunar: el Tratado del Espacio de 1967 prohíbe la apropiación, pero las «zonas de seguridad» de los Acuerdos Artemis crean control efectivo sin título. Es un buen paralelo para el marco teórico de tu TFG."
+        },
+        {
+          "type": "stats",
+          "items": [
+            { "value": "3", "label": "petroleros que, según la Guardia Revolucionaria, han chocado con minas en Ormuz" },
+            { "value": "109", "label": "cruces del estrecho en 72 horas, frente a unos 138 diarios de media en 2025" },
+            { "value": "203", "label": "incidentes de seguridad marítima en Oriente Medio desde el 1 de marzo" }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Ormuz, un estrecho a medio gas",
+          "columns": [
+            { "label": "Contexto", "text": "Irán sostiene que mantendrá las restricciones al tráfico por Ormuz hasta que Washington acepte sus condiciones para un acuerdo de paz, y EE.UU. responde con un bloqueo naval de los puertos iraníes del Golfo y del golfo de Omán. Las minas —reales o reivindicadas— son el arma perfecta en este pulso: baratas, difíciles de atribuir y muy eficaces para disparar los seguros marítimos. El Centro Conjunto de Información Marítima (JMIC) contabiliza 109 cruces del estrecho en 72 horas, apenas una cuarta parte del ritmo habitual en 2025." },
+            { "label": "Qué implica", "text": "Para Europa, el riesgo es doble: energía más cara justo cuando el invierno presiona a Ucrania, y una nueva demanda de escoltas y vigilancia naval que compite con los recursos destinados al flanco este. La cadena de incidentes —drones contra Kuwait, ataques hutíes contra Arabia Saudí, minas en Ormuz— dibuja un conflicto regional de baja intensidad pero sin techo claro." }
+          ],
+          "key": "La vigilancia marítima del Golfo depende hoy de satélites radar y de seguimiento AIS mayoritariamente estadounidenses o comerciales. Es otro caso de la dependencia orbital europea que analizas."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Irán · Ormuz, 29–30 nov",
+              "title": "Un tercer petrolero choca con una mina, según los Pasdarán",
+              "text": "La Guardia Revolucionaria asegura que el buque fue abandonado en aguas del sur del estrecho, cerca de la isla de Ghanam, tras «una explosión y un incendio grave». El Mando Central de EE.UU. (CENTCOM) dice haber destruido una lancha no tripulada iraní que intentaba sembrar minas y sostiene que las rutas principales de tránsito siguen «libres de minas marinas». Ninguna de las dos versiones está verificada de forma independiente.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg/1280px-ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg",
+                "alt": "Vista nocturna desde la Estación Espacial Internacional de la costa de Omán, el golfo de Omán y el estrecho de Ormuz, con las luces de las ciudades",
+                "credit": "NASA / Tim Kopra · Dominio público",
+                "caption": "El golfo de Omán y el estrecho de Ormuz de noche, fotografiados desde la ISS en 2016."
+              },
+              "link": { "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html", "source": "CNBC" }
+            },
+            {
+              "kicker": "Israel, 29–30 nov",
+              "title": "Netanyahu y Eisenkot se reúnen, pero las «diferencias significativas» siguen",
+              "text": "Los dos líderes se vieron el domingo en la Kirya, el cuartel general militar de Tel Aviv, después de que Netanyahu ofreciera a Gadi Eisenkot ser el primero en ocupar la jefatura de un Gobierno de unidad con rotación. Eisenkot rebajó después las expectativas y, según el Canal 12, llegó a plantear un Gobierno en minoría al que Netanyahu podría sumarse más tarde. Yair Lapid calificó la oferta de «estafa transparente». El presidente ha dado a Eisenkot hasta el 6 de diciembre para formar Gobierno, prorrogable 14 días.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu", "source": "Al Jazeera" }
+            },
+            {
+              "kicker": "Suiza · Defensa, 29 nov",
+              "title": "Los suizos relajan su veto a la exportación de armas, salvo para Ucrania",
+              "text": "La reforma de la Ley de Material de Guerra salió adelante con un 52,3 % de votos a favor frente a un 45,7 %, según el recuento oficial citado por UPI. Los compradores de material suizo podrán, en muchos casos, reexportarlo a terceros sin permiso de Berna, y 36 países socios quedan exentos de la prohibición general de vender a países en guerra. Ucrania sigue excluida, de forma directa e indirecta. Es un alivio para una industria que exporta unos 1.150 millones de dólares al año y que se quejaba de perder clientes europeos.",
+              "link": { "url": "https://www.upi.com/Top_News/World-News/2026/11/29/switzerland-voters-approve-referendum-loosening-rules-arms-exports/2291795990006", "source": "UPI" }
+            },
+            {
+              "kicker": "Corte Penal Internacional · La Haya, 30 nov",
+              "title": "Duterte se declara no culpable en el arranque de su juicio",
+              "text": "El expresidente filipino responde a tres cargos de crímenes de lesa humanidad por las ejecuciones de su «guerra contra las drogas». Los jueces lo declararon apto para ser juzgado en octubre, aunque le costó ponerse en pie para declarar. Se enfrenta a cadena perpetua; el juicio durará meses y el veredicto no se espera, según algunas estimaciones, antes de 2028. El proceso arranca con la CPI bajo sanciones de la Administración Trump.",
+              "link": { "url": "https://www.pbs.org/newshour/world/ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc", "source": "PBS NewsHour / AP" }
+            },
+            {
+              "kicker": "Estonia · Rusia, desde mañana",
+              "title": "Tallin cierra sus pasos fronterizos con Rusia",
+              "text": "El cierre entra en vigor el 1 de diciembre. El ministro de Exteriores, Margus Tsahkna, lo anunció el 15 de noviembre tras atribuir al GRU, la inteligencia militar rusa, un intento de sabotaje incendiario contra el fabricante de drones Threod Systems. El alcance exacto varía según las fuentes: la mayoría habla de todos los pasos, otras solo de los tres de carretera, ya que hay conexiones ferroviarias en Narva y Koidula. No hay fecha de reapertura.",
+              "link": { "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker", "source": "Al Jazeera" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "184",
+        "statLabel": "escaños suman PP (132) y Vox (52), ocho por encima de la mayoría absoluta de 176",
+        "title": "El PP gana sin mayoría, Vox tiene la llave y Sánchez deja el PSOE",
+        "body": [
+          "Alberto Núñez Feijóo celebró desde el balcón de Génova que el PP había «derribado el muro» de Sánchez, felicitó «de una forma especial» a Santiago Abascal —«el candidato que más ha subido en porcentaje y en diputados»— y prometió: «Os digo que vamos a gobernar». El PP gana con 132 escaños y alrededor del 32,5 % de los votos, cinco diputados menos que en 2023; Vox sube 19, hasta 52 y un 16,1 %. El PSOE cae a 116, el Frente Amplio a 13, ERC sube a 11, EH Bildu a 7 y Junts baja a 5. Abascal no aclaró en la noche electoral si exigirá entrar en el Gobierno.",
+          "Este lunes por la mañana, Pedro Sánchez comunicó a la Ejecutiva Federal en Ferraz que deja la secretaría general del PSOE. Una gestora dirigirá el partido hasta mayo de 2027, cuando deberá quedar resuelto el nuevo liderazgo, y Sánchez seguirá como presidente del Gobierno en funciones hasta la investidura. Según varios medios, también deja la presidencia de la Internacional Socialista y no recogerá su acta de diputado."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Congreso_de_los_Diputados%2C_Madrid.jpg/1280px-Congreso_de_los_Diputados%2C_Madrid.jpg",
+          "alt": "Fachada neoclásica del Congreso de los Diputados en Madrid, con sus columnas y los leones de bronce en la escalinata",
+          "credit": "AMPERIO · Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "El Congreso de los Diputados, en la carrera de San Jerónimo de Madrid."
+        },
+        "link": {
+          "url": "https://www.infobae.com/espana/agencias/2026/11/29/feijoo-dice-que-el-pp-ha-derribado-el-muro-y-felicita-a-abascal-por-el-resultado-de-vox/",
+          "source": "Infobae / EFE"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "El nuevo Congreso",
+          "note": "Escaños por candidatura, escrutinio prácticamente completo (de 350)",
+          "bars": [
+            { "label": "PP", "value": 132, "display": "132", "highlight": true },
+            { "label": "PSOE", "value": 116, "display": "116", "highlight": false },
+            { "label": "Vox", "value": 52, "display": "52", "highlight": true },
+            { "label": "Frente Amplio", "value": 13, "display": "13", "highlight": false },
+            { "label": "ERC", "value": 11, "display": "11", "highlight": false },
+            { "label": "EH Bildu", "value": 7, "display": "7", "highlight": false },
+            { "label": "Junts", "value": 5, "display": "5", "highlight": false }
+          ],
+          "footnote": "Fuentes: The Objective, Hispanidad y El Diario de Madrid (29–30 nov). Algunos recuentos atribuyen al PP 134 escaños al sumar los de UPN en Navarra; la cifra oficial llegará con el escrutinio definitivo. No se incluyen el resto de grupos pequeños."
+        },
+        {
+          "type": "analysis",
+          "title": "Lo que se abre ahora",
+          "columns": [
+            { "label": "Contexto", "text": "La participación se disparó respecto a 2023, según los datos preliminares, y el bloque de derecha se impone con claridad, pero el PP no lo capitaliza solo: pierde escaños mientras Vox casi duplica los suyos. Feijóo necesitará los 52 diputados de Abascal en la primera votación de investidura, que exige 176 síes. La salida de Sánchez de la dirección socialista abre, además, la primera sucesión en el PSOE desde 2017, con el partido en la oposición y una gestora al mando." },
+            { "label": "Qué vigilar", "text": "Las nuevas Cortes deben constituirse antes de Navidad —varios medios sitúan la sesión el 23 de diciembre— y la investidura, que no tiene plazo legal, podría llegar a mediados de enero si PP y Vox cierran pronto un acuerdo. La clave es el formato: coalición con ministros de Vox, como ya ocurre en varias comunidades, o apoyo externo a cambio de un programa." }
+          ],
+          "key": "Un Gobierno PP-Vox cambiaría el tono de la política exterior española en Bruselas —migración, Green Deal, Ucrania— y quizá en la política espacial. Sigue qué ocurre con la Agencia Espacial Española y con la contribución a la ESA en los primeros presupuestos."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Catalunya · 29-N",
+              "title": "El PSC gana en las cuatro provincias y ERC es quien más crece",
+              "text": "Con el 99,98 % escrutado, el PSC logra 15 de los 48 escaños catalanes y un 29,4 % de los votos, aunque pierde cuatro diputados respecto a 2023. ERC sube cuatro, hasta 11; el PP es tercera fuerza con 9; Vox y Junts empatan a 5, y el Frente Amplio se queda en 3. Junts cae a quinta fuerza, pierde un escaño en Girona y desaparece de Tarragona, a dos semanas del regreso anunciado de Puigdemont.",
+              "link": { "url": "https://conversesacatalunya.cat/es/resultados-elecciones-generales-29n-cataluna/", "source": "Converses a Catalunya" }
+            },
+            {
+              "kicker": "Tarragona · 29-N",
+              "title": "PSC y ERC empatan a dos, Junts se queda fuera y Vox entra",
+              "text": "El PSC gana en la demarcación con unos 131.000 votos y en torno al 30 % y mantiene sus dos diputados: Ione Montalvo y Andreu Martín. ERC, segunda con más de 95.200 votos y un 22 %, gana un escaño y lleva al Congreso a Norma Pujol y Eduard Rovira. El PP conserva el suyo con Mònica Landete, y Vox, cuarto con unos 65.500 votos, obtiene su primer diputado por Tarragona, Jordi de la Fuente. Junts, con alrededor del 9 %, pierde el escaño de Josep Maria Cruset.",
+              "link": { "url": "https://www.tarragonaradio.cat/el-psc-simposa-a-tarragona-erc-aconsegueix-el-segon-esco-i-junts-queda-sense-representacio/", "source": "Tarragona Ràdio" }
+            },
+            {
+              "kicker": "PSOE · Ferraz, 30 nov",
+              "title": "Una gestora hasta mayo y un sucesor por decidir",
+              "text": "La nota del PSOE no menciona ningún nombre para la sucesión. Algunas fuentes apuntan a unas primarias de la militancia, sin calendario oficial. Sánchez sale después de perder cinco diputados respecto a 2023, pero con el PSOE como segunda fuerza y claramente por delante de Vox.",
+              "link": { "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html", "source": "El Diario de Madrid" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "China · Pakistán · Hong Kong, 30 nov",
+        "title": "La Shenzhou-23 aterriza con el primer visitante extranjero de Tiangong",
+        "dek": "La cápsula toca tierra en Dongfeng, en Mongolia Interior, con un comandante chino, la primera astronauta de Hong Kong y el primer paquistaní que ha estado en órbita.",
+        "body": [
+          "La cápsula de retorno de la Shenzhou-23 aterrizó la mañana del lunes, hora de Pekín (la noche del domingo en España), en el área de aterrizaje de Dongfeng. La Agencia China de Vuelos Espaciales Tripulados (CMSA) da la misión por un «éxito completo» y, según Xinhua, los tres tripulantes están en buen estado. Regresaron el comandante Zhang Zhiyuan, Lai Ka-ying —la primera persona de Hong Kong en ir al espacio, que ha pasado unos seis meses en órbita— y Muhammad Zeeshan Ali, el primer astronauta extranjero que visita la estación china y el primer paquistaní en el espacio.",
+          "Antes de reentrar, la cápsula se separó de los módulos orbital y de propulsión, y descendió con el paracaídas principal. En la estación sigue la tripulación de la Shenzhou-24, junto al comandante original de la Shenzhou-23, Zhu Yangzhu, que según la CMSA prolonga su estancia hasta completar un año en órbita."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Shenzhou_20_return_capsule_after_landing.png",
+          "alt": "Cápsula de retorno de una nave Shenzhou, chamuscada por la reentrada, posada sobre la estepa de Mongolia Interior",
+          "credit": "Servicio de Noticias de China · Wikimedia Commons · CC BY 4.0",
+          "caption": "Una cápsula Shenzhou tras aterrizar en Mongolia Interior. La imagen corresponde a la Shenzhou-20, de la misma serie."
+        },
+        "link": {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1879707-20261130.htm",
+          "source": "RTHK"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Un regreso que cierra un ciclo diplomático",
+          "columns": [
+            { "label": "Contexto", "text": "El aterrizaje cierra la primera misión de Tiangong con un socio extranjero y con un astronauta de una región administrativa especial. Ambos gestos tienen lectura política: Pakistán es el aliado espacial más estrecho de Pekín y Hong Kong encarna la integración nacional que el Gobierno chino quiere mostrar. La estancia de un año de Zhu Yangzhu, por su parte, aporta datos médicos que China necesita para su objetivo de llevar astronautas a la Luna antes de 2030." },
+            { "label": "Qué implica", "text": "Con Tiangong plenamente operativa y abierta a socios, y la ISS en su recta final, Pekín puede presentarse como el proveedor estable de acceso a la órbita baja para países fuera del bloque Artemis. Esa red de clientes es la misma que nutre la Estación Internacional de Investigación Lunar (ILRS) que China impulsa con Rusia." }
+          ],
+          "key": "Para tu TFG: la «diplomacia de plazas» es un instrumento de poder blando que Europa no tiene, porque no dispone de nave ni estación propias. Es un argumento directo a favor del plan tripulado de la ESA."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "ESA · Gaia, 2 dic",
+              "title": "Gaia publica el miércoles su mayor catálogo: 2.800 millones de fuentes",
+              "text": "La cuarta publicación de datos de la misión astrométrica europea, Gaia DR4, cubre los primeros 66 meses de observaciones e incluye por primera vez todos los productos previstos. La ESA advierte de que su archivo puede quedar fuera de servicio unos días antes del lanzamiento. La siguiente entrega, DR5, no llegará antes de finales de 2030.",
+              "link": { "url": "https://www.cosmos.esa.int/en/web/gaia/data-release-4", "source": "ESA" }
+            },
+            {
+              "kicker": "NASA · ISS, 29 nov",
+              "title": "El Cygnus XL despega hacia la ISS con más de cinco toneladas de carga",
+              "text": "Un Falcon 9 de SpaceX lanzó el domingo desde Cabo Cañaveral el carguero de Northrop Grumman en la misión NG-25, el vigésimo quinto reabastecimiento comercial de la empresa para la NASA. Que un carguero estadounidense dependa de un cohete de otra empresa estadounidense resume el peso de SpaceX en el acceso al espacio occidental.",
+              "link": { "url": "https://space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25", "source": "Space.com" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "2.800 millones",
+            "text": "Estrellas y otras fuentes que incluirá el catálogo Gaia DR4 de la ESA, que se publica el miércoles 2 de diciembre."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              { "when": "1 dic", "what": "Estonia · Cierre de los pasos fronterizos con Rusia" },
+              { "when": "2 dic", "what": "ESA · Publicación de Gaia DR4" },
+              { "when": "6 dic", "what": "Israel · Plazo de Eisenkot para formar Gobierno · 12 dic, regreso de Puigdemont" },
+              { "when": "17–18 dic", "what": "Bruselas · Consejo Europeo · 23 dic*, constitución de las nuevas Cortes" }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Compara la fórmula de «congelar sin reconocer» que propone Kyiv con el artículo II del Tratado del Espacio de 1967 y con la sección 11 de los Acuerdos Artemis sobre «zonas de seguridad»: en ambos casos, el control de hecho avanza sin título jurídico."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Ormuz dispara la demanda de conocimiento marítimo desde el espacio: radar de apertura sintética, detección de buques que apagan el AIS y análisis de riesgo para aseguradoras. Las navieras y las aseguradoras europeas son clientes naturales de los operadores europeos de observación de la Tierra."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Meduza / Al Jazeera (30 nov), Kyiv Post (30 nov), Liveuamap (29 nov), CNBC (29–30 nov), Al Jazeera (15 y 29 nov), JNS (29 nov), UPI (29 nov), PBS NewsHour / AP (30 nov), Infobae / EFE (29 nov), The Objective, Hispanidad y El Diario de Madrid (29–30 nov), Converses a Catalunya (30 nov), Tarragona Ràdio (29–30 nov), Telecinco (30 nov), RTHK (30 nov), ESA, Space.com (29 nov). * Fecha de constitución de las Cortes según varios medios, pendiente de confirmación oficial. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 30.11.2026."
+}
