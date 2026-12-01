@@ -1,0 +1,255 @@
+{
+  "number": 28,
+  "week": 49,
+  "date": "2026-12-01",
+  "dateLabel": "Martes, 1 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Estonia cierra hoy todos sus pasos fronterizos con Rusia tras atribuir al GRU un sabotaje contra un fabricante de drones, mientras Moscú golpea la red eléctrica de seis regiones ucranianas y Kim Jong-un llega a Pekín en la primera visita de Estado de un líder norcoreano en 44 años.",
+      "PP y Vox abren el diálogo para investir a Feijóo: el PP quiere un pacto «muy detallado» y una investidura en la primera quincena de enero, pero Abascal no aclara si Vox entrará en el Gobierno. Junts admite su peor resultado en unas generales.",
+      "En el espacio, la alemana Isar Aerospace presenta Spectrum Super Heavy, un cohete reutilizable de 50 toneladas a órbita baja que, si llega a volar en 2031, daría a Europa una capacidad de lanzamiento pesado que hoy no tiene."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Estonia · Rusia · OTAN, 1 dic",
+        "title": "Estonia cierra su frontera con Rusia: la guerra híbrida llega a la aduana",
+        "dek": "Desde hoy no se puede cruzar por Narva, Koidula ni Luhamaa. Tallin responde así al intento de incendio que atribuye a la inteligencia militar rusa contra una fábrica de drones.",
+        "body": [
+          "El cierre que anunció el ministro de Exteriores, Margus Tsahkna, a mediados de noviembre entra en vigor este martes. Estonia tiene tres puntos de paso con Rusia —Narva, Luhamaa y Koidula— y Moscú ya había suspendido el tráfico de vehículos por Narva en febrero de 2024, aunque hasta ahora los peatones podían seguir cruzando. El desencadenante fue el intento de incendio frustrado en Threod Systems, una empresa de Viimsi, al norte de Tallin, que fabrica drones de reconocimiento y de ataque. El primer ministro, Kristen Michal, lo atribuyó a un encargo del GRU, la inteligencia militar rusa, y lo enmarcó en la «guerra híbrida» de Moscú contra Europa. La fiscal jefe, Astrid Asi, informó de la detención de ocho personas residentes en Letonia.",
+          "Tallin acompañó el cierre con sanciones a más de cien personas y entidades vinculadas a Rusia, y Tsahkna informó a sus homólogos de Finlandia, Letonia y Lituania. No es un caso aislado: en agosto, otro contratista de defensa estonio, Milrem, fue objetivo de un intento de incendio similar. Moscú califica las acusaciones de «infundadas» y la portavoz de Exteriores, María Zajárova, habló de «rusofobia agresiva y desenfrenada». El Gobierno estonio no ha fijado fecha de reapertura."
+        ],
+        "quote": {
+          "text": "Estonia cerrará todos los pasos fronterizos entre Estonia y Rusia a partir del 1 de diciembre.",
+          "author": "Margus Tsahkna · Ministro de Exteriores de Estonia, en X"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Narva_Castle_and_Ivangorod_Fortress_Russia-Estonia_border_on_Narva_River_%283%29.jpg/1280px-Narva_Castle_and_Ivangorod_Fortress_Russia-Estonia_border_on_Narva_River_%283%29.jpg",
+          "alt": "El castillo de Narva, en Estonia, a la izquierda, y la fortaleza de Ivangorod, en Rusia, a la derecha, separados por el río Narva",
+          "credit": "Radosław Botev · Wikimedia Commons · CC BY 3.0 PL",
+          "caption": "El castillo de Narva (Estonia) y la fortaleza de Ivangorod (Rusia), frente a frente sobre el río que marca la frontera."
+        },
+        "link": {
+          "url": "https://www.sbs.com.au/news/article/why-estonia-is-shutting-its-last-border-crossings-to-russia/er1raeldi",
+          "source": "SBS News / AFP"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Del alambre a la industria de defensa",
+          "columns": [
+            { "label": "Contexto", "text": "Con este cierre, Estonia se suma a Finlandia, que selló su frontera terrestre con Rusia a finales de 2023. Lo nuevo es el motivo: no se trata de una oleada de migrantes empujados desde el otro lado, sino de proteger a la industria de defensa que fabrica para Ucrania y para la OTAN. Que los sospechosos residan en Letonia encaja con el patrón de los sabotajes atribuidos a Rusia en Europa: intermediarios reclutados a distancia, a menudo por poco dinero, que hacen difícil probar la autoría." },
+            { "label": "Qué vigilar", "text": "Primero, si Letonia y Lituania siguen el mismo camino. Segundo, el efecto en Narva, una ciudad de mayoría rusófona donde muchas familias viven a ambos lados del río. Tercero, la respuesta rusa: Moscú puede contestar con presión sobre el tráfico ferroviario, con interferencias GPS sobre el Báltico, que ya son habituales, o con nuevas incursiones de drones." }
+          ],
+          "key": "La protección de la base industrial de defensa ya es una prioridad europea, y los satélites forman parte de ella. Si tu TFG trata la resiliencia, el sabotaje contra fabricantes y contra estaciones de tierra es una amenaza tan real como la antisatélite, y más barata."
+        },
+        {
+          "type": "analysis",
+          "title": "Kim en Pekín: el norcoreano que puede mediar con Trump",
+          "columns": [
+            { "label": "Contexto", "text": "Kim Jong-un salió de Pionyang el lunes por la noche en su tren privado y llega hoy a Pekín para reunirse con Xi Jinping. Es su séptimo viaje a China desde que llegó al poder, pero el primero como invitado de Estado, una categoría que, según el <em>Seoul Economic Daily</em>, ningún líder norcoreano tenía desde hacía 44 años. Lo acompañan su esposa, Ri Sol-ju; Jo Yong-won, del Presidium del Politburó, y la ministra de Exteriores, Choe Son-hui. La visita se extiende hasta el jueves 3." },
+            { "label": "Qué implica", "text": "Llega después del viaje de Xi a Pionyang en junio y antes de la cumbre del G20 en Miami (14 y 15 de diciembre), donde Xi y Trump volverán a verse. Pionyang ha rechazado hasta ahora las propuestas de Trump, y la gran pregunta es si Kim usará a Pekín para transmitirle sus condiciones para dialogar. Para Europa importa por un motivo concreto: los proyectiles y los soldados norcoreanos que han apoyado a Rusia en la guerra contra Ucrania." }
+          ],
+          "key": "China como mediadora entre Pionyang y Washington: es otro foro en el que Pekín aparece como potencia que ordena su entorno, igual que hace con la ILRS lunar al sumar socios que no se adhieren a los Acuerdos Artemis."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Ucrania · Energía, 30 nov – 1 dic",
+              "title": "Rusia golpea la red eléctrica de seis regiones antes del invierno",
+              "text": "Los ataques nocturnos dañaron subestaciones de alta tensión en las regiones de Dnipropetrovsk, Zhitómir, Kirovohrad, Mykoláiv, Rivne y Sumi, según el primer ministro, Serhii Koretskyi. El viceministro de Energía Artem Nekrasov contabiliza 79 ataques contra infraestructuras eléctricas, de petróleo y de gas solo la semana pasada. En Zaporiyia, un ataque con drones y bombas planeadoras hirió a 11 personas, dos de ellas niños. Zelenski ha ratificado medidas que prohíben difundir imágenes de los daños y las reparaciones. Moscú asegura haber derribado más de mil drones ucranianos dos noches seguidas, y Kyiv reivindica ataques contra el aeródromo de Yeisk, en Krasnodar. Ninguna de las dos versiones está verificada de forma independiente.",
+              "link": { "url": "https://www.abc.net.au/news/2026-12-01/russia-energy-strikes-ukraine-winter/107440888", "source": "ABC News / AP" }
+            },
+            {
+              "kicker": "Irán · Ormuz, 30 nov – 1 dic",
+              "title": "Proyectiles contra un petrolero y un remolcador; el estrecho sigue casi cerrado",
+              "text": "La agencia británica UKMTO informó de que un petrolero y un remolcador fueron alcanzados por proyectiles no identificados, mientras la Guardia Revolucionaria reivindicaba un tercer petrolero dañado por una mina cerca de la isla de Ghanam. EE.UU. dice haber destruido un dron naval iraní que intentaba sembrar minas. El JMIC contabiliza 203 incidentes de seguridad marítima desde que empezó la guerra, el 28 de febrero, y el estrecho está en la práctica cerrado al tráfico comercial. Teherán mantiene una propuesta de reapertura condicionada que Washington no ha aceptado. El Brent rondaba los 91 dólares el martes por la mañana.",
+              "link": { "url": "https://www.upi.com/Top_News/World-News/2026/11/30/iran-strait-of-hormuz-third-oil-tanker-hits-naval-mine/9831796054262", "source": "UPI" }
+            },
+            {
+              "kicker": "Suecia, 30 nov",
+              "title": "Kristersson logra un segundo mandato gracias al Centro y a la ultraderecha",
+              "text": "El Riksdag ha reelegido primer ministro al moderado Ulf Kristersson, que encabezará un Gobierno de centroderecha en minoría. Los Demócratas de Suecia de Jimmie Åkesson no entran en el Gobierno, pero lo toleran. La sorpresa la dio el Partido del Centro, que había prometido trabajar con la izquierda tras las elecciones de septiembre y finalmente facilitó la investidura en una votación interna de 36 votos a favor y 23 en contra. En esas elecciones, los socialdemócratas fueron el partido más votado y los moderados, con el 19,9 % y 70 escaños, superaron a los Demócratas de Suecia, que se quedaron en el 17,5 % y 62 escaños.",
+              "link": { "url": "https://www.courthousenews.com/swedish-parliament-votes-in-center-right-government/", "source": "Courthouse News" }
+            },
+            {
+              "kicker": "China · Corea del Norte, 1 dic",
+              "title": "Pekín refuerza la seguridad para recibir a Kim",
+              "text": "La policía cerró calles junto a la embajada norcoreana y reforzó la vigilancia en la estación central de Pekín y en el Gran Palacio del Pueblo. El portavoz de Exteriores chino, Guo Jiakun, se limitó a decir que los dos líderes «intercambiarán opiniones sobre las relaciones bilaterales y asuntos de interés mutuo». Según la cadena japonesa FNN, el tren entró en China hacia medianoche por Dandong. La agenda concreta de la cumbre no se ha hecho pública.",
+              "link": { "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/n-korean-leader-expected-in-beijing-later-tuesday-for-talks-with-xi", "source": "The Korea Times / Yonhap" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "52",
+        "statLabel": "diputados de Vox, 19 más que en 2023: la llave de la investidura de Feijóo",
+        "title": "PP y Vox empiezan a hablar: investidura «rápida» y un pacto «muy detallado»",
+        "body": [
+          "Alberto Núñez Feijóo y Santiago Abascal solo han intercambiado felicitaciones y se han emplazado a hablar «en los próximos días», pero ambos equipos ya tienen nombres. Por el PP negociarán el secretario general, Miguel Tellado, y la jefa de gabinete de Feijóo, Marta Varela; por Vox, Montserrat Lluis y Kiko Méndez Monasterio. Según <em>The Objective</em>, el PP quiere una investidura «rápida», en la primera quincena de enero, y Tellado sitúa la llegada del nuevo Gobierno a principios de 2027. Antes habrá que repartir las Mesas del Congreso y del Senado, y fuentes populares descartan ceder la Presidencia de la Cámara.",
+          "Abascal, que logra el mejor resultado de su partido junto al de noviembre de 2019, evita aclarar si quiere ministerios. «Hoy no voy a entrar en ningún tipo de hipótesis, especulación o escenario futuro sobre el Gobierno», dijo, según <em>Artículo 14</em>, que asegura que una parte de Vox se resiste a entrar en el Ejecutivo. Los barones del PP piden dejar por escrito asuntos sensibles como la dirección del CNI o la «prioridad nacional», un pacto que el partido ya ha cerrado con Vox en Extremadura, Aragón y Castilla y León."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2024_%28cropped%29.jpg",
+          "alt": "Retrato de Alberto Núñez Feijóo, con traje oscuro y corbata, durante un acto del Partido Popular Europeo",
+          "credit": "Partido Popular Europeo · Wikimedia Commons · CC BY 2.0",
+          "caption": "Alberto Núñez Feijóo, en marzo de 2024."
+        },
+        "link": {
+          "url": "https://theobjective.com/espana/politica/2026-12-01/feijoo-investidura-vox-negociacion/",
+          "source": "The Objective"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Lo fácil y lo difícil de un pacto PP-Vox",
+          "columns": [
+            { "label": "Contexto", "text": "Según <em>Libertad Digital</em>, los dos partidos coinciden en mucho: Ceuta como prioridad —retorno de inmigrantes, refuerzo de la frontera y despliegue de la Armada—, rebajas fiscales, desregulación, derogar la Ley de Memoria Democrática, renovar RTVE y destituir al presidente del CIS, José Félix Tezanos. Los escollos están en la inmigración (la «prioridad nacional» y la «remigración» que defiende Vox frente al arraigo), las políticas de igualdad y los Presupuestos: siguen prorrogados los de 2022. Además, sin tres quintos en el Senado no pueden renovar el Tribunal Constitucional en solitario." },
+            { "label": "Qué vigilar", "text": "La constitución de las Cortes, que varios medios sitúan el 23 de diciembre, será la primera prueba: el reparto de la Mesa del Congreso adelanta el tipo de relación. Si Vox consigue una vicepresidencia de la Cámara y una agenda escrita, la coalición formal será más probable. Si se queda fuera, puede apostar por un apoyo externo a cambio de un programa." }
+          ],
+          "key": "La política exterior y de defensa apenas aparece en la lista de acuerdos y desacuerdos. Fíjate en cómo se reparte Exteriores y si el pacto menciona la OTAN, Ucrania o el gasto en defensa: de ahí depende la contribución española a la ESA y a programas como IRIS²."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Junts · 30 nov",
+              "title": "Turull pide autocrítica, pero dice que Junts ha «aguantado el golpe»",
+              "text": "Tras la primera ejecutiva posterior al 29-N, el secretario general de Junts reconoció la necesidad de hacer autocrítica por el peor resultado del partido en unas generales: cinco diputados, dos menos que en 2023, y quinta fuerza en Catalunya con el 10,1 %, por detrás de PP y Vox. Aun así, subrayó que han ganado unos 30.000 votos y culpó a Sánchez: «Pedro Sánchez anticipó la elecciones y con ello la llegada de PP-Vox. Nosotros no tenemos ninguna responsabilidad». Junts no hará «ningún movimiento» con PP ni con Vox, y Turull advirtió a Salvador Illa de que ignorar a su partido en el Parlament alimenta a la derecha. Puigdemont, que no pudo conectarse a la reunión, volverá a Catalunya el 12 de diciembre y dará una conferencia el 17.",
+              "link": { "url": "https://www.infobae.com/espana/agencias/2026/11/30/turull-afirma-que-deben-hacer-autocritica-en-junts-pero-cree-que-han-aguantado-el-golpe/", "source": "Infobae / Europa Press" }
+            },
+            {
+              "kicker": "PP · Vox, 1 dic",
+              "title": "Ceuta, Tezanos e inmigración: el mapa de la negociación",
+              "text": "Según <em>Artículo 14</em>, Vox llega con propuestas ya preparadas: desregulación —cifra en 70.000 millones de euros el coste de la burocracia—, «prioridad nacional», «remigración», rebajas fiscales y Ceuta como «segunda misión». <em>Libertad Digital</em> coincide en que Ceuta es la prioridad compartida. Feijóo felicitó a Abascal por ser «el partido que más subía en porcentaje de votos y diputados»; Abascal promete «un cambio profundo y tranquilo». Queda abierta la posición del PSOE, ya dirigido por una gestora: Turull, de Junts, dice que le corresponde a él decidir si se abstiene para facilitar un Gobierno del PP en solitario.",
+              "link": { "url": "https://www.libertaddigital.com/espana/politica/2026-12-01/los-temas-que-pp-y-vox-pactaran-facilmente-y-los-principales-escollos-7499976/", "source": "Libertad Digital" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "Alemania · NewSpace, 30 nov",
+        "title": "Isar Aerospace presenta un cohete pesado reutilizable para 2031",
+        "dek": "Spectrum Super Heavy medirá 101 metros y podrá llevar 50 toneladas a órbita baja: más de 40 veces lo que carga hoy el Spectrum de la empresa bávara.",
+        "body": [
+          "La empresa de Múnich lo anunció el lunes en la inauguración de su nueva sede y fábrica en Vaterstetten: 40.000 metros cuadrados preparados para producir hasta 40 cohetes Spectrum al año. El nuevo lanzador tendrá 7 metros de diámetro, una primera etapa reutilizable, tanques de acero y motores de combustión por etapas de flujo completo alimentados con metano y oxígeno líquidos, la misma arquitectura que el Starship de SpaceX. Isar sitúa el primer vuelo de prueba «en un plazo de cinco años»; <em>European Spaceflight</em> concreta el objetivo en 2031. La compañía admite que por ahora los detalles son escasos.",
+          "El anuncio llega menos de tres meses después del primer vuelo orbital con éxito del Spectrum, en septiembre: el primer lanzamiento comercial que alcanzó la órbita desde Europa continental. Isar dice tener su manifiesto de lanzamientos vendido hasta 2028 y 2029 «llenándose rápidamente», con contratos como los de SEOPS o Planet. «El lanzamiento es solo la primera capa de una ambición mucho mayor», resumió su consejero delegado, Daniel Metzler, que descarta por ahora salir a bolsa."
+        ],
+        "link": {
+          "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
+          "source": "European Spaceflight"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Lo que Europa puede subir a órbita",
+          "note": "Carga máxima a órbita baja (LEO), en toneladas",
+          "bars": [
+            { "label": "Spectrum Super Heavy (Isar, 2031*)", "value": 50, "display": "50 t", "highlight": true },
+            { "label": "Ariane 64 (ArianeGroup)", "value": 21.6, "display": "21,6 t", "highlight": false },
+            { "label": "Ariane 62 (ArianeGroup)", "value": 10.3, "display": "10,3 t", "highlight": false },
+            { "label": "Spectrum (Isar, en servicio)", "value": 1.2, "display": "1,2 t", "highlight": false }
+          ],
+          "footnote": "Fuentes: Isar Aerospace vía Via Satellite y European Spaceflight (30 nov 2026); ESA, fichas técnicas de Ariane 6. * Objetivo de la empresa, sin vuelo de prueba."
+        },
+        {
+          "type": "analysis",
+          "title": "Un lanzador pesado privado, la pieza que le falta a Europa",
+          "columns": [
+            { "label": "Contexto", "text": "Europa tardó años en sustituir el Ariane 5, y su Ariane 6 no es reutilizable. Mientras tanto, la constelación IRIS², las misiones lunares de la ESA y cualquier estación o carguero propios necesitarán capacidad pesada y barata. El Desafío Europeo de Lanzadores de la ESA ya premia a empresas como Isar con contratos de servicio. Spectrum Super Heavy es la primera propuesta privada europea de un lanzador de su tamaño y apunta directamente a las constelaciones y a la infraestructura en órbita." },
+            { "label": "Qué vigilar", "text": "La financiación: un cohete así cuesta miles de millones, y Metzler descarta salir a bolsa. Habrá que ver si Alemania y la ESA lo apoyan con contratos de anclaje, como hizo la NASA con SpaceX. También el calendario real: el Starship, con mucho más dinero detrás, necesitó más de una década desde su presentación hasta su primera recuperación en órbita." }
+          ],
+          "key": "Para tu TFG, este es el argumento industrial de la autonomía estratégica. Sin un lanzador pesado y reutilizable propio, Europa depende de Falcon y Starship para desplegar IRIS² a buen precio y para participar en la logística lunar en igualdad de condiciones."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "NASA · Voyager 1, 30 nov",
+              "title": "Un fallo de comunicaciones deja a Voyager 1 sin enviar datos",
+              "text": "La NASA sigue investigando un problema que impide a la sonda enviar datos a la Tierra, según <em>SpaceNews</em>. El fallo ha ensombrecido el hito alcanzado el 18 de noviembre, cuando Voyager 1 se convirtió en el primer objeto humano situado a un día luz de la Tierra, a unos 26.000 millones de kilómetros. A esa distancia, cada orden tarda 24 horas en llegar y otras 24 en confirmarse. La NASA no ha detallado la causa.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/1280px-Voyager_spacecraft.jpg",
+                "alt": "Ilustración de la sonda Voyager con su gran antena parabólica blanca y sus brazos de instrumentos sobre fondo negro",
+                "credit": "NASA/JPL · Dominio público",
+                "caption": "Recreación de una sonda Voyager en vuelo."
+              },
+              "link": { "url": "https://spacenews.com/nasa-troubleshoots-voyager-1-communications-glitch-during-mission-milestone/", "source": "SpaceNews" }
+            },
+            {
+              "kicker": "Arianespace · Kourou, 17 dic",
+              "title": "El último Ariane 6 del año llevará el Metop-SG-B1",
+              "text": "Arianespace fija para el 17 de diciembre a las 21.36, hora de Kourou (madrugada del 18 en España), el vuelo VA272. Un Ariane 62 pondrá en órbita el satélite meteorológico europeo Metop-SG-B1, construido por Airbus Defence and Space para la ESA y operado por EUMETSAT. Será el undécimo vuelo de Ariane 6 y, previsiblemente, el último de 2026, después de la misión del 24 de noviembre con 36 satélites Amazon Leo.",
+              "link": { "url": "https://europeanspaceflight.com/arianespace-completes-10th-ariane-6-flight-with-next-expected-on-17-december/", "source": "European Spaceflight" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "44 años",
+            "text": "Los que llevaba un líder norcoreano sin hacer una visita de Estado a China, según el <em>Seoul Economic Daily</em>. Kim Jong-un llega hoy a Pekín."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              { "when": "2 dic", "what": "ESA · Publicación del catálogo Gaia DR4 · 3 dic, fin de la visita de Kim a China" },
+              { "when": "6 dic", "what": "Israel · Plazo de Eisenkot para formar Gobierno · 12 dic, regreso de Puigdemont" },
+              { "when": "14–15 dic", "what": "Miami · Cumbre del G20, con Trump y Xi" },
+              { "when": "17 dic", "what": "Kourou · Ariane 6 VA272 con Metop-SG-B1 · 17–18 dic, Consejo Europeo" }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Usa el anuncio de Isar para matizar la tesis de la dependencia: Europa tiene ingenieros y empresas capaces, pero le falta un comprador público que asuma riesgos, como hizo la NASA con sus contratos comerciales. Compáralo con el papel del Desafío Europeo de Lanzadores en la política espacial de la UE y de la ESA."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Isar tiene el manifiesto lleno hasta 2028: la demanda de lanzamiento pequeño europeo supera la oferta. Hay hueco para integradores y agregadores de carga útil que reserven capacidad y la revendan a operadores de cubesats, y para proveedores de servicios de tierra y de lanzamiento en Andøya y en los nuevos puertos espaciales europeos."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: SBS News / AFP (16 nov), ABC News / AP (1 dic), UPI (30 nov), Straits Daily Brief (1 dic), Courthouse News (30 nov), The Korea Times / Yonhap (1 dic), Seoul Economic Daily (1 dic), The Objective (1 dic), Artículo 14 (1 dic), Libertad Digital (1 dic), Infobae / Europa Press (30 nov), Ara (30 nov), European Spaceflight (30 nov), Via Satellite (30 nov), SpaceNews (30 nov), NASA, ESA. La fecha de constitución de las Cortes, el 23 de diciembre, procede de varios medios y está pendiente de confirmación oficial. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 01.12.2026."
+}
