@@ -1,0 +1,356 @@
+{
+  "number": 29,
+  "week": 49,
+  "date": "2026-12-02",
+  "dateLabel": "Miércoles, 2 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Rusia lanza sobre Kyiv cuatro misiles balísticos, 36 de crucero y casi cien drones: cinco muertos en la capital, la residencia del embajador británico dañada y ningún balístico interceptado. Londres convoca al encargado de negocios ruso y Rubio admite que Ucrania se queda sin interceptores.",
+      "Kim Jong-un y Xi Jinping sellan en Pekín su «amistad tradicional» sin mencionar el programa nuclear, mientras en Israel Eisenkot rechaza la rotación que le ofrecía Netanyahu y suma a Bennett a su coalición a cuatro días de que expire su mandato.",
+      "El PP baraja ceder cuatro ministerios a Vox y reservarse Defensa, Interior, Exteriores y Hacienda; Rutte ya ha escrito a Feijóo. Hoy, Gaia publica su gran catálogo de la Vía Láctea y un informe de Reuters revela una prueba china de arma antisatélite en órbita."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Reino Unido, 1 dic",
+        "title": "Ataque de día sobre Kyiv: ningún balístico interceptado y la residencia británica, alcanzada",
+        "dek": "Cuatro misiles balísticos, 36 de crucero y casi cien drones en una sola oleada. Cinco muertos en la capital, 63 heridos y Londres convoca al representante ruso.",
+        "body": [
+          "Zelenski había advertido a primera hora del martes de un posible ataque con misiles balísticos, y poco después sonaron las explosiones en Kyiv. Según la Fuerza Aérea ucraniana, Rusia lanzó 36 misiles de crucero —23 fueron derribados— y cuatro balísticos, ninguno de ellos interceptado. Los Servicios de Emergencia (DSNS) cifran en al menos cinco los muertos y en 63 los heridos en la capital, donde resultaron dañados edificios de viviendas, un hospital, una guardería e infraestructuras críticas. El alcalde, Vitali Klitschko, informó de cortes de electricidad, calefacción y agua. Las autoridades cerraron durante horas los puentes sobre el Dniéper, lo que colapsó el tráfico. En Cherkasy, el ataque dañó un puente clave sobre el río y dejó 12 heridos; en Zaporiyia murió una persona.",
+          "Fragmentos de dron alcanzaron la residencia del embajador británico, Neil Crompton, sin causar heridos. El primer ministro, Andy Burnham, habló de un ataque ruso «temerario», y el ministro de Exteriores, Ed Miliband, convocó al encargado de negocios ruso. La embajada rusa en Londres niega haber apuntado a la residencia y recuerda a los diplomáticos un aviso de mayo para que abandonen Kyiv. El secretario de Estado de EE.UU., Marco Rubio, reconoció la escasez crítica de interceptores en Ucrania: «Tenemos algunas ideas sobre cómo podríamos ayudarles. Puede que pronto haya noticias», dijo, aunque citó la demanda de Oriente Medio y la capacidad de producción limitada."
+        ],
+        "quote": {
+          "text": "Sabemos lo que pretende Rusia: quiere quebrar a Ucrania y aprovecha que, por desgracia, faltan medios de defensa aérea y hay retrasos en las entregas de los socios.",
+          "author": "Volodímir Zelenski · Presidente de Ucrania, en redes sociales"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Pivdennyi_%28Southern%29_Bridge_in_Kiev.jpg",
+          "alt": "El puente Pivdennyi, con su gran pilono atirantado, cruzando el río Dniéper en Kyiv",
+          "credit": "Олег Тоцкий (tov_tob) · Wikimedia Commons · CC BY-SA 3.0",
+          "caption": "El puente Pivdennyi (Sur) de Kyiv. Los puentes sobre el Dniéper se cerraron durante horas por el ataque del martes."
+        },
+        "link": {
+          "url": "https://www.kyivpost.com/post/91792",
+          "source": "Kyiv Post"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "40",
+              "label": "misiles lanzados contra Kyiv (36 de crucero y 4 balísticos)"
+            },
+            {
+              "value": "23",
+              "label": "misiles de crucero derribados"
+            },
+            {
+              "value": "0",
+              "label": "balísticos interceptados"
+            },
+            {
+              "value": "63",
+              "label": "heridos en la capital, con al menos 5 muertos"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "La guerra de los interceptores",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El dato que importa del martes es el cero: ningún misil balístico derribado. Contra ellos solo sirven sistemas como el Patriot, cuyos interceptores escasean porque EE.UU. y sus aliados del Golfo los han consumido en la guerra con Irán. Rusia lo sabe y combina balísticos, misiles de crucero y drones baratos para saturar las defensas, justo cuando Kyiv entra en el invierno con la red eléctrica muy castigada. Las conversaciones de paz que impulsa Washington siguen sin avances."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Los ministros de Exteriores de la OTAN se reúnen hoy en Bruselas, con Rutte al frente, y las «noticias» que anticipó Rubio sobre interceptores pueden llegar en ese marco. Habrá que ver también si Europa acelera su propia producción de misiles antiaéreos y si Londres va más allá de la protesta diplomática tras el daño a su residencia."
+            }
+          ],
+          "key": "La escasez de interceptores es un caso de manual de dependencia de capacidades estadounidenses, igual que en el espacio. Si tu TFG compara sectores, la defensa aérea muestra qué pasa cuando Europa compra en lugar de producir: llega tarde y en la cola de las prioridades de Washington."
+        },
+        {
+          "type": "analysis",
+          "title": "Kim en Pekín: amistad renovada y silencio nuclear",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Xi recibió a Kim con guardia de honor y banda militar en el Gran Palacio del Pueblo y conversaron unas dos horas. Es la primera visita de Estado de un líder norcoreano desde la de Kim Il-sung en 1982. Xi le prometió el «apoyo firme» de Pekín y Kim habló de convertir la relación en la «más especial, sincera y duradera». Las crónicas oficiales no mencionan el programa nuclear. Según la ABC australiana, Kim elogió a China por acoger el mes pasado en Shenzhen, al cierre de la APEC, una reunión a tres con Trump y Putin."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Los expertos consultados por la ABC leen la visita como un reequilibrio: Kim quiere demostrar que no se ha metido en la «órbita de Rusia», a la que ha enviado soldados y armas para la guerra de Ucrania, y asegurarse ayuda económica de China, de donde procede cerca del 90 % de su comercio legal. Para Pekín, se trata de seguir siendo el actor central de la península antes de la cumbre del G20 en Miami."
+            }
+          ],
+          "key": "El silencio de Pekín sobre el arsenal norcoreano es otra señal de que China fija sus propias normas en lugar de suscribir las occidentales. El mismo patrón aparece en el espacio, donde la ILRS sino-rusa capta socios al margen de los Acuerdos Artemis."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "China · Corea del Norte, 1 dic",
+              "title": "Xi y Kim prometen reforzar la cooperación en «soberanía y seguridad»",
+              "text": "La ceremonia de bienvenida en el Gran Palacio del Pueblo fue la propia de un jefe de Estado, como las que Pekín reserva a sus socios principales. Xi aseguró que la importancia que el Partido y el Gobierno chinos conceden a la «amistad tradicional» con Pionyang «no cambiará». Duyeon Kim, del Instituto Asan de Seúl, cree que Kim busca ayuda económica a largo plazo para cubrirse ante la incertidumbre de su relación con Putin, o incluso ante el final de su contribución a la guerra de Ucrania. No se han publicado acuerdos concretos. La visita termina el jueves.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Great_Hall_of_the_People_%2820210619085952%29.jpg/1280px-Great_Hall_of_the_People_%2820210619085952%29.jpg",
+                "alt": "Fachada del Gran Palacio del Pueblo en Pekín, con su columnata y el emblema nacional chino",
+                "credit": "N509FZ · Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "El Gran Palacio del Pueblo, donde Xi recibió a Kim el martes."
+              },
+              "link": {
+                "url": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058",
+                "source": "ABC News (Australia)"
+              }
+            },
+            {
+              "kicker": "Israel, 30 nov – 1 dic",
+              "title": "Eisenkot rechaza la rotación con Netanyahu y suma a Bennett",
+              "text": "«Esto no es unidad», dijo el lunes el líder de Yashar, Gadi Eisenkot, tras casi tres semanas de negociaciones. Según él, la propuesta del Likud —en la que Netanyahu aceptaba por primera vez ser el segundo en una rotación— obligaba a renunciar a la comisión de investigación estatal sobre el 7 de octubre y a la ley de reclutamiento de ultraortodoxos, y mantenía a Ben-Gvir en el poder. El martes cerró un acuerdo de coalición con el partido de Naftali Bennett, tras los firmados con Liberman y Golan. Pero su bloque solo suma 48 de 120 escaños: necesita votos o abstenciones de partidos árabes o ultraortodoxos. Su mandato expira el 6 de diciembre, prorrogable dos semanas. Según AP, Netanyahu pidió permiso a Trump para atacar Irán esta semana y Trump se lo negó.",
+              "link": {
+                "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916614",
+                "source": "The Jerusalem Post"
+              }
+            },
+            {
+              "kicker": "Irán · Ormuz, 1 dic",
+              "title": "Teherán dice que tres petroleros han chocado con minas; Washington lo niega",
+              "text": "La Armada de la Guardia Revolucionaria aseguró que tres petroleros chocaron con minas frente a la costa norte de Omán cuando intentaban salir del estrecho por una «ruta sur no autorizada». Un alto cargo estadounidense dijo a ABC News que es falso y que ningún barco ha sido alcanzado en las últimas 24 horas; la agencia británica UKMTO no emitió alertas. Trump zanjó: «No buscamos un acuerdo de ninguna manera». Según el <em>Wall Street Journal</em>, Irán amplía sus objetivos a los remolcadores que ayudan a sacar el crudo del Golfo, y en Yemen los hutíes han lanzado misiles de crucero contra Riad.",
+              "link": {
+                "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+                "source": "ABC News"
+              }
+            },
+            {
+              "kicker": "ONU, 1 dic",
+              "title": "La emiratí Lana Nusseibeh se perfila para suceder a Guterres",
+              "text": "En la última votación orientativa del Consejo de Seguridad, la diplomática de Emiratos Árabes Unidos obtuvo ocho apoyos, uno menos de los nueve necesarios, y la oposición de un solo miembro con derecho a veto. La costarricense Rebeca Grynspan suma 11 apoyos, pero tiene en contra a dos de los cinco permanentes. No se ha revelado qué países vetan a cada una. El nuevo secretario general debe tomar posesión el 1 de enero de 2027.",
+              "link": {
+                "url": "https://www.foreignexchanges.news/p/world-roundup-december-1-2026",
+                "source": "Foreign Exchanges"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "4",
+        "statLabel": "ministerios que el PP baraja ceder a Vox en un Gobierno que podría quedarse en 15, según Estrella Digital",
+        "title": "Feijóo quiere a Vox dentro del Gobierno, pero se guarda Defensa, Interior, Exteriores y Hacienda",
+        "body": [
+          "Feijóo y Abascal ya han hablado, unas 48 horas después de la noche electoral. Según fuentes del PP citadas por <em>Estrella Digital</em>, la intención de Feijóo es incorporar a Vox al Consejo de Ministros, no limitarse a un acuerdo de investidura, y en Génova se habla de cuatro carteras en un Ejecutivo que podría reducirse a 15. Las llamadas «de Estado» —Defensa, Interior, Exteriores y Hacienda— quedarían para los populares. No hay nombres ni reparto cerrado, y tampoco se sabe si Abascal ocuparía algún puesto. El objetivo sigue siendo una investidura en la primera quincena de enero, en la primera votación. PP (132) y Vox (52) suman 184 escaños, 186 con los dos de UPN.",
+          "Vox pide prudencia: en redes sociales llamó «especulaciones interesadas» a lo publicado sobre sus exigencias. Abascal ha advertido a Feijóo contra cualquier tentación de apoyarse en «los restos del PSOE», porque una abstención socialista, a su juicio, traicionaría a los votantes de la derecha. En el PSOE, que aún no ha formado su gestora, varios dirigentes consultados por <em>The Objective</em> defienden abstenerse para dejar a Vox fuera del Gobierno, aunque admiten que la militancia lo vería con malos ojos."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Debate_Electoral_de_Santiago_Abascal_en_la_Academia_de_Televisi%C3%B3n_27%C2%B711%C2%B72026_-_55682967547.jpg/1280px-Debate_Electoral_de_Santiago_Abascal_en_la_Academia_de_Televisi%C3%B3n_27%C2%B711%C2%B72026_-_55682967547.jpg",
+          "alt": "Santiago Abascal durante el debate electoral en la Academia de Televisión",
+          "credit": "Vox España · Wikimedia Commons · CC0",
+          "caption": "Santiago Abascal, en el debate electoral de la Academia de Televisión, el 27 de noviembre."
+        },
+        "link": {
+          "url": "https://www.estrelladigital.es/espana/negociacion-pp-vox-feijoo-abascal-cuatro-ministerios-investidura-enero/20261201193523454457.html",
+          "source": "Estrella Digital"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Defensa, la cartera que el PP no suelta",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Que el PP quiera quedarse con Defensa y Exteriores no es casual: el nuevo Gobierno heredará el compromiso de la cumbre de La Haya de 2025, que fija invertir el 5 % del PIB en defensa en diez años, y la carta en la que Sánchez comunicó a Rutte que a España le bastaba con el 2,1 %. Washington ya ha avisado de que espera que el próximo Ejecutivo «siga aumentando» el gasto. Según <em>Estrella Digital</em>, el programa del PP no fija un porcentaje y Feijóo quiere auditar primero las cuentas."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Los Presupuestos de 2027, que Feijóo se ha comprometido a aprobar en primavera, serán la primera prueba: ahí se verá si la defensa sube de forma significativa. Antes, el 23 de diciembre se constituyen las Cortes, y el sábado 5 el PSOE prevé formar su gestora, que tendrá que decidir qué hace en la investidura."
+            }
+          ],
+          "key": "Un Ejecutivo más alineado con el 5 % puede elevar la partida espacial de Defensa y la aportación española a programas como IRIS² o a la ESA. Fíjate en quién dirige Defensa y en si el pacto PP-Vox menciona el espacio: es un indicador directo para tu TFG y para el mercado al que apuntas."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "OTAN · EE.UU., 1 dic",
+              "title": "Rutte escribe a Feijóo y Washington pide más gasto en defensa",
+              "text": "El secretario general de la OTAN dijo en Bruselas que ha enviado un mensaje a Feijóo y que está «deseando trabajar con él», pero que antes debe formar Gobierno: «Dejemos que primero se ponga al frente del Gobierno antes de que yo empiece aquí a decir qué hay que hacer». También llamó «amigo cercano» a Sánchez. Un alto cargo del Departamento de Estado fue más directo: «España destina más del 2 % a defensa, y creo que el nuevo Gobierno, como es de esperar, seguirá esa trayectoria». Hoy se reúnen en Bruselas los ministros de Exteriores de la Alianza, con José Manuel Albares en funciones.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Mark_Rutte_2025_%28cropped%29.jpg",
+                "alt": "Retrato de Mark Rutte, secretario general de la OTAN, con traje oscuro",
+                "credit": "U.S. Secretary of Defense · Wikimedia Commons · Dominio público",
+                "caption": "Mark Rutte, secretario general de la OTAN, en 2025."
+              },
+              "link": {
+                "url": "https://www.infobae.com/america/agencias/2026/12/01/rutte-contacta-a-feijoo-y-desea-trabajar-estrechamente-con-el-proximo-presidente-de-espana/",
+                "source": "Infobae / EFE"
+              }
+            },
+            {
+              "kicker": "PSOE, 1 dic",
+              "title": "El debate de la abstención llega a Ferraz",
+              "text": "«La única forma de que Vox no esté en el Gobierno es facilitando la investidura de Feijóo», resume un alto cargo socialista a <em>The Objective</em>. El PNV lo había planteado el lunes. Ferraz evita pronunciarse y deja la decisión a la nueva dirección, mientras la secretaria de Organización, Rebeca Torró, sondea a los territorios para componer la gestora. Según el mismo medio, la mayoría de la militancia prefiere no caer en esa «trampa» y ofrecer al PP grandes pactos de Estado.",
+              "link": {
+                "url": "https://theobjective.com/espana/politica/2026-12-01/dirigentes-psoe-investidura-feijoo-vox/",
+                "source": "The Objective"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "ESA · Gaia, 2 dic",
+        "title": "Gaia publica hoy el mapa más detallado de la Vía Láctea",
+        "dek": "El cuarto catálogo de la misión europea reúne unos 2.800 millones de fuentes y 400 terabytes: cuarenta veces el volumen de la entrega anterior.",
+        "body": [
+          "El archivo de Gaia, alojado en el Centro Europeo de Astronomía Espacial (ESAC), en Villanueva de la Cañada (Madrid), lleva cerrado desde el 25 de noviembre y reabre hoy a las 12.00 con el Data Release 4 (DR4), la primera gran entrega de la misión. Reúne las observaciones de los primeros 66 meses, de julio de 2014 a enero de 2020: casi el doble que el DR3. Según la documentación técnica de la ESA, publica todas las detecciones procesadas —unos 2.800 millones de entradas—, de las cuales unos 2.000 millones tienen astrometría y fotometría de alta precisión, y por primera vez incluye las series temporales de cada medición. Entre las 14.45 y las 16.30, la ESA presentará los resultados en directo.",
+          "La novedad no es solo el tamaño. Con las mediciones individuales, los astrónomos podrán detectar estrellas dobles, planetas que hacen oscilar a su estrella y cambios de brillo que antes quedaban ocultos en los promedios. Gaia, lanzado en 2013 y ya retirado, está detrás del Premio Kavli de Astrofísica de 2026, concedido por demostrar que la Vía Láctea creció absorbiendo otras galaxias. El próximo catálogo, el DR5, no llegará antes de finales de 2030."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/The_best_Milky_Way_map%2C_by_Gaia_ESA505408_-_The_best_Milky_Way_map_by_Gaia.jpg/1280px-The_best_Milky_Way_map%2C_by_Gaia_ESA505408_-_The_best_Milky_Way_map_by_Gaia.jpg",
+          "alt": "Mapa de la Vía Láctea elaborado con datos de Gaia, con el disco galáctico como una franja brillante de estrellas y polvo",
+          "credit": "ESA/Gaia/DPAC · Wikimedia Commons · CC BY-SA 3.0 IGO",
+          "caption": "Mapa de la Vía Láctea elaborado con datos de catálogos anteriores de Gaia."
+        },
+        "link": {
+          "url": "https://www.cosmos.esa.int/web/gaia/news-2026",
+          "source": "ESA · Gaia Mission News"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "El salto de Gaia en datos",
+          "note": "Volumen de datos publicado por entrega, en terabytes",
+          "bars": [
+            {
+              "label": "Gaia DR4 (2 dic 2026, 66 meses)",
+              "value": 400,
+              "display": "≈400 TB",
+              "highlight": true
+            },
+            {
+              "label": "Gaia DR3 (2022, 34 meses)",
+              "value": 10,
+              "display": "≈10 TB",
+              "highlight": false
+            }
+          ],
+          "footnote": "Fuentes: ESA, Gaia DR4 content; Lohrmann-Observatorium (TU Dresden), vía CASRAI (nov 2026). Cifras aproximadas."
+        },
+        {
+          "type": "analysis",
+          "title": "China prueba un arma antisatélite en órbita",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Según Reuters, que cita a cuatro fuentes anónimas, China probó a finales de octubre un arma en órbita baja, a unos cientos de kilómetros de altura. Una de las fuentes la describe como parte de un sistema cinético, capaz de atacar otro satélite con un misil o un proyectil, y que llevaba meses en órbita. Dos fuentes dicen que la prueba no generó escombros peligrosos. El Pentágono confirmó que estaba al tanto: el episodio «demuestra que el espacio se trata como un ámbito de combate». La embajada china dice desconocer la prueba y que Pekín se opone a una carrera armamentística en el espacio."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Una prueba sin escombros es un cambio respecto al derribo de 2007, que generó una de las mayores nubes de basura orbital de la historia: muestra la capacidad sin pagar el coste diplomático. Llega mientras el propio Pentágono reconoce que EE.UU. también tiene armas en el espacio. Para Europa, cuyos satélites militares y de navegación son menos y menos protegidos, eleva el valor de la vigilancia espacial propia y de constelaciones redundantes."
+            }
+          ],
+          "key": "Este caso encaja en el bloque de seguridad de tu TFG: la «fase normativa» lunar no se puede separar de la militarización de la órbita terrestre. Útil para contrastar el discurso chino en COPUOS con su práctica, y para argumentar por qué IRIS² y la vigilancia espacial europea son cuestiones de autonomía."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "ESA · Roma, 15 dic",
+              "title": "Europa vota en dos semanas si da el primer paso hacia sus propios astronautas",
+              "text": "Los ministros de los 23 Estados de la ESA se reúnen el 15 de diciembre en Roma, en una reunión ministerial intermedia, para decidir si lanzan el primer programa europeo de vuelo tripulado autónomo. No se votan los 10.000 millones de euros que costaría en diez años, sino 280 millones para trabajos preparatorios, liberados por la pausa de la NASA en la Gateway lunar y en Mars Sample Return. La suscripción completa llegaría en la ministerial de 2028.",
+              "link": {
+                "url": "https://casrai.org/news/esa-intermediate-ministerial-rome-10-billion-human-spaceflight-2026",
+                "source": "CASRAI / The Guardian"
+              }
+            },
+            {
+              "kicker": "NASA · Artemis",
+              "title": "Artemis III se queda en órbita terrestre; el alunizaje pasa a 2028",
+              "text": "Con el plan revisado, Artemis III ya no intentará alunizar: volará en 2027 en órbita baja para ensayar el acoplamiento con los módulos de aterrizaje comerciales de SpaceX y Blue Origin. El primer alunizaje tripulado de la era Artemis pasa a Artemis IV, previsto para 2028. China, por su parte, prepara la misión Chang’e-7 al polo sur lunar, cuyo lanzamiento varios medios sitúan ya en 2027, sin fecha oficial.",
+              "link": {
+                "url": "https://www.skyatnightmagazine.com/news/artemis-iii-wont-land-on-moon",
+                "source": "BBC Sky at Night Magazine"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "400 TB",
+            "text": "El volumen del catálogo Gaia DR4 que la ESA publica hoy desde su centro de Villanueva de la Cañada, cuarenta veces el de la entrega anterior."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "2–3 dic",
+                "what": "Bruselas · Ministros de Exteriores de la OTAN · 3 dic, prueba de sirenas de riesgo químico y ES-Alert en Tarragona (10 h)"
+              },
+              {
+                "when": "5–6 dic",
+                "what": "PSOE · Constitución de la gestora · 6 dic, expira el mandato de Eisenkot (prorrogable)"
+              },
+              {
+                "when": "14–15 dic",
+                "what": "Miami · Cumbre del G20 · 15 dic, Roma, ministerial de la ESA sobre vuelo tripulado"
+              },
+              {
+                "when": "17–23 dic",
+                "what": "Kourou · Ariane 6 VA272 con Metop-SG-B1 · 23 dic, constitución de las Cortes"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "La ministerial de Roma es un caso de estudio perfecto: la ESA justifica el vuelo tripulado con la «incertidumbre» de EE.UU. y lo financia con el dinero liberado por las pausas de la NASA. Compara el coste de 10.000 millones con los 5.000 de seguir comprando servicios: es la cuantificación más clara del precio de la autonomía que vas a encontrar este año."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Gaia DR4 abre 400 TB de datos públicos que pocos grupos pueden procesar. Hay hueco para servicios de computación y análisis en la nube orientados a universidades y observatorios. Y si Roma aprueba los 280 millones, los primeros contratos de arquitectura tripulada irán a integradores y a pymes de subsistemas: conviene seguir quién se posiciona antes de 2028."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Kyiv Post (1 dic), NBC News / AP (1 dic), ABC News Australia (2 dic), The Jerusalem Post (30 nov), ABC News / AP (29 nov y 1 dic), Foreign Exchanges (1 dic), Estrella Digital (1 dic), The Objective (1 dic), Infobae / EFE (1 dic), ESA Gaia Mission News, CASRAI (nov 2026), The Guardian vía CASRAI (29 nov), Yahoo News / Reuters (1 dic), BBC Sky at Night Magazine, Ajuntament de Tarragona. La prueba antisatélite china procede de fuentes anónimas citadas por Reuters y no ha sido confirmada por Pekín. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 02.12.2026."
+}
