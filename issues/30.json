@@ -1,0 +1,430 @@
+{
+  "number": 30,
+  "week": 49,
+  "date": "2026-12-03",
+  "dateLabel": "Jueves, 3 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Rusia golpea a plena luz del día el centro de Kyiv mientras la OTAN se reúne en Bruselas: un dron alcanza la entrada de la embajada alemana, la Ópera Nacional suspende funciones y al menos 24 personas mueren en toda Ucrania. Rubio avisa de que la guerra puede extenderse y Rutte admite que no hay consenso para derribar misiles sobre territorio ucraniano.",
+      "En Israel, el ministro de Defensa acusa al bloque de Eisenkot de querer un Gobierno en minoría con apoyo árabe para impedir un ataque conjunto con EE.UU. contra Irán; en Sudán, Emiratos abandona el grupo mediador Quad.",
+      "Feijóo exige a Vox un compromiso por escrito para aprobar los cuatro Presupuestos de la legislatura antes de la investidura; Illa promete defender el autogobierno ante un Gobierno PP-Vox. Gaia publica su catálogo DR4, con 23 nuevos agujeros negros dormidos."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Alemania, 2 dic",
+        "title": "Un dron en la puerta de la embajada alemana y la Ópera de Kyiv, alcanzada",
+        "dek": "Ataques diurnos sobre el centro histórico de la capital y una estación de autobuses de Járkov. Al menos 24 muertos en todo el país, mientras los aliados debatían en Bruselas cómo ayudar a Ucrania a pasar el invierno.",
+        "body": [
+          "Durante todo el miércoles, Rusia atacó Kyiv con drones Shahed y misiles. Según el Ministerio de Defensa ucraniano, uno de los drones impactó junto a la entrada de la embajada de Alemania, y el ministro de Exteriores alemán, Johann Wadephul, confirmó los daños cuando estaba reunido con sus colegas de la OTAN. El ataque alcanzó también el centro histórico, cerca de la Ópera Nacional, un edificio de más de un siglo que ha suspendido sus funciones. Entre los muertos está Oleksandr Melnyk, de 80 años, contrabajista de su orquesta desde 1980. Los Servicios de Emergencia cifran en diez los muertos en la capital —nueve, según el alcalde Klitschko— y en más de 50 los heridos.",
+          "En Járkov, un ataque contra la estación de autobuses, llena a primera hora, mató a seis personas e hirió a una docena. Según France 24, el ministro del Interior, Iván Vyhivskyi, eleva el balance nacional a 24 muertos y 90 heridos. Un ataque dejó sin luz a Chernígov, una ciudad de más de 200.000 habitantes, con temperaturas de seis grados bajo cero. La portavoz de Exteriores rusa, María Zajárova, respondió a las quejas por los daños en la residencia del embajador británico, del lunes, que Rusia «no es responsable» de lo que hagan las defensas antiaéreas ucranianas. Austria, Países Bajos y Suecia han denunciado daños o explosiones junto a sus misiones en Kyiv en las últimas semanas. Este jueves por la mañana, otro ataque mató a tres personas en la capital, según Klitschko."
+        ],
+        "quote": {
+          "text": "Esto demuestra la doblez con la que actúa Putin.",
+          "author": "Johann Wadephul · Ministro de Exteriores de Alemania, tras el ataque a su embajada"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kyiv_Ukraine_-_September_2012_Opera_House.jpg/1280px-Kyiv_Ukraine_-_September_2012_Opera_House.jpg",
+          "alt": "Fachada de la Ópera Nacional de Ucrania, en Kyiv, con su pórtico de arcos y la cúpula central",
+          "credit": "Sharon Hahn Darlin · Wikimedia Commons · CC BY 2.0",
+          "caption": "La Ópera Nacional de Ucrania, en Kyiv, en 2012. El teatro ha suspendido sus funciones tras el ataque del miércoles."
+        },
+        "link": {
+          "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+          "source": "France 24"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "24",
+              "label": "muertos en Ucrania el miércoles, según el Ministerio del Interior"
+            },
+            {
+              "value": "10",
+              "label": "muertos en Kyiv, según los Servicios de Emergencia"
+            },
+            {
+              "value": "6",
+              "label": "muertos en la estación de autobuses de Járkov"
+            },
+            {
+              "value": "918",
+              "label": "drones ucranianos que Rusia dice haber derribado en una noche"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Bruselas: alarma compartida, respuesta dividida",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Los ministros de Exteriores de la OTAN se reunieron el miércoles en Bruselas mientras caían los drones sobre Kyiv. Marco Rubio advirtió de que la guerra puede arrastrar a otros países: «Es muy, muy preocupante». Los aliados repasaron las violaciones del espacio aéreo —tres misiles de crucero rusos entraron en Polonia el 20 de noviembre— y los sabotajes en territorio aliado. Rutte pidió acelerar las entregas de defensa antiaérea, drones y munición de artillería, y aseguró que los 32 coinciden en que Rusia es una amenaza a largo plazo. Pero sobre la propuesta polaca de interceptar misiles y drones rusos en el cielo de Ucrania, admitió que «por ahora no hay consenso»."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La ministerial confirma la doble velocidad de la Alianza: el flanco este empuja para implicarse más y los grandes aliados frenan para no entrar en combate directo con Rusia. Rubio, por su parte, evitó comprometerse: «No voy a decirle a Ucrania cómo librar su guerra». Según Al Jazeera, el apoyo aliado comprometido para 2026 ronda los 67.000 millones, por debajo de los 70.000 millones de euros prometidos. Las «noticias» sobre interceptores que Rubio había anticipado el martes no se concretaron en público."
+            }
+          ],
+          "key": "La negativa a interceptar sobre Ucrania es la misma lógica que verás en el espacio: Europa prefiere proteger lo propio antes que extender su paraguas a un socio. Si tu TFG aborda la vigilancia espacial europea, este debate sirve de analogía sobre hasta dónde llega la defensa compartida."
+        },
+        {
+          "type": "analysis",
+          "title": "Israel: Irán entra en la batalla por el Gobierno",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "A cuatro días de que expire su mandato para formar Gobierno, Gadi Eisenkot recibió la acusación más dura hasta ahora. El ministro de Defensa, Israel Katz, dijo el miércoles que su bloque quiere «establecer rápidamente un Gobierno en minoría con el apoyo de los partidos árabes» para evitar que Trump decida un ataque conjunto con Israel contra Irán. Eisenkot no ha firmado ningún acuerdo con los partidos árabes, aunque Ra’am y la Lista Conjunta han hablado de apoyarlo desde fuera. Según <em>The Jerusalem Post</em>, la llamada entre Trump y Eisenkot partió de Washington, a través del embajador Mike Huckabee, y Trump le atribuyó una posición «muy similar» a la de Netanyahu sobre Irán."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El mandato vence el domingo 6, prorrogable dos semanas. Según el <em>Times of Israel</em>, Netanyahu aprovechó una reunión con Eisenkot el martes para insistir en su oferta de unidad. El jefe del Estado Mayor, Eyal Zamir, sostiene que Teherán no supone una amenaza inminente, y Trump ha frenado ataques en los últimos meses. Mientras, la Guardia Revolucionaria iraní sigue denunciando petroleros alcanzados por minas en Ormuz, sin confirmación independiente."
+            }
+          ],
+          "key": "Que la política de un Gobierno dependa de si aprueba o no un ataque es la otra cara de la dependencia de EE.UU.: Israel tampoco decide solo. Para tu marco teórico, es un buen ejemplo de cómo la «autonomía estratégica» se mide en capacidad de decidir, no solo en capacidad militar."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Rusia · Mar Negro, 2–3 dic",
+              "title": "Ucrania lanza cientos de drones contra Rusia y Moscú ataca dos cargueros",
+              "text": "El Ministerio de Defensa ruso dice haber derribado 918 drones ucranianos en una noche sobre más de 20 regiones y Crimea; 66 se dirigían a Moscú, según el alcalde Sobianin, y en Rostov se interrumpieron los trenes de cercanías. Moscú asegura haber atacado al sur de Odesa dos buques de carga que, según su versión, llevaban material militar. Las cifras rusas no se pueden verificar de forma independiente.",
+              "link": {
+                "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+                "source": "France 24"
+              }
+            },
+            {
+              "kicker": "OTAN · Bruselas, 2 dic",
+              "title": "Rutte, a Rubio: «Rusia tiene que acabar con esta guerra»",
+              "text": "En su comparecencia conjunta, el secretario general de la OTAN dio las gracias a Trump por su «mensaje firme» de la semana pasada y defendió que los aliados europeos y Canadá están «cumpliendo» junto a EE.UU. tras las cumbres de La Haya y Ankara. «Rusia tiene que acabar con esta guerra, tiene que colaborar», dijo, y pidió decir a Moscú que ponga fin a sus «actos de agresión contra Europa». El ucraniano Andrii Sybiha informó a los aliados en el Consejo OTAN-Ucrania.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/New_HQ_NATO_1.jpg/1280px-New_HQ_NATO_1.jpg",
+                "alt": "Exterior de la nueva sede de la OTAN en Bruselas, con sus alas acristaladas",
+                "credit": "Swadim · Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "La sede de la OTAN en Bruselas, donde se reunieron el miércoles los ministros de Exteriores."
+              },
+              "link": {
+                "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/remarks-by-nato-secretary-general-and-us-secretary-of-state",
+                "source": "OTAN"
+              }
+            },
+            {
+              "kicker": "Sudán · Emiratos, 2 dic",
+              "title": "Emiratos abandona el Quad que media en la guerra de Sudán",
+              "text": "Abu Dabi, a quien se acusa ampliamente de apoyar a las paramilitares Fuerzas de Apoyo Rápido (RSF), anunció que deja el grupo mediador que lidera EE.UU. Su Ministerio de Exteriores alegó la falta de un «consenso pleno» sobre cómo acabar con la guerra y crear un Gobierno de transición civil. La salida debilita uno de los pocos canales diplomáticos abiertos en un conflicto que dura ya más de tres años y medio.",
+              "link": {
+                "url": "https://www.morningstaronline.co.uk/article/world-brief-72",
+                "source": "Morning Star"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Asia, 2 dic",
+              "title": "Aranceles de hasta el 40 % para China y una tregua que expira el 10 de enero",
+              "text": "La Oficina del Representante Comercial de EE.UU. propuso el 25 de noviembre aranceles por «sobrecapacidad» a 14 de las 16 economías investigadas, 12 de ellas asiáticas: hasta un 20 % a la mayoría de productos chinos, o un 40 % si Pekín no colabora. Los comentarios públicos se cierran el 5 de enero y la tregua comercial con China vence el 10. En Taiwán, el alcalde de Taipéi, Chiang Wan-an (KMT), logró la reelección el 28 de noviembre con el 53,7 % de los votos.",
+              "link": {
+                "url": "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-december-2-2026/",
+                "source": "The Rio Times"
+              }
+            },
+            {
+              "kicker": "Venezuela, 1 dic",
+              "title": "Delcy Rodríguez anuncia indultos para los participantes en disturbios",
+              "text": "La presidenta en funciones anunció ante los diputados, en un discurso televisado, que en diciembre indultará a quienes participaron en disturbios violentos de la oposición para derrocar al Gobierno. Lo presentó como un gesto de «convivencia democrática». No ha detallado cuántas personas se beneficiarán.",
+              "link": {
+                "url": "https://www.morningstaronline.co.uk/article/world-brief-72",
+                "source": "Morning Star"
+              }
+            },
+            {
+              "kicker": "Golfo, 1 dic",
+              "title": "Arabia Saudí y Catar firman un acuerdo de cooperación en defensa",
+              "text": "Lo anunció el ministro de Defensa saudí en X, sin más detalles, según Reuters. Llega mientras los hutíes de Yemen siguen atacando el reino y con el estrecho de Ormuz casi paralizado por la guerra con Irán: las monarquías del Golfo buscan reforzarse entre ellas.",
+              "link": {
+                "url": "https://www.timesofisrael.com/liveblog-december-02-2026/",
+                "source": "The Times of Israel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "4",
+        "statLabel": "Presupuestos —uno por año de legislatura— que el PP quiere que Vox se comprometa por escrito a aprobar",
+        "title": "Feijóo pide a Vox estabilidad por escrito: no basta con la investidura",
+        "body": [
+          "Génova ha fijado su primera condición. Según <em>Moncloa.com</em>, el PP quiere que Vox asuma públicamente y por escrito el compromiso de respaldar los cuatro Presupuestos de la legislatura, negociados año a año dentro del propio Ejecutivo. La idea es no repetir los pactos autonómicos de 2023, que acabaron con Vox saliendo de los Gobiernos regionales un año después. El método también está claro: primero el programa de Gobierno —con el documento de los pactos de Extremadura, Aragón, Castilla y León y Andalucía como base— y el reparto de carteras al final. La investidura, en la segunda o tercera semana de enero. «Tenemos el 72 % de los diputados del cambio», dijo Feijóo ante la Junta Directiva del PP.",
+          "Feijóo llevará la negociación en persona y la quiere hermética. A sus barones les pidió, a puerta cerrada: «Fiaos solo de lo que yo os diga». El equipo negociador no se conocerá antes de la semana del 9 de diciembre, y Vox ha designado a Ainhoa García. Al otro lado, Vox pone sobre la mesa la «remigración», la «prioridad nacional» y un recorte de 112.000 millones en ayudas y transferencias a las comunidades, según atribuye <em>Bloomberg</em> a José María Figaredo. El portavoz del PP, Borja Sémper, descartó en la SER la abstención socialista: es «una película de ciencia ficción»."
+        ],
+        "link": {
+          "url": "https://www.moncloa.com/2026/12/02/feijoo-vox-investidura-presupuestos-3479503",
+          "source": "Moncloa.com"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Una legislatura atada a las cuentas",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Exigir cuatro Presupuestos antes de la investidura es la lección de la última legislatura, en la que Sánchez gobernó con cuentas prorrogadas. El PP sabe que una abstención del PSOE podría investir a Feijóo, pero no le daría votos para gobernar: por eso la descarta y apuesta por atar a Vox. Para Vox, el riesgo es el contrario: comprometerse a cuatro años de cuentas sin saber qué carteras tendrá ni si entrará en el Gobierno."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "La semana del 9 de diciembre, con la designación de los negociadores del PP. Antes, el sábado 5, el PSOE prevé formar su gestora. Y el 23 de diciembre se constituyen las Cortes: la elección de la Mesa del Congreso será la primera votación conjunta PP-Vox y anticipará el tono del acuerdo."
+            }
+          ],
+          "key": "Los Presupuestos de 2027 serán la primera prueba de la nueva partida de defensa y espacio. Si el pacto fija un marco de cuatro años, tendrás un horizonte de financiación más previsible para analizar la aportación española a la ESA y a IRIS² en tu TFG."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Parlament, 2 dic",
+              "title": "Illa promete defender el autogobierno ante un Gobierno PP-Vox",
+              "text": "En la primera sesión de control tras el 29-N, el president aseguró: «Mientras yo sea presidente de la Generalitat, Catalunya tendrá una voz fuerte en España». Rechazó «volver al pasado» y mantuvo sus prioridades: el traspaso de Rodalies, la condonación del FLA y el nuevo modelo de financiación. La presidenta de Junts en el Parlament, Mònica Sales, le reprochó haberse quedado «sin gallinas, sin huevos y sin cesta». El líder del PP catalán, Alejandro Fernández, le tendió la mano y le pidió no «atrincherarse». Según <em>Crónica Global</em>, Illa esperará a la investidura para llamar a Feijóo, previsiblemente en la segunda quincena de enero; Comuns y CUP le exigen ir más allá en vivienda.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Exteriors_of_the_Palace_of_the_Parliament_of_Catalonia_05.jpg/1280px-Exteriors_of_the_Palace_of_the_Parliament_of_Catalonia_05.jpg",
+                "alt": "Fachada del Palau del Parlament de Catalunya, en el parque de la Ciutadella de Barcelona",
+                "credit": "Kent Wang · Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "El Palau del Parlament, en la Ciutadella, donde Illa se sometió el miércoles a la primera sesión de control tras las generales."
+              },
+              "link": {
+                "url": "https://www.catalunyapress.cat/article/politica-catalunya/2026-12-02/6117792-illa-promet-no-tornar-passat-i-defensar-catalunya-davant-dun-govern-pp-vox",
+                "source": "CatalunyaPress"
+              }
+            },
+            {
+              "kicker": "PSC · PP, 2–3 dic",
+              "title": "Ni el PSC ni el PP quieren la abstención socialista",
+              "text": "Los dirigentes del PSC Lluïsa Moret y Ferran Pedret también descartan abstenerse para investir a Feijóo, como hace el PP. Sémper calificó la vía de «materialmente imposible» y tachó de «profundamente antidemocrático» exigirle al PP mayoría absoluta. El secretario general del PP, Miguel Tellado, cree que el acuerdo con Vox debería ser «relativamente sencillo», con la inmigración como eje. PP y Vox suman 184 escaños, ocho por encima de la mayoría.",
+              "link": {
+                "url": "https://www.mundiario.com/politica/pp-rechaza-que-psoe-abstenga-investidura-feijoo-apuesta-negociar-vox/20261203055700456352.html",
+                "source": "Mundiario"
+              }
+            },
+            {
+              "kicker": "Camp de Tarragona, 2 dic",
+              "title": "Tarragona, la demarcación catalana donde más sube el paro",
+              "text": "El paro registrado creció en noviembre en 639 personas en la demarcación (+1,61 %), frente al 0,28 % del conjunto de Catalunya, y suma 40.439 desempleados: quinto mes consecutivo al alza y un 6,21 % más que hace un año. El grueso está en los servicios (27.151, 765 más), el reflejo del fin de la temporada turística. Pero el empleo resiste: Tarragona lidera el crecimiento interanual de afiliados en Catalunya (+4,77 %) y cuenta con 366.740 ocupados, récord para un mes de noviembre.",
+              "link": {
+                "url": "https://tarragonadigital.com/economia/tarragona-demarcacio-catalana-mes-va-creixer-atur-novembre.html",
+                "source": "Tarragona Digital / ACN"
+              }
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "title": "El paro en Tarragona, por sectores",
+          "note": "Desempleados registrados en la demarcación · noviembre de 2026",
+          "bars": [
+            {
+              "label": "Servicios",
+              "value": 27151,
+              "display": "27.151",
+              "highlight": true
+            },
+            {
+              "label": "Sin empleo anterior",
+              "value": 5636,
+              "display": "5.636",
+              "highlight": false
+            },
+            {
+              "label": "Industria",
+              "value": 3273,
+              "display": "3.273",
+              "highlight": false
+            },
+            {
+              "label": "Construcción",
+              "value": 3014,
+              "display": "3.014",
+              "highlight": false
+            },
+            {
+              "label": "Agricultura",
+              "value": 1365,
+              "display": "1.365",
+              "highlight": false
+            }
+          ],
+          "footnote": "Fuente: Departament d’Empresa i Treball, vía ACN / Tarragona Digital (2 dic 2026). Total: 40.439 personas."
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "ESA · Gaia, 2 dic",
+        "title": "Gaia DR4: 2.800 millones de fuentes y 23 agujeros negros que nadie veía",
+        "dek": "El cuarto catálogo de la misión europea ya es público. Además del mapa más detallado de la galaxia, trae miles de candidatos a exoplaneta y el agujero negro más cercano conocido.",
+        "body": [
+          "El archivo de Gaia reabrió el miércoles a las 12.00 desde el ESAC, en Villanueva de la Cañada, con el Data Release 4: más de 400 terabytes, unos 1,5 billones de mediciones de 2.793 millones de fuentes tomadas entre julio de 2014 y enero de 2020. La tabla principal reúne más de 2.000 millones de objetos con astrometría de calidad. Entre los primeros resultados, recogidos por <em>The Guardian</em> y CASRAI, destacan 23 nuevos agujeros negros «dormidos» —que no absorben materia y solo se detectan por el bamboleo de su estrella compañera—, hasta un total de 26. Uno de ellos, Gaia BH21, está a unos 650 años luz: el más cercano a la Tierra conocido.",
+          "El catálogo incluye varios miles de candidatos a exoplaneta, unos 550 de ellos «casi confirmados», curvas de luz de más de 400 millones de estrellas variables y 4,6 millones de candidatos a cuásar. La directora de Ciencia de la ESA, Carole Mundell, lo describió como «una demostración notable del liderazgo europeo», y el científico del proyecto, Johannes Sahlmann, como el punto en que «empieza de verdad la exploración científica». Los propios datos advierten de errores sistemáticos en los paralajes, con una receta de corrección, y muchos resultados son candidatos pendientes de confirmación. El DR5, el último, no llegará antes de finales de 2030."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/The_Gaia_Spacecraft_%28eso1908d%29.jpg/1280px-The_Gaia_Spacecraft_%28eso1908d%29.jpg",
+          "alt": "Recreación artística de la sonda Gaia, con su parasol circular, sobre un fondo de la Vía Láctea",
+          "credit": "ESA/ATG medialab; fondo: ESO/S. Brunier · Wikimedia Commons · CC BY 4.0",
+          "caption": "Recreación de la sonda Gaia, que observó desde el punto L2 entre 2014 y 2025."
+        },
+        "link": {
+          "url": "https://casrai.org/news/esa-gaia-dr4-26-dormant-black-holes-two-billion-stars-2026",
+          "source": "CASRAI"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "China publica su hoja de ruta lunar: cuatro pasos hasta 2030",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Según un análisis de Christopher Newman, profesor de Derecho y Política Espacial en la Universidad de Northumbria, publicado en <em>The Conversation</em>, China presentó a principios de noviembre un calendario detallado: un vuelo de prueba del Long March 10A con la cápsula Mengzhou hacia Tiangong a comienzos de 2027 —ya retrasado desde 2026—, un ensayo no tripulado del módulo Lanyue en 2028, un acoplamiento en órbita lunar en 2029 y un alunizaje con dos astronautas «antes de 2030». Sin sobrevuelo tripulado previo, a diferencia de Artemis II."
+            },
+            {
+              "label": "Qué implica",
+              "text": "EE.UU. vuelve a tener un competidor con fechas públicas. Artemis III se queda en órbita baja en 2027 y el alunizaje pasa a Artemis IV, en 2028, que el administrador de la NASA, Jared Isaacman, ha calificado de «extraordinariamente difícil». SpaceX debe demostrar la transferencia de combustible en 2027, y Blue Origin acumula problemas: New Glenn lleva parado desde abril, con el regreso previsto en enero, y una explosión en mayo dañó su única plataforma. Para Newman, «no hay señales claras de que una superpotencia vaya por delante»."
+            }
+          ],
+          "key": "Los Acuerdos Artemis suman 76 firmantes; China no está entre ellos y construye la ILRS con Rusia. Esta hoja de ruta con fechas es la pieza que necesitas para comparar la credibilidad de ambos bloques en tu TFG: quien llegue primero tendrá ventaja para fijar los usos de los recursos del polo sur."
+        },
+        {
+          "type": "timeline",
+          "title": "Dos calendarios hacia la Luna",
+          "note": "Fechas objetivo · sujetas a cambios",
+          "items": [
+            {
+              "when": "Inicio 2027",
+              "title": "Mengzhou · Long March 10A",
+              "text": "Prueba de la nueva cápsula china hacia Tiangong, en órbita baja."
+            },
+            {
+              "when": "2027",
+              "title": "Artemis III",
+              "text": "Orion se acopla en órbita baja con prototipos de SpaceX y Blue Origin.",
+              "highlight": true
+            },
+            {
+              "when": "2028",
+              "title": "Lanyue · Artemis IV",
+              "text": "China ensaya su módulo sin tripulación; EE.UU. busca el primer alunizaje tripulado.",
+              "highlight": true
+            },
+            {
+              "when": "2029",
+              "title": "Acoplamiento lunar chino",
+              "text": "Mengzhou y Lanyue, sin tripulación, se acoplan en órbita lunar."
+            },
+            {
+              "when": "Antes de 2030",
+              "title": "Alunizaje chino",
+              "text": "Dos astronautas en la superficie, según el plan de Pekín."
+            }
+          ],
+          "footnote": "Fuente: Christopher Newman (Universidad de Northumbria), en The Conversation / Nautilus, 2 dic 2026."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "SpaceX · Vandenberg, 4 dic",
+              "title": "Diciembre arranca con lanzamientos militares y de constelaciones",
+              "text": "SpaceX tiene nueve lanzamientos en su calendario de diciembre y ninguno realizado todavía. El primero previsto es CHORUS, el viernes 4 desde Cabo Cañaveral, seguido ese mismo día de la misión NROL-132 para la Oficina Nacional de Reconocimiento desde Vandenberg. Le siguen OneWeb 21 —la constelación de Eutelsat, la alternativa europea a Starlink—, más misiones de la NRO y un lanzamiento de Amazon Leo, todos con fechas aún por confirmar.",
+              "link": {
+                "url": "https://spacenexus.us/launches/spacex/2026-12",
+                "source": "SpaceNexus / Launch Library 2"
+              }
+            },
+            {
+              "kicker": "Gaia · 2 dic",
+              "title": "Un agujero negro de 37 masas solares, según los primeros análisis",
+              "text": "Según CASRAI, Gaia BH15, con unas 37 masas solares y una estrella gigante que lo orbita cada 7,2 años, sería el agujero negro estelar dormido más masivo identificado. La cifra conviene tomarla con cautela: hasta ahora ese título lo tenía Gaia BH3 (unas 33 masas solares), descubierto en 2024, y los resultados del DR4 aún deben confirmarse de forma independiente.",
+              "link": {
+                "url": "https://newspaceeconomy.ca/2026/12/02/esa-gaia-dr4-release-2-8-billion-sources/",
+                "source": "NewSpace Economy"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "650",
+            "text": "Años luz a los que está Gaia BH21, el agujero negro más cercano a la Tierra conocido, revelado ayer en el catálogo DR4 de la ESA."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "4–6 dic",
+                "what": "Falcon 9 · CHORUS y NROL-132 · 5 dic, gestora del PSOE · 6 dic, expira el mandato de Eisenkot"
+              },
+              {
+                "when": "9 dic",
+                "what": "Semana en la que el PP presentará su equipo negociador con Vox"
+              },
+              {
+                "when": "14–17 dic",
+                "what": "Cumbre del G20 en Miami · 15 dic, ministerial de la ESA en Roma · setzens de Copa del Reus FC Reddis"
+              },
+              {
+                "when": "23 dic",
+                "what": "Constitución de las Cortes · 10 ene, vence la tregua comercial EE.UU.-China"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Gaia es la mejor prueba de que la ciencia espacial europea sí es autónoma: misión, lanzamiento y datos propios, con liderazgo mundial. Úsala como contraste frente a la defensa y las comunicaciones, donde Europa depende de EE.UU. La pregunta para tu marco: ¿por qué la autonomía funciona en ciencia y no en seguridad?"
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Los 343 TB de productos por época del DR4 exigen computación que pocos institutos tienen. Las empresas de análisis de datos en la nube, y las que ofrecen centros de datos en órbita, tienen aquí un caso de uso académico real. Vigila además el calendario lunar chino: cada prueba de Mengzhou presionará a la NASA y abrirá contratos de servicios lunares comerciales."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: France 24 (3 dic), ABC News Australia (3 dic), Al Jazeera (3 dic), OTAN, transcripción del 2 dic, The Jerusalem Post (2 dic), The Times of Israel (2 dic), Morning Star (2 dic), The Rio Times (2 dic), Moncloa.com (2 dic), Que.es (2 dic), Mundiario (3 dic), CatalunyaPress (2 dic), Crónica Global (3 dic), Tarragona Digital / ACN (2 dic), CASRAI (2 dic), NewSpace Economy (2 dic), ESA Gaia Mission News, Nautilus / The Conversation (2 dic), SpaceNexus (3 dic). Las cifras de víctimas en Ucrania varían entre fuentes; las de drones derribados proceden del Ministerio de Defensa ruso y no son verificables. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 03.12.2026."
+}
