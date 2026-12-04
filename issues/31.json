@@ -1,0 +1,409 @@
+{
+  "number": 31,
+  "week": 49,
+  "date": "2026-12-04",
+  "dateLabel": "Viernes, 4 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Tercer ataque diurno en tres días sobre Kyiv: un dron alcanza un centro comercial de Obolon y mata al menos a cuatro personas —cinco, según el <em>Kyiv Post</em>—. A la vez trasciende que Rubio dijo a sus colegas de la OTAN que Rusia «no va en serio» con la paz, justo cuando Witkoff y Kushner reúnen en Washington a los asesores de seguridad de Londres, París y Berlín.",
+      "En Israel, seis de los siete diputados de Bennett se rebelan contra su líder para seguir negociando con Eisenkot, a dos días de que expire su mandato; en Gaza, el comandante de la fuerza internacional anuncia 500 soldados en Rafah en dos meses, y en Irán, Mohsen Rezaei amenaza con atacar centros de datos de IA de EE.UU.",
+      "PP y Vox blindan su negociación con un «mando único» de comunicación y hasta cinco Presupuestos; Puigdemont ya tiene agenda para su regreso del día 12. En el espacio, Amazon compra 120 lanzamientos del New Glenn de Blue Origin, probablemente el mayor contrato de lanzamiento de la historia."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Kyiv, 3 dic",
+        "title": "Un centro comercial junto al metro: tercer ataque de día sobre Kyiv en tres días",
+        "dek": "La alerta antiaérea ya se había levantado cuando el proyectil alcanzó el tejado de un centro comercial de Obolon. Entre cuatro y cinco muertos y una treintena de heridos, según las fuentes.",
+        "body": [
+          "El jueves, a las 8.29, Kyiv levantó la alerta antiaérea que había sonado desde las 7.53. Minutos después, un ataque ruso alcanzó el tejado del centro comercial Oasis, en el barrio de Obolon, junto a la estación de metro Heroiv Dnipra, que tuvo que cerrar temporalmente. El edificio se incendió. El alcalde, Vitali Klitschko, cifró en cuatro los muertos; el <em>Kyiv Post</em>, en su última actualización, eleva el balance a cinco muertos y 31 heridos en la capital, 19 de ellos hospitalizados. Las fuentes discrepan también sobre el arma: Al Jazeera habla de un misil y <em>Euromaidan Press</em> de un dron. Zelenski se refirió a un Shahed.",
+          "Fue el tercer ataque diurno sobre Kyiv en tres días, después del que el miércoles dejó al menos 24 muertos en todo el país, dañó la entrada de la embajada alemana y obligó a suspender sus funciones a la Ópera Nacional. Según el recuento de AP, los ataques rusos de esta semana han matado al menos a 33 civiles. Ucrania, por su parte, atacó con drones la refinería de Taneco en Nizhnekamsk (Tatarstán), por séptima vez desde febrero de 2022, según su Ministerio de Defensa. Moscú asegura haber derribado 918 drones ucranianos en la noche del miércoles al jueves, una cifra que no se puede verificar."
+        ],
+        "quote": {
+          "text": "Por desgracia, los rusos continúan su campaña de ataques con Shahed contra Kyiv y nuestras otras ciudades.",
+          "author": "Volodímir Zelenski · Presidente de Ucrania, en Telegram"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Bank_of_the_Dnieper_River_in_the_Obolon_area._Kiev%2C_Ukraine.jpg/1280px-Bank_of_the_Dnieper_River_in_the_Obolon_area._Kiev%2C_Ukraine.jpg",
+          "alt": "Orilla del río Dniéper en el barrio de Obolon, en Kyiv, con bloques de viviendas al fondo",
+          "credit": "Ввласенко · Wikimedia Commons · CC BY-SA 3.0",
+          "caption": "El barrio de Obolon, en el norte de Kyiv, junto al Dniéper. El jueves, un ataque ruso alcanzó un centro comercial de la zona."
+        },
+        "link": {
+          "url": "https://www.kyivpost.com/post/91931",
+          "source": "Kyiv Post"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "4–5",
+              "label": "muertos en el centro comercial de Obolon (Klitschko / Kyiv Post)"
+            },
+            {
+              "value": "31",
+              "label": "heridos en Kyiv el jueves, según el Kyiv Post"
+            },
+            {
+              "value": "33",
+              "label": "civiles muertos en tres días de ataques rusos, según AP"
+            },
+            {
+              "value": "3",
+              "label": "ataques diurnos sobre la capital en tres días"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Rubio rompe el guion: «Rusia no va en serio»",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Según Reuters, que cita a cuatro personas conocedoras de la reunión —el <em>Wall Street Journal</em> lo publicó primero—, Marco Rubio dijo el miércoles a sus homólogos de la OTAN en Bruselas que Rusia no se ha tomado en serio un acuerdo, aunque participe en las conversaciones. Según una de las fuentes, calificó de «difícil» alcanzar un pacto; según otra, dijo que invadir Ucrania fue un gran error de Putin y que Kyiv necesita apoyo continuado. El mensaje choca con el de Trump y sus negociadores, Steve Witkoff y Jared Kushner, que insisten en que Moscú quiere un acuerdo. El Departamento de Estado no respondió."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Witkoff y Kushner se reunieron el jueves en Washington con los asesores de seguridad nacional del Reino Unido, Francia y Alemania, y las conversaciones siguen este viernes. Witkoff está cada vez más cuestionado: 37 congresistas demócratas y uno republicano han pedido a Trump y a Rubio que lo sustituyan por su deferencia hacia el Kremlin. La Casa Blanca responde que el presidente tiene «plena confianza» en su equipo. Que el E3 esté en la mesa es una novedad: Putin dijo en noviembre que no se oponía a la participación europea, pero sin comprometer nada."
+            }
+          ],
+          "key": "Una diplomacia estadounidense con dos voces —Rubio con los aliados, Witkoff con Moscú— es justo el escenario que alimenta el argumento de la autonomía estratégica europea. En tu TFG puedes usar este episodio para mostrar que la dependencia no es solo de capacidades, sino también de la coherencia política del socio."
+        },
+        {
+          "type": "analysis",
+          "title": "Israel: la rebelión que acerca a Eisenkot al Gobierno",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Naftali Bennett se negó el miércoles a respaldar un Gobierno en minoría que dependa de la Lista Conjunta, la formación de mayoría árabe. La respuesta llegó desde dentro de su propio partido: según el Canal 12, recogido por Bloomberg y <em>Haaretz</em>, seis de sus siete diputados rompieron con él y anunciaron que seguirán negociando por su cuenta con Yashar, el partido de Gadi Eisenkot. El bloque del cambio suma 48 escaños de 120, y la clave sigue en el ultraortodoxo Judaísmo Unido de la Torá (siete escaños), cuya decisión depende de dos rabinos y de una ley de exenciones del servicio militar."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El mandato de Eisenkot vence el domingo 6, aunque el presidente Herzog puede prorrogarlo hasta 14 días. Judaísmo Unido de la Torá ha avisado de que votará a favor o en contra, pero no se abstendrá. En la calle, activistas de derecha se manifestaron el jueves en Bnei Brak contra un posible pacto de los ultraortodoxos con Yashar. Netanyahu, por su parte, busca diputados del bloque rival que estén dispuestos a cambiar de bando."
+            }
+          ],
+          "key": "La pregunta de fondo es la misma que en la semana anterior: quién decide sobre Irán. Un Gobierno de Eisenkot con apoyo ultraortodoxo y sin Bennett tendría menos margen para una escalada, algo que conviene seguir si analizas cómo condiciona la política interior las decisiones de seguridad."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Gaza · Rafah, 3 dic",
+              "title": "La fuerza internacional desplegará 500 soldados en Gaza en 60 días",
+              "text": "El general estadounidense Jasper Jeffers, comandante de la Fuerza Internacional de Estabilización, anunció en Israel que unos 500 soldados —sobre todo de Kosovo, Marruecos, Albania, Egipto y Jordania— llegarán «en los próximos 60 días» y levantarán una base en Rafah. El Gobierno israelí autorizó el domingo un despliegue «piloto». «Al principio tendremos que protegernos nosotros mismos y asegurar las carreteras», dijo Jeffers. El desarme sigue bloqueado: Netanyahu no retirará tropas hasta que Hamás entregue las armas y Hamás no las entregará hasta que Israel se vaya. Mientras, un temporal inundó más de 20.000 tiendas de desplazados.",
+              "link": {
+                "url": "https://aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Irán · Ormuz, 3 dic",
+              "title": "Teherán amenaza con atacar centros de datos de IA de EE.UU.",
+              "text": "Mohsen Rezaei dijo a la CNN que Irán ha elaborado una lista de objetivos económicos estadounidenses: «También atacaremos centros de datos de inteligencia artificial». Según el <em>New York Times</em>, entre mediados y finales de noviembre drones y misiles iraníes alcanzaron al menos 15 buques mercantes que intentaban salir del estrecho bajo protección de EE.UU., y las fuerzas estadounidenses interceptan una docena de drones al día. La Guardia Revolucionaria asegura que otro petrolero estalló tras chocar con una mina; Washington ha acusado a Teherán de inventar estos incidentes para intimidar al tráfico. Según el secretario general de la ONU, al menos 150 buques comerciales han sido atacados este año en Oriente Medio.",
+              "link": {
+                "url": "https://www.democracynow.org/2026/12/3/headlines/iran_threatens_to_attack_ai_data_centers_as_fighting_escalates_around_strait_of_hormuz",
+                "source": "Democracy Now!"
+              }
+            },
+            {
+              "kicker": "Arabia Saudí · Riad, 3–4 dic",
+              "title": "Los hutíes vuelven a apuntar a Riad",
+              "text": "La coalición liderada por Arabia Saudí interceptó el jueves un misil de crucero hutí lanzado contra la capital; los restos cayeron sobre una torre de oficinas e hirieron a cuatro personas, dos saudíes y dos egipcios, según Defensa Civil. Este viernes, las defensas saudíes han derribado otro misil sobre Riad. La presión hutí llega días después de que Riad y Doha firmaran un acuerdo de cooperación en defensa.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Washington, 3 dic",
+              "title": "El Congreso, ante el cierre del Gobierno y la financiación de la guerra",
+              "text": "La Administración federal cerrará después del 11 de diciembre si el Congreso no aprueba una ley de financiación provisional. Algunos demócratas plantean condicionar su voto a retirar los fondos de la guerra con Irán, pero, según Democracy Now!, pocos senadores de su partido respaldan esa vía. En las últimas dos semanas, aviones estadounidenses han atacado defensas antiaéreas y emplazamientos de misiles de crucero iraníes.",
+              "link": {
+                "url": "https://www.democracynow.org/2026/12/3/headlines/iran_threatens_to_attack_ai_data_centers_as_fighting_escalates_around_strait_of_hormuz",
+                "source": "Democracy Now!"
+              }
+            },
+            {
+              "kicker": "OTAN · Washington, 4 dic",
+              "title": "Reuters: Rubio llamó «un gran error» la invasión de Ucrania",
+              "text": "La misma información recoge que, mientras Rubio hablaba con los aliados, la Casa Blanca destacaba las dos rondas de conversaciones trilaterales entre Rusia, Ucrania y EE.UU. como prueba de avance. La portavoz Anna Kelly defendió que el presidente confía en que su equipo pueda «seguir avanzando» para acabar con el conflicto. Ni Kyiv ni Moscú han comentado el contenido de la reunión.",
+              "link": {
+                "url": "https://www.koreatimes.co.kr/world/20261204/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say",
+                "source": "The Korea Times / Reuters"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "5",
+        "statLabel": "Presupuestos —los cuatro de la legislatura y el de 2031— que el PP quiere atar con Vox, según El País y El Mundo",
+        "title": "PP y Vox se encierran a negociar: «mando único» y comunicados idénticos",
+        "body": [
+          "Feijóo y Santiago Abascal se vieron el miércoles en un hotel de Madrid, su primera reunión presencial desde junio de 2025, y el jueves difundieron comunicados idénticos. Según la información de <em>El País</em> y <em>El Mundo</em> que recoge la prensa, han pactado negociar en secreto, con un «mando único comunicativo», un Gobierno con Vox dentro y un compromiso de hasta cinco Presupuestos: los cuatro de la legislatura y los de 2031, que quedarían listos en septiembre de 2030. Vox ha designado portavoz a Ainhoa García; en el PP se da por hecho que será Marta Varela, jefa de gabinete de Feijóo. La base es el «Documento marco» con el que el PP pactó en Extremadura, Aragón, Castilla y León y Andalucía, que el partido define como «único, vinculante y de aplicación en toda España».",
+          "El calendario se acelera. Según <em>Qué.es</em>, Feijóo quiere cerrar el pacto antes de la Pascua Militar del 6 de enero; <em>Vozpópuli</em> sitúa la investidura entre el 4 y el 11 de enero. Antes, el 23 de diciembre se constituyen las Cortes y la ronda de consultas del Rey arrancaría el 28. El escollo sigue siendo la inmigración: el PP ya ha aceptado el término «prioridad nacional», pero Vox insiste en la «remigración», que exigiría reformas legales. Vox tendría entre tres y cuatro ministerios, según las fuentes de <em>Vozpópuli</em>; nada de eso está confirmado. Según <em>Qué.es</em>, Sánchez prevé proponer a Feijóo una reunión antes del Consejo Europeo del 17 y 18 de diciembre."
+        ],
+        "link": {
+          "url": "https://www.que.es/2026/12/03/investidura-feijoo-vox-pacto/",
+          "source": "Qué.es"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Discreción como método, Presupuestos como garantía",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El hermetismo responde a la experiencia de 2023, cuando los pactos autonómicos se negociaron a la vista de todos y acabaron con Vox saliendo de los Gobiernos regionales al año siguiente. Ahora ambos partidos quieren evitar filtraciones y vetos cruzados. El orden, sin embargo, aún no está cerrado: Feijóo quiere el programa primero y las carteras al final; Abascal también prefiere cerrar medidas antes de hablar de la fórmula, pero exige carteras con competencias y presupuesto propios. Según las fuentes que cita la prensa, hacen falta «de cuatro a seis semanas» para cerrarlo todo."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "La primera reunión formal de los equipos, aún sin fecha. La votación de la Mesa del Congreso el 23 de diciembre será la primera prueba de la alianza. Y la dirigente del PP Ester Muñoz ya da por hecho que Vox entrará en el Gobierno: «Resultaría extraño que no entraran»."
+            }
+          ],
+          "key": "Un compromiso presupuestario plurianual daría estabilidad a las partidas de defensa y espacio, y con ellas a la contribución española a la ESA. Si el pacto llega antes de la ministerial de Roma del día 15, no cambiará esa reunión, pero sí la previsibilidad de lo que España pueda comprometer en 2028."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Catalunya · 12 dic",
+              "title": "Puigdemont volverá con el Govern del 1-O, cientos de alcaldes y un acto en el Parlament",
+              "text": "Amnistiado por el Supremo el 23 de noviembre, Carles Puigdemont aterrizará en Barcelona el sábado 12 de diciembre. Según <em>VilaWeb</em>, el Parlament lo recibirá con un discurso en su auditorio y la presencia de los miembros del Govern del 1-O, expresidentes, diputados y las entidades ANC, Òmnium, AMI y Consell de la República; la AMI ha convocado a entre 300 y 400 alcaldes. Después saludará a los asistentes en la Ciutadella y por la noche irá a Amer. La reunión con Illa será en el Palau de la Generalitat la semana antes de Navidad, aún sin fecha cerrada. La conferencia del 17 en el CCIB ha agotado sus más de 3.000 plazas.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Parc_de_la_Ciutadella_Barcelona_Mai_2013.jpg/1280px-Parc_de_la_Ciutadella_Barcelona_Mai_2013.jpg",
+                "alt": "Paseo arbolado del parque de la Ciutadella de Barcelona en primavera",
+                "credit": "Felix Koenig · Wikimedia Commons · CC BY 3.0",
+                "caption": "El parque de la Ciutadella, donde está el Parlament y donde las entidades han convocado la bienvenida a Puigdemont el día 12."
+              },
+              "link": {
+                "url": "https://vilaweb.cat/noticies/puigdemont-sera-rebut-pel-govern-de-l1-o-centenars-de-batlles-ex-presidents-diputats-i-entitats",
+                "source": "VilaWeb"
+              }
+            },
+            {
+              "kicker": "Generalitat · 3 dic",
+              "title": "Illa no llamará a Feijóo hasta la investidura",
+              "text": "Según <em>Crónica Global</em>, el president esperará a que Feijóo sea investido para llamarlo y fijar una primera reunión entre presidentes. La relación entre ambos es «correcta», aunque no son amigos. El PSC rechaza la abstención y Illa tiene unos dos meses para definir su estrategia ante un Gobierno PP-Vox: defensa del autogobierno, el traspaso de Rodalies y el nuevo modelo de financiación. El jueves entregó la Medalla d’Or de la Generalitat a Isidre Fainé.",
+              "link": {
+                "url": "https://www.cronicaglobal.cat/politica/20261203/illa-esperara-investidura-feijoo-tenen-relacio-correcta/1003742817021_0.html",
+                "source": "Crónica Global"
+              }
+            },
+            {
+              "kicker": "Camp de Tarragona · 3 dic",
+              "title": "El Parlament pide más inversión en el Camp: vivienda, tranvía y agua",
+              "text": "El Parlament aprobó una moción de los Comuns que reclama al Govern acelerar la vivienda pública en el Camp hasta 2030 —desbloquear el área residencial de Pou Boronat y destinar unas 100 viviendas del puerto en la Part Baixa al alquiler asequible—, mejorar Rodalies y los autobuses, e impulsar el tranvía del Camp: 46 kilómetros y 47 paradas entre Tarragona, Reus, Vila-seca, La Canonja, Salou y Cambrils, con un ramal al aeropuerto de Reus. Pide también más agua regenerada para la petroquímica y el regadío. La moción no fija cifras ni plazos vinculantes.",
+              "link": {
+                "url": "https://radiociutat.com/ultimes-noticies-tarragona/el-parlament-demana-mes-inversions-per-al-camp-de-tarragona",
+                "source": "Ràdio Ciutat de Tarragona"
+              }
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Diciembre, mes de calendario político",
+          "note": "Fechas anunciadas · pueden cambiar",
+          "items": [
+            {
+              "when": "12 dic",
+              "title": "Regreso de Puigdemont",
+              "text": "Recepción en el Parlament, saludo en la Ciutadella y visita a Amer.",
+              "highlight": true
+            },
+            {
+              "when": "16–17 dic",
+              "title": "Pleno y conferencia",
+              "text": "Sesión de control en el Parlament y conferencia en el CCIB."
+            },
+            {
+              "when": "17–18 dic",
+              "title": "Consejo Europeo",
+              "text": "Sánchez prevé proponer antes una reunión a Feijóo, según Qué.es."
+            },
+            {
+              "when": "Semana del 21",
+              "title": "Illa recibe a Puigdemont",
+              "text": "Reunión en el Palau de la Generalitat, sin fecha cerrada."
+            },
+            {
+              "when": "23 dic",
+              "title": "Constitución de las Cortes",
+              "text": "Elección de la Mesa: primera votación conjunta PP-Vox.",
+              "highlight": true
+            },
+            {
+              "when": "4–11 ene",
+              "title": "Investidura de Feijóo",
+              "text": "Ventana que manejan PP y Vox, según Vozpópuli."
+            }
+          ],
+          "footnote": "Fuentes: VilaWeb y El Nacional (3 dic), Qué.es (3 dic), Vozpópuli (4 dic)."
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "Amazon · Blue Origin, 3 dic",
+        "title": "Amazon compra 120 lanzamientos del New Glenn, que aún no ha vuelto a volar",
+        "dek": "El pedido para la constelación Amazon Leo es, según Space.com, probablemente el mayor contrato de lanzamiento de la historia. Llega cuando el cohete de Blue Origin lleva parado desde mayo.",
+        "body": [
+          "Blue Origin anunció el jueves que Amazon Leo —el antiguo Proyecto Kuiper— ha asegurado 120 lanzamientos adicionales de New Glenn para construir y mantener su constelación. No se ha revelado el importe. Según Ars Technica, citada por Space.com, 50 serán en la versión 7x2 y 70 en la nueva 9x4, más potente, y servirán para poner en órbita unos 5.000 satélites. Los lanzamientos empezarán en 2029. «Este acuerdo asegura una capacidad de lanzamiento crítica», dijo Rajeev Badyal, vicepresidente de Amazon Leo. El récord anterior era el propio contrato de Amazon de 2022, de 68 lanzamientos, valorado en unos 10.000 millones de dólares.",
+          "La apuesta es arriesgada. El New Glenn falló en abril al dejar el satélite BlueBird 7 de AST SpaceMobile en una órbita incorrecta y, el 28 de mayo, explotó durante una prueba en tierra que dañó gravemente la plataforma LC-36A de Cabo Cañaveral. Blue Origin aspira a volver a volar en enero; la segunda plataforma, para el 9x4, no estará lista hasta finales de 2027. Amazon tampoco ha tenido un otoño fácil: el 15 de noviembre perdió 40 satélites en un lanzamiento del Vulcan de ULA. Hoy tiene unos 430 en órbita, lanzados en 15 misiones con Falcon 9, Atlas V y Ariane 6, de una primera red de unos 3.200, y Blue Origin anuncia el inicio del servicio «en las próximas semanas»."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Blue_Origin_New_Glenn_Rocket_Successful_Launch_%289387524%29.jpg/1280px-Blue_Origin_New_Glenn_Rocket_Successful_Launch_%289387524%29.jpg",
+          "alt": "Un cohete New Glenn despega de noche desde Cabo Cañaveral dejando una columna de fuego",
+          "credit": "U.S. Space Force / Samuel Becker · Wikimedia Commons · Dominio público",
+          "caption": "Lanzamiento de un New Glenn desde el complejo 36 de Cabo Cañaveral, el 13 de noviembre de 2025."
+        },
+        "link": {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+          "source": "Space.com"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "120",
+              "label": "lanzamientos de New Glenn contratados por Amazon, desde 2029"
+            },
+            {
+              "value": "~430",
+              "label": "satélites de Amazon Leo en órbita"
+            },
+            {
+              "value": "~3.200",
+              "label": "satélites de la primera red de Amazon Leo"
+            },
+            {
+              "value": "68",
+              "label": "lanzamientos del anterior récord, también de Amazon (2022)"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Dos constelaciones estadounidenses y una europea por llegar",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Con este pedido, Amazon asegura la capacidad de lanzamiento para competir con Starlink durante la próxima década, y Blue Origin consigue una cartera que justifica su inversión en el New Glenn pese a los fallos de 2026. El mercado de banda ancha en órbita baja queda dominado por dos actores estadounidenses ligados a sus propios lanzadores: SpaceX con el Falcon 9 y Amazon con el New Glenn de Blue Origin, la empresa de Jeff Bezos. Europa participa de forma marginal: el Ariane 6 ha puesto en órbita satélites de Amazon Leo como cliente, y Eutelsat-OneWeb sigue siendo la única alternativa europea en servicio."
+            },
+            {
+              "label": "Qué implica",
+              "text": "IRIS², la constelación soberana de la UE, sigue en fase de desarrollo y no dará servicio hasta finales de la década. La ministerial intermedia de la ESA del 15 de diciembre en Roma decidirá además si Europa da el primer paso hacia su propio transporte tripulado, un programa estimado en unos 10.000 millones de euros. La escala del contrato de Amazon —cinco mil satélites, 120 lanzamientos— recuerda la diferencia de volumen frente a la que compiten esos programas."
+            }
+          ],
+          "key": "Para tu TFG, el contraste es útil: mientras Amazon compra 120 lanzamientos de golpe, la ESA vota en Roma un primer tramo de 280 millones para estudiar su cápsula tripulada. La autonomía estratégica también se mide en escala de mercado, no solo en tecnología o en voluntad política."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "NASA · Europa Clipper, 3 dic",
+              "title": "Europa Clipper usa la Tierra como honda hacia Júpiter",
+              "text": "La sonda, la mayor nave interplanetaria de la NASA, tenía previsto pasar el jueves a las 20.14 UTC a entre 3.140 y 3.450 kilómetros sobre el Atlántico, al oeste de África, para ganar velocidad y calibrar sus nueve instrumentos con la Tierra como referencia. Es su última asistencia gravitatoria, tras la de Marte en marzo de 2025; llegará a la órbita de Júpiter en abril de 2030. «Lo que practicamos ahora nos preparará para el éxito en Europa», dijo Erin Leonard, del JPL. A la hora de redactar este número, la NASA no había publicado aún el balance del sobrevuelo.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Europa_Clipper_Artist%27s_Concept_%28PIA26068%29.jpg/1280px-Europa_Clipper_Artist%27s_Concept_%28PIA26068%29.jpg",
+                "alt": "Recreación de la sonda Europa Clipper con sus grandes paneles solares desplegados",
+                "credit": "NASA/JPL-Caltech · Dominio público",
+                "caption": "Recreación artística de Europa Clipper, en ruta hacia la luna helada de Júpiter."
+              },
+              "link": {
+                "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+                "source": "Space.com"
+              }
+            },
+            {
+              "kicker": "ESA · Roma, 15 dic",
+              "title": "Once días para la votación sobre los astronautas europeos",
+              "text": "La ministerial intermedia de la ESA decidirá si inicia los trabajos preparatorios de un sistema propio para llevar astronautas a órbita, con 280 millones liberados por las pausas de la NASA en Gateway y en Mars Sample Return. El coste total, estimado en unos 10.000 millones, se decidiría en la ministerial de 2028. Josef Aschbacher defiende que SpaceX prevé retirar Falcon 9 y Crew Dragon hacia 2029.",
+              "link": {
+                "url": "https://newspaceeconomy.ca/2026/11/29/can-europe-build-a-sovereign-human-spaceflight-program-for-e10-billion/",
+                "source": "NewSpace Economy"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "120",
+            "text": "Lanzamientos del New Glenn que Amazon ha contratado para su constelación Leo: probablemente el mayor contrato de lanzamiento de la historia."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "6 dic",
+                "what": "Vence el mandato de Eisenkot para formar Gobierno (prorrogable 14 días)"
+              },
+              {
+                "when": "11–12 dic",
+                "what": "Plazo para evitar el cierre del Gobierno de EE.UU. · 12 dic, regreso de Puigdemont"
+              },
+              {
+                "when": "15 dic",
+                "what": "Ministerial intermedia de la ESA en Roma: votación sobre el transporte tripulado europeo"
+              },
+              {
+                "when": "17–23 dic",
+                "what": "Consejo Europeo (17–18) · constitución de las Cortes (23)"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Compara el contrato Amazon–Blue Origin con lo que la ESA votará en Roma: uno compra capacidad industrial para diez años; el otro financia estudios. Es un buen ejemplo empírico de la brecha entre la retórica de la autonomía y los recursos comprometidos, y encaja en tu capítulo sobre la dependencia orbital de Europa."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Cinco mil satélites que lanzar y reponer desde 2029 generan demanda en todo lo que rodea al lanzamiento: dispensadores, integración de cargas, seguros, gestión del tráfico espacial y retirada de satélites al final de su vida. Las empresas europeas que ya trabajan con Amazon a través del Ariane 6 tienen la puerta abierta para ofrecer esos servicios auxiliares."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Kyiv Post (3 dic), Al Jazeera (3 y 4 dic), Euromaidan Press (3 dic), AP vía US News (3 dic), The Korea Times / Reuters (4 dic), Haaretz y Bloomberg (3 dic, titulares), The Times of Israel (3 dic), Ynetnews (2 dic), Democracy Now! (3 dic), Qué.es (3 dic), Vozpópuli (4 dic), Diario Socialista con información de El País, El Mundo y EFE (4 dic), Crónica Global (3 dic), VilaWeb (3 dic), El Nacional (3 dic), Ràdio Ciutat de Tarragona (3 dic), Space.com (3 dic), NewSpace Economy (29 nov). Las cifras de víctimas en Kyiv y el arma empleada varían entre fuentes; las de drones derribados proceden del Ministerio de Defensa ruso y no son verificables. Las declaraciones de Rubio se conocen por fuentes anónimas. La NASA no había confirmado el resultado del sobrevuelo de Europa Clipper al cierre. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 04.12.2026."
+}
