@@ -1,0 +1,385 @@
+{
+  "number": 32,
+  "week": 49,
+  "date": "2026-12-05",
+  "dateLabel": "Sábado, 5 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Cuarto día seguido de ataques sobre Kyiv: misiles balísticos y drones matan al menos a dos personas y hieren a doce, y el primer ministro eleva a 14 los muertos en la capital en dos días. Europa responde en tres frentes a la vez: los asesores de seguridad de Londres, París y Berlín se sientan con Witkoff y Kushner en Washington, unos 40 países pactan en París apretar a la flota fantasma rusa y Bruselas desembolsa 1.790 millones para drones y defensa aérea.",
+      "En Oriente Medio, un F-16 estadounidense cae cerca de Ormuz —el piloto, rescatado— mientras Irán insiste en que el estrecho seguirá cerrado y Trump ve «lógico» que Israel vuelva a atacar en cuanto tenga Gobierno; Netanyahu ofrece concesiones de última hora y Eisenkot promete «buenas noticias» antes de que venza su mandato el domingo.",
+      "PP y Vox coinciden en un Gobierno «estable» con Presupuestos para cuatro años, a 18 días de que se constituyan las Cortes; Illa recibirá a Puigdemont antes de Navidad. En el espacio, un Falcon 9 lanza radares de la finlandesa ICEYE y la canadiense MDA, y un análisis recuerda que la carrera lunar se decidirá también en quién fija las normas en el polo sur."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Kyiv, 4 dic",
+        "title": "Cuarto día de ataques sobre Kyiv: balísticos contra viviendas y la sede de la televisión pública, dañada",
+        "dek": "Al menos dos muertos y doce heridos, entre ellos tres adolescentes. En Kremenchuk, un dron mata a dos personas y hiere a dieciséis. El Gobierno ucraniano cifra en 14 los muertos en la capital en dos días.",
+        "body": [
+          "Rusia volvió a atacar Kyiv el viernes, por cuarto día consecutivo. Primero, un dron alcanzó el centro de la ciudad e hirió a cuatro personas, entre ellas un chico de 15 años, junto a una farmacia del distrito de Shevchenkivskyi; la sede central de la televisión pública Suspilne resultó dañada. Por la noche llegaron los misiles balísticos, que golpearon sobre todo el distrito de Dniprovskyi, en la orilla izquierda del Dniéper: dos chicos de 16 años resultaron heridos cuando un proyectil alcanzó una vivienda, y los equipos de rescate sacaron un cuerpo de los escombros de una casa. Según el <em>Kyiv Post</em>, el balance provisional es de al menos dos muertos y doce heridos; a las 23.01, el alcalde Vitali Klitschko informaba de nueve hospitalizados, dos de ellos graves.",
+          "El primer ministro, Serhii Koretskyi, elevó a 14 los muertos en Kyiv en solo dos días —dos de ellos niños— y a cerca de un centenar los heridos. El ministro de Energía, Denys Shmyhal, contabilizó más de 40 ataques contra instalaciones energéticas entre el 1 y el 3 de diciembre, y la Misión de Vigilancia de Derechos Humanos de la ONU calificó los ataques diurnos con drones de esos días como de los más intensos desde 2022. Lejos de la capital, en Kremenchuk (región de Poltava), un dron impactó en plena calzada: dos muertos y dieciséis heridos, cuatro de ellos niños, según el jefe de la administración militar regional, Vitali Diakivnych. Varios coches ardieron."
+        ],
+        "quote": {
+          "text": "El enemigo ataca deliberadamente edificios residenciales e infraestructuras civiles.",
+          "author": "Serhii Koretskyi · Primer ministro de Ucrania"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/2019-07-22_Dniprovskyi_District%2C_Kyiv%2C_Ukraine.jpg/1280px-2019-07-22_Dniprovskyi_District%2C_Kyiv%2C_Ukraine.jpg",
+          "alt": "Bloques de viviendas en el distrito de Dniprovskyi, en la orilla izquierda de Kyiv",
+          "credit": "Maksym Kozlenko · Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "El distrito de Dniprovskyi, en la orilla izquierda del Dniéper, el más castigado por los misiles balísticos del viernes."
+        },
+        "link": {
+          "url": "https://www.kyivpost.com/post/92114",
+          "source": "Kyiv Post"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "2 / 12",
+              "label": "muertos y heridos en Kyiv el viernes, según el Kyiv Post"
+            },
+            {
+              "value": "14",
+              "label": "muertos en la capital en dos días, según el primer ministro"
+            },
+            {
+              "value": "16",
+              "label": "heridos por un dron en Kremenchuk, cuatro de ellos niños"
+            },
+            {
+              "value": "+40",
+              "label": "ataques contra instalaciones energéticas del 1 al 3 de diciembre"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Europa entra en la sala: Washington, París y Bruselas en un mismo día",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Steve Witkoff y Jared Kushner recibieron en Washington a los asesores de seguridad nacional del Reino Unido, Francia y Alemania. Witkoff calificó la reunión de «productiva» y Kushner de «constructiva»: «Seguimos haciendo avances significativos hacia nuestros objetivos compartidos de una Ucrania soberana, segura y próspera», escribió en X. Ninguno detalló lo hablado. Según Meduza, la cita llega mientras Moscú intenta desacreditar a los europeos: funcionarios rusos dijeron que es imposible negociar con Macron o con el primer ministro británico, Andy Burnham, tras la difusión de una falsa transcripción de una conversación entre ambos, una idea que, según fuentes próximas al Kremlin, salió de la Agencia de Diseño Social."
+            },
+            {
+              "label": "Qué implica",
+              "text": "El mismo viernes, la UE anunció nuevas sanciones contra Rusia por los ataques contra civiles —sin detallar aún su contenido—, mientras el 22.º paquete, presentado por Von der Leyen el 23 de noviembre, sigue pendiente; los Veintisiete aspiran a cerrarlo este mes. La Comisión desembolsó además 1.790 millones del préstamo de apoyo a Ucrania para drones, munición y defensa aérea, incluidos sistemas europeos SAMP/T NG y Piorun: alrededor del 70 % se destina a productos fabricados en la UE. Europa paga, sanciona y ahora se sienta a la mesa, pero quien marca el ritmo de la negociación sigue siendo Washington."
+            }
+          ],
+          "key": "Para tu TFG, fíjate en el dato del 70 %: el apoyo europeo a Ucrania se está convirtiendo en política industrial de defensa. Es el mismo argumento —gastar en capacidades propias para reducir dependencias— que se aplica a IRIS² o al futuro transporte tripulado de la ESA."
+        },
+        {
+          "type": "chart",
+          "title": "Préstamo de apoyo de la UE a Ucrania",
+          "note": "Miles de millones de euros",
+          "bars": [
+            {
+              "label": "Tramo de defensa 2026",
+              "value": 28.3,
+              "display": "28,3"
+            },
+            {
+              "label": "Apoyo presupuestario 2026",
+              "value": 16.7,
+              "display": "16,7"
+            },
+            {
+              "label": "Defensa ya desembolsado",
+              "value": 19.9,
+              "display": "19,9",
+              "highlight": true
+            },
+            {
+              "label": "Propuesta para 2027",
+              "value": 45,
+              "display": "45"
+            },
+            {
+              "label": "Necesidad estimada 2027",
+              "value": 70,
+              "display": "70"
+            }
+          ],
+          "footnote": "Fuente: Comisión Europea, DG Industria de Defensa y Espacio (4 dic 2026). El préstamo total asciende a 90.000 millones; el apoyo total de la UE a Ucrania desde 2022 suma 253.000 millones."
+        },
+        {
+          "type": "analysis",
+          "title": "Irán e Israel: la ventana que abre un nuevo Gobierno",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Netanyahu intentó el viernes un último movimiento: «Todo lo que hemos propuesto sigue sobre la mesa», escribió, ofreciendo una comisión estatal de investigación sobre el 7 de octubre «con un juez consensuado» y congelar su reforma judicial. Yashar, el partido de Gadi Eisenkot, respondió que Israel necesita sustituirlo y acusó al primer ministro en funciones de ejercer una presión «histérica y desenfrenada» sobre los diputados. Eisenkot, que se reunió con el presidente Herzog para estudiar la prórroga de hasta 14 días, dijo que espera dar «buenas noticias» en pocos días; si fracasa, llevará a votación un Gobierno de emergencia nacional."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Trump dijo a Fox News que nuevos ataques israelíes contra Irán «tendrían todo el sentido» y que «tanto Netanyahu como Eisenkot son buenos hombres». Según AP, recogida por CBS, Netanyahu estuvo «a un paso» de ordenar nuevos ataques; su oficina lo calificó de «noticia totalmente falsa». En el estrecho, Mohsen Rezaei, jefe del Consejo Supremo de Seguridad Nacional iraní, advirtió de que Ormuz seguirá cerrado hasta que se cumplan las siete condiciones de Teherán: «Sin excepciones. Sin descuentos»."
+            }
+          ],
+          "key": "La formación de Gobierno en Israel ya no es solo política interior: Washington la presenta como el paso previo a una posible nueva fase militar contra Irán. Si estudias cómo condicionan los aliados las decisiones de seguridad, este es un caso de manual."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Irán · Ormuz, 4 dic",
+              "title": "Cae un F-16 estadounidense cerca del estrecho; el piloto, rescatado por un dron naval",
+              "text": "El caza se estrelló cerca de la costa de Omán; el Mando Central (CENTCOM) informó de que el piloto se eyectó y fue rescatado en buen estado. «No sabemos aún exactamente» qué pasó, dijo Trump. El CENTCOM asegura haber destruido un segundo dron iraní de colocación de minas y que el bloqueo ha desviado 163 buques. La Guardia Revolucionaria afirma que tres petroleros «no autorizados» ardieron tras chocar con minas, algo no verificado de forma independiente; la agencia británica UKMTO informó de un incendio en un petrolero frente a Emiratos con tripulantes heridos, por causas desconocidas. Según Kpler, al menos 19 buques fueron atacados en el estrecho o cerca entre el 1 y el 27 de noviembre.",
+              "link": {
+                "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+                "source": "CBS News"
+              }
+            },
+            {
+              "kicker": "Flota fantasma · París, 4 dic",
+              "title": "Unos 40 países se comprometen a abordar y sancionar más petroleros rusos",
+              "text": "Francia y el Reino Unido reunieron en París a una cuarentena de delegaciones —entre ellas la del ministro español José Manuel Albares, la alta representante Kaja Kallas y un equipo de EE.UU.— para endurecer la persecución de la flota en la sombra. «Sancionaremos más buques. Acabaremos con las banderas falsas. Interceptaremos esos buques», dijo el ministro británico Ed Miliband, que cifró en al menos 600 los barcos ya identificados y sancionados. Francia ha abordado seis en el último año. Según la ministra francesa de Defensa, Catherine Vautrin, esta flota transporta el 80 % del petróleo que exporta Rusia; el ucraniano Andrii Sybiha calculó que Moscú ingresó 162.000 millones de dólares por crudo entre enero y octubre. El miércoles, una misión naval de la UE abordó por primera vez un buque sospechoso en el mar Arábigo.",
+              "link": {
+                "url": "https://www.wsls.com/news/world/2026/12/04/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet/",
+                "source": "AP vía WSLS"
+              }
+            },
+            {
+              "kicker": "Rusia · Sarov, 3–4 dic",
+              "title": "Una explosión en el principal centro nuclear ruso mata a cinco trabajadores",
+              "text": "El estallido se produjo el jueves por la noche en el Instituto de Investigación de Física Experimental de Sarov —la antigua Arzamas-16, a unos 320 kilómetros al este de Moscú—, el mayor centro de investigación nuclear del país. Según el propio centro, la causa fue la «detonación accidental de una carga de pólvora» en una instalación de munición convencional, y murieron cinco empleados de una zona de montaje experimental. Rosatom asegura que no hubo consecuencias radiológicas. «Lamentablemente, ha habido víctimas mortales», dijo el portavoz del Kremlin, Dmitri Peskov. La oficina de Zelenski advirtió de que Moscú podría culpar a Ucrania; ni Rusia ni Kyiv han aportado pruebas de una acción hostil.",
+              "link": {
+                "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+                "source": "NBC News"
+              }
+            },
+            {
+              "kicker": "Israel · Jerusalén, 4 dic",
+              "title": "Seis diputados de Bennett negocian ya directamente con Eisenkot",
+              "text": "Los seis legisladores de la alianza Juntos que rompieron el jueves con Naftali Bennett han mantenido conversaciones directas con Eisenkot, al que Herzog encargó formar Gobierno a principios de noviembre. La negociación con el ultraortodoxo Judaísmo Unido de la Torá avanza, según la prensa israelí, sobre la base de mantener las exenciones para los estudiantes de yeshivás y fijar cuotas de alistamiento para el resto, pero el acuerdo necesita el visto bueno de sus rabinos. El plazo vence el domingo 6.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg/1280px-Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg",
+                "alt": "Fachada del edificio de la Knéset, el Parlamento israelí, en Jerusalén",
+                "credit": "Gary Todd · Wikimedia Commons · CC0",
+                "caption": "La Knéset, en Jerusalén: el bloque del cambio necesita 61 de sus 120 escaños."
+              },
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
+                "source": "Al Jazeera"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "18",
+        "statLabel": "días para la constitución de las Cortes, el 23 de diciembre: el primer umbral político del pacto PP-Vox",
+        "title": "PP y Vox, primer punto de encuentro: un Gobierno «estable» y Presupuestos para cuatro años",
+        "body": [
+          "Tras la reunión de Feijóo y Abascal del miércoles en un hotel de Madrid, la primera presencial desde junio de 2025, los dos partidos ya comparten algo más que el método. Según <em>Libertad Digital</em>, coinciden en que lo que se pacte sea para toda la legislatura, con Presupuestos anuales; el PP aspira a aprobar dos cuentas en 2027: las del ejercicio en curso en el primer trimestre y las de 2028 a final de año. «Obviamente, el acuerdo debe ser para cuatro años», dijo el viernes en Telecinco el dirigente de Vox Jorge Buxadé, que evitó aclarar si su partido entrará en el Consejo de Ministros: Abascal aún no lo ha decidido. La portavoz del PP en el Congreso, Ester Muñoz, insistió en Antena 3 en que «casi 14 millones de españoles han votado un Gobierno liderado por el PP».",
+          "Los equipos negociadores son «de carácter reducido» y sus integrantes no se han hecho públicos, aunque <em>Libertad Digital</em> da por hecha la presencia de Marta Varela, jefa de gabinete de Feijóo, y de Montse Lluís, vicesecretaria general de Vox. Según <em>Moncloa.com</em>, fuentes de Génova hablan de «un compromiso de cuatro Presupuestos, que pueden ser incluso cinco», y la base será el documento marco de los pactos autonómicos de Extremadura, Aragón, Castilla y León y Andalucía. Vox mantiene su orden: «primero las políticas, después los cargos». No hay texto firmado; la fecha clave es el 23 de diciembre, cuando se elegirán las Mesas del Congreso y del Senado."
+        ],
+        "link": {
+          "url": "https://www.libertaddigital.com/espana/politica/2026-12-05/pp-y-vox-alcanzan-su-primer-punto-de-encuentro-un-gobierno-estable-con-presupuestos-para-cuatro-anos-7502054/",
+          "source": "Libertad Digital"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Un pacto de estabilidad antes que de carteras",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El PP quiere evitar lo que ocurrió en 2023 y 2024, cuando Vox abandonó los Gobiernos autonómicos a mitad de mandato. Por eso pone por delante la cláusula de estabilidad presupuestaria, que ya pactó en los cuatro Gobiernos regionales que comparte con Vox. Vox, a su vez, quiere fijar las políticas —con la inmigración como escollo principal— antes de hablar de ministerios, y se reserva la decisión de entrar o no en el Ejecutivo hasta el final."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El reparto de la presidencia del Congreso será el primer test el 23 de diciembre. <em>Moncloa.com</em> sitúa el cierre del pacto antes de fin de año y la investidura en la tercera semana de enero; otras fuentes hablan de entre el 4 y el 11 de enero. Ninguna fecha es oficial: la investidura depende de la ronda de consultas del Rey, prevista tras la constitución de las Cámaras."
+            }
+          ],
+          "key": "Un Gobierno con cuatro Presupuestos garantizados daría previsibilidad a las partidas de defensa y espacio —y con ellas a los compromisos de España con la ESA— justo cuando Europa discute cuánto gastar en autonomía estratégica. Vale la pena seguir qué ministerio se queda con Ciencia e Industria."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Generalitat · 4 dic",
+              "title": "Illa recibirá a Puigdemont en el Palau antes de Navidad",
+              "text": "El president de la Generalitat recibirá a Carles Puigdemont en el Palau la semana siguiente a su regreso del sábado 12, tras nueve años en Bélgica; la fecha no está cerrada ni confirmada oficialmente. Según <em>Crónica Global</em>, sería la semana del 21. Desde el entorno de Puigdemont aseguran que «el entendimiento es bueno». El día 12, el expresident aterrizará en El Prat y será recibido en el Parlament por su presidente, Josep Rull; PSC, PP, Vox y Aliança Catalana han anunciado que no asistirán al acto.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Palau_de_la_Generalitat_de_Catalunya.jpg/1280px-Palau_de_la_Generalitat_de_Catalunya.jpg",
+                "alt": "Fachada renacentista del Palau de la Generalitat en la plaza de Sant Jaume de Barcelona",
+                "credit": "Serge Melki · Wikimedia Commons · CC BY 2.0",
+                "caption": "El Palau de la Generalitat, donde Illa y Puigdemont se reunirán antes de Navidad, aún sin fecha."
+              },
+              "link": {
+                "url": "https://www.moncloa.com/2026/12/04/illa-puigdemont-generalitat-navidad-3480938",
+                "source": "Moncloa.com"
+              }
+            },
+            {
+              "kicker": "Catalunya · 12–17 dic",
+              "title": "Polémica por quién paga el regreso de Puigdemont",
+              "text": "<em>Crónica Global</em> publica, sin citar fuentes, que la conferencia del jueves 17 en el Auditori del Fòrum la paga directamente la Oficina del Expresident y que el vuelo privado de regreso, previsto para las 11.00 del sábado 12, corre a cargo de fondos vinculados al Consell de la República. El itinerario incluye Amer el mismo día 12 y, en los días siguientes, Girona, Sant Julià de Ramis y la toma de posesión de su escaño en el Parlament. Ni Junts ni la Oficina del Expresident han respondido públicamente a la información.",
+              "link": {
+                "url": "https://www.cronicaglobal.cat/politica/20261204/puigdemont-comenca-xuclar-diners-publics-retorn-catalunya/1003742817477_0.html",
+                "source": "Crónica Global"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "SpaceX · Cabo Cañaveral, 4 dic",
+        "title": "Radares europeos y canadienses, a órbita en un cohete estadounidense",
+        "dek": "Un Falcon 9 lanza dos satélites de radar de la canadiense MDA, dos de la finlandesa ICEYE y una misteriosa quinta nave. Es el vuelo 126 del Falcon 9 en 2026.",
+        "body": [
+          "El Falcon 9 despegó el viernes a las 7.55 (hora del este de EE.UU.; 13.55 en la península) desde la Estación de la Fuerza Espacial de Cabo Cañaveral con la misión CHORUS. A bordo viajaban dos satélites de radar de apertura sintética (SAR) de MDA, la primera pieza de su constelación Chorus —capaz, según la empresa, de «tomar imágenes de la Tierra de día y de noche, sea cual sea el tiempo»—, dos de la finlandesa ICEYE y un quinto satélite, Rose o PECCY, embarcado por la texana SEOPS y cuya función no se ha hecho pública. El primer satélite de MDA se separó a los 51 minutos; los otros tres, unas dos horas después del despegue.",
+          "La primera etapa, B1090, aterrizó en Cabo Cañaveral a los siete minutos y medio, en su 15.º vuelo. Fue el lanzamiento 126 de un Falcon 9 este año. Según Space.com, SpaceX no lanzó ningún Falcon 9 con satélites Starlink en noviembre —el primer mes así desde 2022—, con más de 11.000 Starlink ya operativos. ICEYE, una de las empresas emergentes europeas de mayor éxito, suma 86 satélites puestos en órbita."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Falcon_9_MDA_CHORUS_Launches_from_Cape_Canaveral_Space_Force_Station_%2810134349%29.jpg/1280px-Falcon_9_MDA_CHORUS_Launches_from_Cape_Canaveral_Space_Force_Station_%2810134349%29.jpg",
+          "alt": "Un Falcon 9 despega desde Cabo Cañaveral con la misión MDA CHORUS",
+          "credit": "U.S. Space Force / Daryn Grace Hancock · Wikimedia Commons · Dominio público",
+          "caption": "Despegue del Falcon 9 con la misión CHORUS desde Cabo Cañaveral."
+        },
+        "link": {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+          "source": "Space.com"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "126",
+              "label": "lanzamientos de Falcon 9 en 2026"
+            },
+            {
+              "value": "+11.000",
+              "label": "satélites Starlink operativos"
+            },
+            {
+              "value": "86",
+              "label": "satélites de ICEYE puestos en órbita"
+            },
+            {
+              "value": "15",
+              "label": "vuelos de la primera etapa B1090"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "La carrera lunar también es una carrera por las normas",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "En un análisis republicado por <em>Asia Times</em> desde The Conversation, el profesor de Derecho espacial Christopher Newman (Universidad de Northumbria) compara las hojas de ruta: China probará en 2027 su nave tripulada Mengzhou con el Long March 10A, posará un módulo Lanyue sin tripulación en 2028, ensayará un acoplamiento en órbita lunar en 2029 y aterrizará con astronautas «antes de 2030». EE.UU. hará en 2027 el ensayo de Artemis III en órbita terrestre y apuesta por alunizar en 2028 con Artemis IV, aunque el administrador de la NASA, Jared Isaacman, lo califica de «extraordinariamente difícil»: depende de dos módulos, Starship y Blue Moon, que aún no han tocado ninguna superficie."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Ambos países apuntan al polo sur lunar, donde hay pocos emplazamientos con luz, terreno practicable y hielo de agua cerca. El Tratado del Espacio Exterior de 1967 prohíbe reclamar territorio, pero los Acuerdos Artemis —firmados ya por 76 países, no por China— contemplan «zonas de seguridad» temporales alrededor de las operaciones, mientras Pekín construye la ILRS con Rusia. Según Newman, quien llegue primero moldeará la práctica, y la práctica tiende a moldear la gobernanza. A su juicio, la fecha estadounidense parece más propensa a retrasarse."
+            }
+          ],
+          "key": "Este es el núcleo de tu TFG en un párrafo: zonas de seguridad no vinculantes, pocos sitios útiles y dos bloques normativos. El argumento de que la «práctica precede a la norma» te sirve para explicar por qué Europa, sin capacidad propia de alunizaje, corre el riesgo de ser solo tomadora de reglas."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "ESA · Roma, 15 dic",
+              "title": "Diez días para que Europa decida si da el primer paso hacia sus propios astronautas",
+              "text": "Los ministros de los Estados de la ESA votarán en la ministerial intermedia de Roma si inician los trabajos preparatorios de un sistema propio de transporte tripulado, con 280 millones liberados por las pausas de la NASA en Gateway y Mars Sample Return. El programa completo, estimado en unos 10.000 millones, se decidiría en la ministerial de 2028. Algunas fuentes citan una cifra inicial menor, de 108 millones.",
+              "link": {
+                "url": "https://newspaceeconomy.ca/2026/11/29/can-europe-build-a-sovereign-human-spaceflight-program-for-e10-billion/",
+                "source": "NewSpace Economy"
+              }
+            },
+            {
+              "kicker": "SpaceX · Starbase, 16 dic",
+              "title": "El Starship podría volver a volar dentro de once días",
+              "text": "Según una lista de lanzamientos citada por Starlust, el vuelo 16 de Starship podría despegar no antes del 16 de diciembre, solo 33 días después del vuelo 15. SpaceX no lo ha confirmado. El 14 de noviembre la empresa logró atrapar por primera vez la etapa superior con los brazos de la torre, un paso clave para la reutilización rápida que exige el plan lunar de la NASA; la transferencia de combustible en órbita está prevista para principios de 2027.",
+              "link": {
+                "url": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/",
+                "source": "Starlust"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "80 %",
+            "text": "Parte de las exportaciones de petróleo ruso que transporta la flota fantasma, según la ministra francesa de Defensa. Unos 40 países acordaron el viernes en París perseguirla con más sanciones y abordajes."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "6 dic",
+                "what": "Vence el mandato de Eisenkot para formar Gobierno en Israel (prorrogable 14 días)"
+              },
+              {
+                "when": "11–12 dic",
+                "what": "Plazo para evitar el cierre del Gobierno de EE.UU. · 12 dic, regreso de Puigdemont"
+              },
+              {
+                "when": "15–16 dic",
+                "what": "Ministerial intermedia de la ESA en Roma · posible vuelo 16 de Starship"
+              },
+              {
+                "when": "23 dic",
+                "what": "Constitución de las Cortes: primera votación conjunta PP-Vox"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Lee el análisis de Christopher Newman en The Conversation: en pocas páginas plantea la tesis de que el primer actor en el polo sur lunar fijará la práctica y, con ella, la gobernanza. Puedes citarlo como fuente secundaria reciente para contrastar las «zonas de seguridad» de los Acuerdos Artemis con el marco de COPUOS."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "El lanzamiento de ICEYE y MDA muestra que el radar SAR comercial es un mercado en plena expansión, con demanda de defensa tras Ucrania. Para una empresa europea, la oportunidad está en los servicios de valor añadido —análisis de imágenes, vigilancia marítima de flotas como la fantasma rusa— y en ofrecer capacidad de lanzamiento europea a quienes hoy dependen del Falcon 9."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Kyiv Post (4–5 dic), Interfax-Ucrania (4 dic), Comisión Europea, DG Industria de Defensa y Espacio (4 dic), AP vía WSLS (4 dic), Meduza (4 dic), Al Jazeera (4 dic), CBS News (4 dic), NBC News (4 dic), Libertad Digital (5 dic), Moncloa.com (4 dic), Crónica Global (4 dic), Space.com (4 dic), Asia Times / The Conversation (2 dic), NewSpace Economy (29 nov), Starlust (nov–dic). Las cifras de víctimas en Ucrania son provisionales. La causa del F-16 caído, las afirmaciones iraníes sobre petroleros minados y el informe de AP sobre Netanyahu no están verificados de forma independiente. La información de Crónica Global sobre la financiación del regreso de Puigdemont no cita fuentes. La fecha del vuelo 16 de Starship no es oficial. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 05.12.2026."
+}
