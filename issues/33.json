@@ -1,0 +1,419 @@
+{
+  "number": 33,
+  "week": 49,
+  "date": "2026-12-06",
+  "dateLabel": "Domingo, 6 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Rusia lanza 25 misiles de crucero y 123 drones de largo alcance contra Ucrania y mata al menos a 12 personas entre el viernes y el sábado; Kallas dice que los ataques «podrían constituir crímenes de guerra» y Zelenski vuelve a pedir Patriot contra el «terror balístico». En el Foro de Doha, Lavrov cierra la puerta a Ucrania en la OTAN y la jefa del MI6 describe un 2027 de «no-paz».",
+      "Eisenkot agota hoy a medianoche su plazo para formar Gobierno en Israel y está dispuesto a jurar un Ejecutivo en minoría; Israel mata al jefe de las Brigadas al-Qassam en Gaza y los Guardianes iraníes dicen haber incendiado cinco petroleros en Ormuz, mientras Araghchi ve una solución diplomática «al alcance».",
+      "El PP ofrece a Vox cuatro ministerios y una vicepresidencia, según El Debate, a 17 días de que se constituyan las Cortes; el PSOE, ya sin Sánchez, pone a Armengol al frente de una gestora. En el espacio, un Falcon 9 lanza satélites espía desde California y Europa llega a la cuenta atrás de la ministerial de Roma, que decidirá si arranca su transporte tripulado."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · 4–5 dic",
+        "title": "Misiles contra Kyiv y Kaniv, una bomba de tres toneladas en el frente: al menos 12 muertos en un día",
+        "dek": "Rusia lanzó el sábado 25 misiles de crucero —todos derribados, según Zelenski— y 123 drones de largo alcance. Los balísticos, más difíciles de interceptar, alcanzaron Kyiv y Cherkasy. Un ataque dañó la presa que sostiene la única carretera de Kaniv sobre el Dniéper.",
+        "body": [
+          "La ofensiva rusa sobre la retaguardia ucraniana no afloja. Entre la noche del viernes y la tarde del sábado murieron al menos 12 personas en todo el país, según el recuento de Al Jazeera a partir de datos de las autoridades ucranianas. Los misiles balísticos golpearon Kyiv y Kaniv, en la región de Cherkasy, donde murieron al menos cuatro personas. En Zaporiyia, un ataque de la tarde del sábado mató a otras cuatro, según el gobernador regional, Mykhailo Semikin; en Balabyne, un pueblo de primera línea, una bomba planeadora de tres toneladas mató a dos; Rivne e Izium sumaron un muerto cada una. Zelenski denunció además que un dron cayó junto a un árbol de Navidad en Zaporiyia e hirió a cinco personas, entre ellas dos niños pequeños.",
+          "El objetivo energético y logístico es evidente. En Kaniv, el impacto dañó la presa por la que pasa la única carretera de la ciudad sobre el Dniéper: «El tráfico por la presa está suspendido», escribió en Telegram el gobernador militar de Cherkasy, Ihor Taburets. El martes, otro ataque ya había destruido el tramo central del puente ferroviario y de carretera de Cherkasy. El Ministerio de Defensa ruso habló de «un ataque masivo» contra objetivos industriales-militares y de transporte en Kyiv y Cherkasy, y aseguró haber derribado 92 drones ucranianos durante la noche. La alta representante de la UE, Kaja Kallas, calificó los ataques de «indiscriminados y deliberados» y advirtió de que «podrían constituir crímenes de guerra»."
+        ],
+        "quote": {
+          "text": "Necesitamos misiles Patriot para tener la oportunidad de proteger vidas frente a este terror balístico.",
+          "author": "Volodímir Zelenski · Presidente de Ucrania"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Destructions_in_Zaporizhzhia_after_Russian_attack%2C_2023-12-29_%2801%29.jpg/1280px-Destructions_in_Zaporizhzhia_after_Russian_attack%2C_2023-12-29_%2801%29.jpg",
+          "alt": "Edificio dañado y escombros en Zaporiyia tras un ataque ruso",
+          "credit": "Policía Nacional de Ucrania · Wikimedia Commons · CC BY 4.0",
+          "caption": "Daños en Zaporiyia tras un ataque ruso en diciembre de 2023 (imagen de archivo). La ciudad volvió a contar cuatro muertos el sábado."
+        },
+        "link": {
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+          "source": "Al Jazeera"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Muertos por ataques rusos, 4–5 de diciembre",
+          "note": "Víctimas mortales por localidad",
+          "bars": [
+            {
+              "label": "Zaporiyia",
+              "value": 4,
+              "display": "4"
+            },
+            {
+              "label": "Kyiv y Kaniv (Cherkasy)",
+              "value": 4,
+              "display": "≥4",
+              "highlight": true
+            },
+            {
+              "label": "Balabyne (frente)",
+              "value": 2,
+              "display": "2"
+            },
+            {
+              "label": "Rivne",
+              "value": 1,
+              "display": "1"
+            },
+            {
+              "label": "Izium (Járkiv)",
+              "value": 1,
+              "display": "1"
+            }
+          ],
+          "footnote": "Fuente: Al Jazeera / Reuters (5 dic 2026), con datos de autoridades ucranianas. Balance provisional: al menos 12 muertos en total."
+        },
+        {
+          "type": "analysis",
+          "title": "Doha, el foro donde se ve el tablero entero",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La 24.ª edición del Foro de Doha, con unos 6.750 participantes de 126 países bajo el lema «Redefinir la confianza global», ha reunido este fin de semana a casi todos los actores de las dos guerras que más pesan sobre Europa. El ministro ruso de Exteriores, Serguéi Lavrov, preguntado por si Ucrania podría entrar en la OTAN, respondió: «No. Nunca podremos tolerarlo». El iraní Abbas Araghchi dijo que una solución diplomática está «al alcance», pero advirtió de que «en cualquier momento las cosas pueden descontrolarse». El secretario general de la ONU, António Guterres, se reunió con él y reclamó «plena libertad de circulación en Ormuz»."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La intervención más citada fue la de Blaise Metreweli, la primera mujer al frente del MI6, en un raro discurso público: «En 2027 veo un mundo de no-paz, complejo, disputado y en una senda de escalada». Según sus datos, Rusia suma más de 1,6 millones de bajas en Ucrania y solo ha conquistado este año el 0,3 % del país. El turco Hakan Fidan resumió el ánimo regional —«no podemos externalizar nuestra propia seguridad»— y propuso como modelo el pacto de defensa entre Turquía, Arabia Saudí y Pakistán. Mientras, en Washington, el vicepresidente Vance se reunió con altos cargos emiratíes y cataríes para coordinar los canales con Teherán, aunque, según CBS, «no se acordó nada significativo»."
+            }
+          ],
+          "key": "La frase de Fidan es el argumento de la autonomía estratégica dicho por un aliado no europeo. Para tu TFG, Doha muestra que las potencias medias —Turquía, Catar, Arabia Saudí— están construyendo sus propios marcos de seguridad, igual que la UE intenta hacerlo en defensa y en el espacio."
+        },
+        {
+          "type": "analysis",
+          "title": "Israel: medianoche para Eisenkot",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El exjefe del Ejército Gadi Eisenkot, líder de Yashar, tiene hasta la medianoche de este domingo para comunicar al presidente Isaac Herzog que puede formar Gobierno o pedir una prórroga de 14 días. Su llamado «bloque del cambio» —partidos de izquierda, centro y derecha— suma 47 de los 120 escaños de la Knéset, según Reuters. El viernes dijo que llevará un Gobierno a votación la próxima semana aunque no tenga mayoría: en una moción de confianza basta la mayoría simple, y se espera que lo respalden la mayoría de los 19 diputados de los partidos árabes."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El escollo sigue siendo el ultraortodoxo Judaísmo Unido de la Torá, que exige exenciones del servicio militar para los estudiantes de las yeshivás; el Supremo ha prohibido las exenciones generalizadas y el Ejército dice necesitar más soldados. Según el Canal 13, el entorno de Eisenkot avisa: «Juraremos un Gobierno sin» los ultraortodoxos. Si fracasa, ha prometido convocar nuevas elecciones. Un Gobierno en minoría sería frágil, pero pondría fin a la era Netanyahu; el presidente sirio, Ahmed al-Sharaa, ya dijo en Doha que espera firmar un acuerdo de seguridad con el próximo Gobierno israelí."
+            }
+          ],
+          "key": "Washington presenta el cambio de Gobierno en Israel como antesala de decisiones sobre Irán. Vigila esta semana si el nuevo Ejecutivo nace y con qué socios: condiciona Ormuz, el precio del crudo y, de rebote, la agenda de seguridad europea."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Gaza · 6 dic",
+              "title": "Israel mata al jefe de las Brigadas al-Qassam en un ataque en Ciudad de Gaza",
+              "text": "La oficina de Netanyahu anunció el domingo que el Ejército mató durante la noche a Nafez Sabih, comandante del brazo armado de Hamás en Gaza, al que acusa de estar detrás de ataques contra «civiles y soldados israelíes». Fuentes próximas a Hamás confirmaron su muerte, según AFP. El ataque alcanzó un edificio de viviendas en Ciudad de Gaza; responsables del hospital Al-Shifa contabilizaron tres muertos y nueve heridos, sin identificarlos. Es el tercer jefe militar de Hamás que Israel dice haber matado este año, tras Izz al-Din al-Haddad y Mohammad Odeh en mayo. El sábado, el enviado de la Junta de Paz, Nickolay Mladenov, dijo en Doha que la autorización israelí para desplegar fuerzas de paz extranjeras no habría sido posible sin una «presión masiva» de EE.UU.",
+              "link": {
+                "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+                "source": "France 24"
+              }
+            },
+            {
+              "kicker": "Irán · Ormuz y Fujairah, 5 dic",
+              "title": "Los Guardianes dicen haber incendiado cinco petroleros «infractores»; otro buque, alcanzado frente a Emiratos",
+              "text": "La Armada de la Guardia Revolucionaria afirmó en la televisión estatal que cinco petroleros «infractores» sufrieron explosiones e incendios cuando hacían transbordos de crudo por una ruta del sur del estrecho que Teherán considera vetada, con los sistemas de posicionamiento apagados. No hay confirmación independiente. La agencia británica UKMTO sí informó de que un proyectil «desconocido» alcanzó un petrolero fondeado a 18 millas náuticas al este de Fujairah —el puerto emiratí que permite esquivar Ormuz—; el fuego se apagó y «toda la tripulación está a salvo». Irán sostiene además que el F-16 estadounidense caído el viernes fue derribado por fuego amigo, hipótesis que, según CBS, el Ejército de EE.UU. también investiga.",
+              "link": {
+                "url": "https://www.arabnews.com/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3015317",
+                "source": "Arab News / AFP"
+              }
+            },
+            {
+              "kicker": "UE · 5 dic",
+              "title": "Kallas: los ataques rusos «podrían constituir crímenes de guerra»",
+              "text": "La jefa de la diplomacia europea calificó de «indiscriminados y deliberados» los bombardeos de los últimos días sobre ciudades e infraestructuras ucranianas. Según la UE, hay abiertas investigaciones sobre más de 200.000 presuntos crímenes internacionales cometidos por Rusia desde febrero de 2022, y 18 Estados miembros investigan acusaciones similares en sus tribunales. La declaración llega a la espera de que los Veintisiete cierren este mes el 22.º paquete de sanciones.",
+              "link": {
+                "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+                "source": "Euronews"
+              }
+            },
+            {
+              "kicker": "Reino Unido · Doha, 5 dic",
+              "title": "La jefa del MI6 avisa de una era de «no-paz» y de que la IA es «una puerta de un solo sentido»",
+              "text": "Blaise Metreweli dedicó parte de su discurso a la inteligencia artificial: «Los modelos publicados no pueden retirarse». Pidió diálogo con China, incluidas líneas directas para crisis, y citó a Rumi para dirigirse a Irán: «Hay un campo. Te veré allí». Recordó que Irán ha lanzado «miles de misiles y drones» contra la región desde que empezaron los ataques en febrero. El Reino Unido asumirá el año próximo la presidencia del G20.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Doha_Forum_Opening.jpg/1280px-Doha_Forum_Opening.jpg",
+                "alt": "Sesión inaugural del Foro de Doha con el público en la sala principal",
+                "credit": "Qatarconferenceswiki · Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "Sesión inaugural de una edición anterior del Foro de Doha, que este año cierra el domingo 6."
+              },
+              "link": {
+                "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+                "source": "Euronews"
+              }
+            },
+            {
+              "kicker": "Europa · Roma, 6 dic",
+              "title": "Le Pen va a Roma a buscar a Meloni: «Cuatro grandes naciones podrían formar una minoría de bloqueo»",
+              "text": "La favorita para las presidenciales francesas interviene este domingo en la fiesta anual de Hermanos de Italia en el Circo Máximo, tras reunirse antes con Matteo Salvini; la acompaña su sobrina Marion Maréchal, no Jordan Bardella. El jueves dijo que cuatro grandes países europeos juntos «podrían formar una minoría de bloqueo» en la UE, y en el <em>Corriere della Sera</em> aseguró que su relación con Meloni «no es en absoluto distante». Las dos discrepan en Ucrania: Le Pen dice que recortaría la ayuda militar a Kyiv.",
+              "link": {
+                "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+                "source": "France 24"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "17",
+        "statLabel": "días para la constitución de las Cortes, el 23 de diciembre, con la Mesa del Congreso como primera pieza del pacto PP-Vox",
+        "title": "Cuatro ministerios y una vicepresidencia: la oferta del PP a Vox que nadie confirma",
+        "body": [
+          "La negociación entre Feijóo y Abascal ya tiene cifras, aunque no oficiales. Según <em>El Debate</em>, el PP ha ofrecido a Vox cuatro carteras —Defensa, Cultura, Familia y Agricultura— y una nueva vicepresidencia para Santiago Abascal. Vox no ha confirmado si entrará en el Consejo de Ministros, y el PP insiste en que aún no se habla de cargos: «No hemos comenzado con los distintos ministerios», dijo la portavoz popular en el Congreso, Ester Muñoz, que describe las conversaciones como «muy embrionarias» y sitúa la investidura «probablemente en enero». Ambas formaciones aseguran negociar «en la más absoluta discreción» y prometen publicar los acuerdos «sin cláusulas ocultas, sin medias verdades».",
+          "El eje del pacto sigue siendo la estabilidad presupuestaria. Los últimos Presupuestos Generales se aprobaron en diciembre de 2022, y Feijóo prometió en noviembre presentar «el presupuesto del año 27 en la primavera del año 27»; el presidente del Senado, Pedro Rollán, ha llegado a hablar de «cinco presupuestos» y sitúa la investidura entre el 15 y el 20 de enero. La diputada de Vox Rocío de Meer admitió que su partido no impondrá todo su programa con 52 diputados; el principal desacuerdo es la inmigración irregular, las deportaciones y la «prioridad nacional» en algunas prestaciones. Antes, el 23 de diciembre, habrá que repartir la Mesa del Congreso, en la que Vox se quedó sin sitio en 2023."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Madrid_-_Hemiciclo_del_Congreso_-_141203_100638.jpg/1280px-Madrid_-_Hemiciclo_del_Congreso_-_141203_100638.jpg",
+          "alt": "Vista del hemiciclo vacío del Congreso de los Diputados en Madrid",
+          "credit": "Barcex · Wikimedia Commons · CC BY-SA 3.0",
+          "caption": "El hemiciclo del Congreso, que se constituirá el 23 de diciembre."
+        },
+        "link": {
+          "url": "https://www.eldebate.com/espana/20261206/claves-negociacion-feijooabascal-pp-ofrece-defensa-cultura-familia-agricultura-buscan-discrecion_489042.html",
+          "source": "El Debate"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Un Gobierno que se forma mientras la oposición se reconstruye",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El Comité Federal del PSOE aprobó el sábado por unanimidad la gestora que dirigirá el partido tras la dimisión de Pedro Sánchez como secretario general: la preside Francina Armengol, presidenta del Congreso, con Rebeca Torró como coordinadora y 22 miembros, entre ellos el ministro en funciones Jordi Hereu (PSC). Armengol prometió «partirse la cara». La gestora se reunirá por primera vez el miércoles 9 y no hay fecha para el congreso extraordinario: unas federaciones quieren elegir al sucesor tras las autonómicas y municipales de mayo de 2027 y otras, antes."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Feijóo negociará su investidura con un PSOE sin líder y sin estrategia definida, y ni socialistas ni populares quieren la abstención. Eso deja a Vox como único socio posible y le da margen para elevar el precio. La cartera de Defensa, si finalmente fuera para Vox, tendría un peso especial: es la que gestiona buena parte del gasto español en espacio militar y en programas europeos de defensa."
+            }
+          ],
+          "key": "Si escribes sobre la posición española en la autonomía estratégica europea, apunta este dato: Defensa en manos de un socio euroescéptico cambiaría el tono de España en la Brújula Estratégica, en los programas de la Agencia Europea de Defensa y en la financiación de IRIS² o de la observación militar."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "PSOE · 5 dic",
+              "title": "Armengol encabeza la gestora socialista; la sucesión de Sánchez, sin calendario",
+              "text": "La lista, aprobada por unanimidad, incluye a varios secretarios de organización regionales y alcaldes; según Vozpópuli, la Izquierda Socialista protestó por quedar fuera. Según medios nacionales, los miembros de la gestora no competirían por la secretaría general. El presidente castellano-manchego, Emiliano García-Page, ya ha advertido de que la gestora «va a tener una situación muy difícil».",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Francina_Armengol_2021.jpg",
+                "alt": "Retrato de Francina Armengol",
+                "credit": "Govern de les Illes Balears · Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "Francina Armengol, presidenta de la gestora del PSOE."
+              },
+              "link": {
+                "url": "https://infobae.com/america/agencias/2026/12/05/el-psoe-nombra-los-miembros-de-su-direccion-provisional-tras-la-dimision-de-pedro-sanchez",
+                "source": "EFE vía Infobae"
+              }
+            },
+            {
+              "kicker": "Junts · 3 dic",
+              "title": "Puigdemont abre la puerta a su relevo al frente de Junts: «No será inmediato»",
+              "text": "En una entrevista con el <em>Corriere della Sera</em>, el expresident, que está a punto de cumplir 64 años, dijo que todos los partidos deben pensar en renovar liderazgos: «No pasará de inmediato, pero también tengo que pensarlo». Promete seguir comprometido con la independencia «tanto si dirijo Junts como si me retiro». Volverá a Catalunya el sábado 12, tras nueve años en Bélgica; ocupará su escaño al menos en el primer pleno y el jueves 17 presentará su plan independentista actualizado. Avisa de que no ejercerá de jefe de la oposición. La dirección de Jordi Turull descarta un congreso extraordinario a corto plazo.",
+              "link": {
+                "url": "https://en.ara.cat/politics/puigdemont-opens-the-door-to-renewing-the-leadership-in-junts-it-will-not-happen-immediately-but-also-have-to-think-about-it_1_5931939.html",
+                "source": "Ara"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "SpaceX · Vandenberg, 5 dic",
+        "title": "Otro Falcon 9 para los espías estadounidenses: NROL-132 y la constelación que nadie más puede lanzar",
+        "dek": "SpaceX pone en órbita satélites de la Oficina Nacional de Reconocimiento desde California. Es la quinta misión del año para su constelación proliferada en órbita baja, y todas las del contrato van en cohetes de SpaceX.",
+        "body": [
+          "El Falcon 9 despegó el sábado a las 13.00 (hora del Pacífico; 22.00 en la península) desde el complejo SLC-4E de la Base de la Fuerza Espacial de Vandenberg con la misión NROL-132 para la Oficina Nacional de Reconocimiento (NRO). La agencia confirmó horas después el despliegue correcto de los satélites, que según su comunicado demuestra que se pueden «poner en órbita sistemas nacionales críticos más rápido que nunca». La primera etapa, B1088, completó su 21.º vuelo y aterrizó a los ocho minutos y medio en el dron marino <em>Of Course I Still Love You</em>: el aterrizaje 685 de un propulsor Falcon. Fue el lanzamiento 81 desde Vandenberg en 2026.",
+          "Según Spaceflight Now, NROL-132 es la tercera misión de la NRO contratada a través del carril 1 de la fase 3 del programa de lanzamientos de seguridad nacional (NSSL), supervisado por el Mando de Sistemas Espaciales. Todas las misiones de ese carril han ido a SpaceX: cohetes como el Terran R de Relativity, el Neutron de Rocket Lab o el Nova de Stoke quedan excluidos por no haber volado aún con éxito."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/NROL-85_Mission_Launches_from_Vandenberg_Space_Force_Base_%28220417-F-GJ070-1069%29.jpg/1280px-NROL-85_Mission_Launches_from_Vandenberg_Space_Force_Base_%28220417-F-GJ070-1069%29.jpg",
+          "alt": "La primera etapa de un Falcon 9 aterriza de noche en Vandenberg dejando una estela de luz",
+          "credit": "U.S. Space Force / Tiarra Sibley · Wikimedia Commons · Dominio público",
+          "caption": "Aterrizaje de un Falcon 9 en Vandenberg tras una misión anterior de la NRO, NROL-85, en 2022."
+        },
+        "link": {
+          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+          "source": "Spaceflight Now"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "21",
+              "label": "vuelos de la primera etapa B1088"
+            },
+            {
+              "value": "685",
+              "label": "aterrizajes de propulsores Falcon"
+            },
+            {
+              "value": "81",
+              "label": "lanzamientos desde Vandenberg en 2026"
+            },
+            {
+              "value": "5.ª",
+              "label": "misión del año para la constelación proliferada de la NRO"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Nueve días para Roma: Europa decide si empieza a construir su propio acceso tripulado",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El 15 de diciembre, los ministros de los Estados de la ESA se reúnen en Roma en una ministerial intermedia que, según la propia agencia, fijará la dirección del trabajo en órbita baja, la Luna y Marte, e iniciará los preparativos para presentar propuestas concretas en la ministerial de 2028. Según SpaceNews (3 dic), la ESA pedirá trasladar 260 millones de euros de programas de exploración —liberados por decisiones de EE.UU. sobre Gateway y Mars Sample Return— a vuelo tripulado y misiones lunares; otras fuentes hablaban de 280 millones. El Ariane 6 es el lanzador de referencia para esos estudios."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La página oficial de la ESA recuerda que la Estación Espacial Internacional «se acerca al final de su vida operativa» y pone sobre la mesa el transporte europeo de tripulaciones. El programa completo se ha estimado en unos 10.000 millones, una cifra no confirmada por la ESA. El lanzamiento de NROL-132 ilustra el problema de fondo: incluso dentro de EE.UU., un solo proveedor concentra las misiones de seguridad nacional, y Europa depende de ese mismo proveedor para llevar a sus astronautas."
+            }
+          ],
+          "key": "Roma es la prueba empírica que tu TFG necesita: si los ministros redirigen dinero hacia el transporte tripulado, Europa pasa de la retórica de la autonomía a una decisión presupuestaria. Prepárate para leer el comunicado final del 15 de diciembre buscando cifras, plazos y qué país lidera."
+        },
+        {
+          "type": "timeline",
+          "title": "Diciembre decisivo para el acceso europeo al espacio",
+          "items": [
+            {
+              "when": "7 dic",
+              "title": "OneWeb 21 · Falcon 9",
+              "text": "Satélites de la constelación de Eutelsat, lanzados desde California."
+            },
+            {
+              "when": "15 dic",
+              "title": "Ministerial ESA · Roma",
+              "text": "Decisión sobre los trabajos preparatorios del transporte tripulado europeo.",
+              "highlight": true
+            },
+            {
+              "when": "16 dic*",
+              "title": "Starship · vuelo 16",
+              "text": "Fecha preliminar, no confirmada por SpaceX."
+            },
+            {
+              "when": "17 dic",
+              "title": "Ariane 6 · VA272",
+              "text": "Lanza MetOp-SG-B1 de EUMETSAT; sexto vuelo del año."
+            },
+            {
+              "when": "2027",
+              "title": "Artemis III",
+              "text": "Ensayo tripulado en órbita terrestre."
+            },
+            {
+              "when": "2028",
+              "title": "Artemis IV",
+              "text": "Objetivo estadounidense de alunizaje tripulado.",
+              "highlight": true
+            }
+          ],
+          "note": "Fechas objetivo · sujetas a cambios",
+          "footnote": "* Según documentos de coordinación aérea citados por sitios de seguimiento. Fuentes: ESA, Arianespace / European Spaceflight, SpaceX, NASA."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "NASA · Goddard, 4 dic",
+              "title": "Dieciocho voluntarios de todo el mundo siguieron a Orion alrededor de la Luna",
+              "text": "La NASA ha analizado la campaña de seguimiento voluntario de Artemis II: de 34 organizaciones seleccionadas —empresas, agencias internacionales, universidades y radioaficionados—, 18 siguieron a Orion al menos una vez y 12 lo hicieron de forma consistente, con más de 500 horas de datos precisos. «Hay una comunidad global lista para apoyar la exploración lunar», dijo Ben Ashman, de SCaN. No habrá campaña similar para Artemis III, que se quedará en órbita baja, pero sí podría haberla para Artemis IV.",
+              "link": {
+                "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+                "source": "NASA"
+              }
+            },
+            {
+              "kicker": "Arianespace · Kourou, 17 dic",
+              "title": "El Ariane 6 cerrará el año con su sexto vuelo de 2026",
+              "text": "El undécimo Ariane 6 llevará al MetOp-SG-B1 de EUMETSAT. Si despega, Arianespace habrá volado seis veces este año, frente a cuatro en 2025, en la parte baja de su objetivo de seis a ocho. El vuelo anterior, el 24 de noviembre, puso en órbita 36 satélites Amazon Leo, y Amazon ha ampliado su contrato hasta 24 misiones.",
+              "link": {
+                "url": "https://europeanspaceflight.com/arianespace-completes-10th-ariane-6-flight-with-next-expected-on-17-december/",
+                "source": "European Spaceflight"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "+200.000",
+            "text": "Presuntos crímenes internacionales cometidos por Rusia desde febrero de 2022 que están siendo investigados, según la UE. Dieciocho Estados miembros tienen causas abiertas."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "6 dic",
+                "what": "Medianoche: vence el plazo de Eisenkot para formar Gobierno en Israel"
+              },
+              {
+                "when": "9 dic",
+                "what": "Primera reunión de la gestora del PSOE"
+              },
+              {
+                "when": "11–12 dic",
+                "what": "Plazo de financiación del Gobierno de EE.UU. · 12 dic, regreso de Puigdemont"
+              },
+              {
+                "when": "15–17 dic",
+                "what": "Ministerial de la ESA en Roma · Ariane 6 con MetOp-SG-B1"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Guarda la página oficial de la ministerial intermedia de la ESA en Roma y, cuando se publique, el comunicado final: será una fuente primaria para medir si la autonomía en vuelo tripulado pasa del discurso al presupuesto. Contrástala con el análisis de NewSpace Economy sobre los 10.000 millones."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "El monopolio de facto de SpaceX en las misiones del NSSL abre una ventana para lanzadores nuevos en cuanto vuelen con éxito. En Europa, la lógica es la misma: quien tenga hardware probado cuando lleguen los contratos de seguridad y de transporte tripulado se llevará el mercado. Sigue de cerca a los proveedores de servicios de seguimiento y estaciones de tierra: la campaña de Artemis II muestra demanda real."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Al Jazeera / Reuters (5 dic), Euronews (4–5 dic), France 24 (6 dic), Reuters vía Al-Monitor (6 dic), Times of Israel (5 dic), CBS News (5–6 dic), Arab News / AFP (5 dic), El Debate (6 dic), EFE vía Infobae (5 dic), Vozpópuli (4 dic), Ara (3 dic), Spaceflight Now (5 dic), NASA (4 dic), ESA, SpaceNews (3 dic), European Spaceflight (24 nov). Las cifras de víctimas en Ucrania son provisionales. Las afirmaciones iraníes sobre los cinco petroleros y sobre la causa del derribo del F-16 no están verificadas de forma independiente. La oferta de ministerios del PP a Vox procede de El Debate y no ha sido confirmada por los partidos. La fecha del vuelo 16 de Starship no es oficial. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 06.12.2026."
+}
