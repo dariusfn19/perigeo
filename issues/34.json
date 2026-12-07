@@ -1,0 +1,357 @@
+{
+  "number": 34,
+  "week": 50,
+  "date": "2026-12-07",
+  "dateLabel": "Lunes, 7 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Gadi Eisenkot comunicó el domingo a Herzog, a pocas horas de que expirara su mandato, que lleva a la Knéset el 38.º Gobierno de Israel: un «Gobierno de emergencia» en minoría, sin el acuerdo con los ultraortodoxos y con el apoyo previsto de los partidos árabes. La votación debe celebrarse en siete días y puede cerrar la era Netanyahu esta misma semana.",
+      "Zelenski avisa de que Rusia prepara nuevos ataques para provocar un apagón en plena Navidad, tras una semana con unos 1.750 drones, más de 1.600 bombas y 82 misiles; un dron mata a una persona en Kryvyi Rih. En Roma, Le Pen propone a Meloni una alianza de Francia, Italia y España para «reformar en profundidad» la UE, y EE.UU. admite que su F-16 caído en Ormuz fue derribado por otro avión estadounidense.",
+      "Feijóo espera tener por escrito el pacto programático con Vox antes de Nochebuena, a 16 días de que se constituyan las Cortes; Abascal no fue al Día de la Constitución. En el espacio, el jefe del Indo-Pacífico confirma que China probó en octubre un arma en órbita contra un misil, y Europa llega a Roma con 260 millones por repartir."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Israel · 6 dic",
+        "title": "Eisenkot anuncia el 38.º Gobierno de Israel: un Ejecutivo «de emergencia» en minoría para relevar a Netanyahu",
+        "dek": "El líder de Yashar no pidió prórroga. Llevará a la Knéset un Gobierno sin acuerdo cerrado con el ultraortodoxo Judaísmo Unido de la Torá y que dependerá del apoyo o la abstención de los partidos árabes. La votación debe celebrarse en un máximo de siete días.",
+        "body": [
+          "«Señor presidente, tengo el honor de comunicarle que he decidido presentar el 38.º Gobierno del Estado de Israel ante la Knéset para su aprobación», dijo el domingo por la tarde Gadi Eisenkot a Isaac Herzog, pocas horas antes de que venciera a medianoche su mandato para formar Gobierno. Según <em>The Jerusalem Post</em>, el exjefe del Ejército había llegado a plantearse pedir una prórroga por la falta de acuerdo con Judaísmo Unido de la Torá (UTJ) sobre el reclutamiento de los ultraortodoxos y por las dudas de algunos diputados de su propio partido ante un Gobierno en minoría. Al final optó por lo que él mismo llamó un «Gobierno de emergencia»: las negociaciones con UTJ, «aunque se han llevado de forma positiva y sustantiva, todavía no han dado fruto», reconoció, y seguirán abiertas para que el partido pueda sumarse más tarde.",
+          "La coalición ya firmada incluye a Yisrael Beytenu, de Avigdor Liberman —que sería ministro de Defensa—, a los Demócratas de Yair Golan y a los seis diputados que el jueves rompieron con Naftali Bennett. Eisenkot prometió una ley de reclutamiento «integral, sin concesiones» y dijo que su mano sigue «tendida» hasta la votación, «incluido el Likud», aunque descartó un Gobierno de unidad con Netanyahu. Herzog le deseó suerte y le recordó que el nuevo Ejecutivo «debe ser un Gobierno para todos los ciudadanos de Israel». El Likud respondió que Eisenkot ha elegido una coalición controlada por «partidarios del terrorismo», en alusión al apoyo de los partidos árabes."
+        ],
+        "quote": {
+          "text": "Les miro a los ojos y les digo con seguridad: ese Gobierno no es posible. Esa opción ha sido rechazada de forma categórica, una y otra vez, y no por mí.",
+          "author": "Gadi Eisenkot · Líder de Yashar, sobre un Gobierno de unidad con Netanyahu"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg/1280px-Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg",
+          "alt": "Fachada del edificio de la Knéset, el Parlamento israelí, en Jerusalén",
+          "credit": "Gary Todd · Wikimedia Commons · CC0",
+          "caption": "La Knéset, en Jerusalén, votará esta semana el Gobierno de Eisenkot."
+        },
+        "link": {
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
+          "source": "The Jerusalem Post"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Una semana de ataques rusos contra Ucrania",
+          "note": "Armas empleadas por Rusia en los últimos siete días, según Zelenski",
+          "bars": [
+            {
+              "label": "Drones de ataque",
+              "value": 1750,
+              "display": "≈1.750",
+              "highlight": true
+            },
+            {
+              "label": "Bombas aéreas guiadas",
+              "value": 1600,
+              "display": "+1.600"
+            },
+            {
+              "label": "Misiles (muchos balísticos)",
+              "value": 82,
+              "display": "82"
+            }
+          ],
+          "footnote": "Fuente: Volodímir Zelenski en Facebook, recogido por Ukrinform y Ukrainska Pravda (6 dic 2026). Cifras del Gobierno ucraniano, no verificadas de forma independiente."
+        },
+        {
+          "type": "analysis",
+          "title": "Un Gobierno que cuelga de la abstención",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Para jurar el cargo, a Eisenkot no le hacen falta 61 escaños: basta con que haya más votos a favor que en contra. Los líderes de Ra’am y de la Lista Conjunta se han comprometido a apoyar un Gobierno que sustituya a Netanyahu, ya sea votando a favor o absteniéndose. El riesgo está en el otro extremo: el presidente de UTJ, Yaakov Asher, ha dicho que sus diputados votarán en contra si se presenta un Gobierno en minoría antes de firmar un acuerdo, y varios diputados de Yashar dudan, según la prensa israelí. El principal escollo con UTJ es la exigencia de Eisenkot de que los grandes rabinos llamen a alistarse a los estudiantes de las yeshivás que no estudian y de controlar la asistencia con datos biométricos."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "La composición del Gobierno, sus líneas generales y los acuerdos de coalición deben presentarse a la Knéset al menos 24 horas antes del pleno de investidura, que convocará el presidente de la Cámara, Matan Kahana. Algunos analistas lo esperan ya el miércoles. Si hay acuerdo con UTJ, previsiblemente incluirá exenciones al servicio militar, una concesión sobre una de las grandes promesas de campaña del bloque. Si la votación fracasa, Herzog podría encargar la tarea a otro candidato, previsiblemente Netanyahu, aunque los plazos que dan los medios no coinciden."
+            }
+          ],
+          "key": "Un Gobierno israelí nuevo cambia la ecuación con Irán, Siria y Gaza, y con ella el precio del crudo y la presión sobre la defensa europea. Para tu TFG, fíjate en el patrón: igual que en España, la gobernabilidad depende de socios que no se sientan en el Consejo de Ministros, y eso condiciona la política exterior."
+        },
+        {
+          "type": "analysis",
+          "title": "Ormuz: fuego propio, un plan de dos días y un bloqueo «blindado»",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El Mando Central de EE.UU. (CENTCOM) reconoció el domingo que el F-16 caído el viernes cerca de Ormuz fue alcanzado por error: su piloto se eyectó frente a la costa de Omán «debido a un fallo de designación de blanco de otro avión estadounidense», según la evaluación preliminar. El portavoz del Pentágono, Sean Parnell, anunció que el Ejército dejará de usar la expresión «fuego amigo» y hablará de «designación incorrecta». Ese mismo día, el CENTCOM dijo haber inutilizado en el golfo de Omán un petrolero con bandera de Angola que había ignorado repetidamente sus órdenes al intentar romper el bloqueo."
+            },
+            {
+              "label": "Qué implica",
+              "text": "En paralelo, una fuente iraní contó a MS NOW en el Foro de Doha que Washington se interesó hace días por la redacción de una propuesta para reabrir el estrecho y reanudar el diálogo directo. Teherán pide un gesto previo: «Suavizar el bloqueo, liberar parte de nuestros activos congelados». Su plan es de dos días: primero actúa EE.UU.; después, Irán reabre Ormuz, vuelve a negociar e invita al OIEA a hablar del acceso a sus instalaciones nucleares dañadas. El secretario de Defensa, Pete Hegseth, presume de un bloqueo «blindado», y el ministro iraní Abbas Araghchi replicó en Doha: «La guerra nos ha hecho más fuertes»."
+            }
+          ],
+          "key": "El exasesor de Biden Amos Hochstein lo resumió en Doha: el estrecho «está abierto, pero con asterisco». Mientras Europa dependa de escoltas estadounidenses para su energía, cada incidente en Ormuz recuerda el coste de no tener capacidades propias, la misma lógica que aplicas al espacio."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Ucrania · 6 dic",
+              "title": "Zelenski avisa: Rusia prepara un apagón para Navidad",
+              "text": "«Mientras Europa y América celebran San Nicolás y se preparan para la Navidad, Rusia prepara nuevos ataques para paralizar la logística y la infraestructura energética ucranianas y provocar un apagón», escribió el presidente. La noche anterior fueron atacadas centrales y subestaciones en las regiones de Kyiv, Dnipropetrovsk, Járkiv y Sumy. En Zaporiyia, Rusia lanzó siete bombas guiadas contra viviendas y alcanzó con drones una biblioteca infantil, el ferrocarril y la central hidroeléctrica del Dniéper: 29 heridos, cuatro de ellos niños. Ukrinform cifra en cinco muertos y 40 heridos los ataques del día 5 en la ciudad y su entorno. Un dron FPV mató a dos personas en Kramatorsk. Según el ministro de Energía, Denís Shmihal, Rusia golpeó más de 40 veces el sistema energético en los tres primeros días de diciembre.",
+              "link": {
+                "url": "https://www.ukrinform.net/rubric-ato/4192260-zelensky-russia-preparing-new-attacks-to-cripple-ukraines-logistics-energy-systems-and-cause-blackout.html",
+                "source": "Ukrinform"
+              }
+            },
+            {
+              "kicker": "Ucrania · Kryvyi Rih, 7 dic",
+              "title": "Un dron incendia un edificio de viviendas: un muerto y seis heridos",
+              "text": "Rusia atacó con drones la ciudad natal de Zelenski hacia la 1.45 de la madrugada del lunes. Un impacto prendió fuego a un edificio de cinco plantas y otro alcanzó un mercado; también fue atacada una infraestructura en otro distrito. El jefe de la administración militar regional, Oleksandr Hanzha, informó de un muerto y seis heridos; un hombre de 63 años está en estado grave.",
+              "link": {
+                "url": "https://en.lb.ua/news/2026/12/07/53218_killed_six_injured_strike_kryvyi.html",
+                "source": "LB.ua"
+              }
+            },
+            {
+              "kicker": "Europa · Roma, 6 dic",
+              "title": "Le Pen, ante Meloni: una alianza de Francia, Italia y España para «reformar en profundidad» la UE",
+              "text": "En la fiesta Atreju de Hermanos de Italia, en el Circo Máximo, la favorita para las presidenciales francesas de abril pidió una alianza de «tres naciones latinas y mediterráneas —Italia, Francia y ahora España—» para un «renacimiento de nuestras naciones». Dijo que la UE necesita «una actualización de software» y cargó contra la «locura verde» de Von der Leyen. Meloni la escuchó en primera fila tras su primer almuerzo juntas en una década; la presentó Matteo Salvini. Las diferencias siguen ahí: Meloni apoya a Kyiv y a la OTAN; Le Pen promete cortar la ayuda militar a Ucrania y recortar la aportación francesa al presupuesto de la UE. «Italia no es Francia, Francia no es Italia», admitió.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Marine_Le_Pen_VIVA_24_%28cropped%29.jpg/1280px-Marine_Le_Pen_VIVA_24_%28cropped%29.jpg",
+                "alt": "Marine Le Pen hablando en un mitin",
+                "credit": "Vox España · Wikimedia Commons · CC0",
+                "caption": "Marine Le Pen en el acto Viva 24 de Vox en Madrid (imagen de archivo)."
+              },
+              "link": {
+                "url": "https://www.yahoo.com/news/politics/articles/frances-le-pen-meets-meloni-062041419.html",
+                "source": "AFP vía Yahoo News"
+              }
+            },
+            {
+              "kicker": "Siria · Doha, 5–6 dic",
+              "title": "Al-Sharaa condiciona un pacto de seguridad con Israel al próximo Gobierno",
+              "text": "El presidente sirio dijo en el Foro de Doha que, «quizá en los próximos días, si el nuevo Gobierno toma el camino correcto», Damasco responderá positivamente. EE.UU. media, con apoyo del Reino Unido y Rusia. Pero puso una condición: la retirada israelí de las zonas ocupadas tras la caída de Asad en diciembre de 2024 y el respeto al acuerdo de separación de 1974. «Sin eso no puede haber acuerdo», dijo. Israel ha prometido no abandonar su «zona de seguridad» en el sur de Siria, donde el viernes dijo haber matado a seis hombres armados.",
+              "link": {
+                "url": "https://english.aawsat.com/arab-world/5349604-sharaa-opens-door-security-deal-israel-contingent-formation-new-israeli",
+                "source": "Asharq Al-Awsat"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "16",
+        "statLabel": "días para que se constituyan las Cortes, el 23 de diciembre, con las Mesas del Congreso y del Senado aún por repartir",
+        "title": "Feijóo quiere el pacto con Vox «por escrito» antes de Nochebuena; Abascal falta al Día de la Constitución",
+        "body": [
+          "El líder del PP aprovechó los tradicionales corrillos del 6 de diciembre en el Congreso, en el 48.º aniversario de la Constitución, para fijar su calendario. Preguntado si habrá acuerdo programático con Vox antes del 23, respondió: «Espero que sí». Según elDiario.es, Feijóo relató que el primer contacto llegó «a las 24 horas» de las elecciones del 29 de noviembre, el segundo un día después y, el miércoles, la reunión secreta con Santiago Abascal en un hotel de Madrid. Defendió un Consejo de Ministros compartido —«una coalición, teóricamente, da más estabilidad»—, aseguró que aún no se ha hablado de cargos y prometió que «todo va a quedar por escrito» y se publicará «nada más firmarse». La dificultad, admitió, es «cruzar dos culturas» políticas.",
+          "El gran ausente fue Abascal, que envió una delegación de cinco personas encabezada por el vicesecretario Ignacio de Hoces; según <em>El Independiente</em>, se marchó del cóctel media hora después del discurso de la presidenta del Congreso, Francina Armengol. Feijóo dijo que Abascal le había avisado. Sobre la «remigración» que reclama Vox, el líder popular se remitió al Pacto Europeo de Retorno, que permite crear centros de retorno en terceros países. La investidura, coinciden las fuentes, no llegará antes de Reyes, sino a mediados o finales de enero."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Columnas_y_fachada_del_Congreso_de_los_Diputados_de_Espa%C3%B1a.JPG/1280px-Columnas_y_fachada_del_Congreso_de_los_Diputados_de_Espa%C3%B1a.JPG",
+          "alt": "Columnas y fachada principal del Palacio de las Cortes, sede del Congreso de los Diputados",
+          "credit": "Dilema · Wikimedia Commons · CC BY 3.0",
+          "caption": "La fachada del Congreso, escenario el domingo de los actos por el Día de la Constitución."
+        },
+        "link": {
+          "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
+          "source": "elDiario.es"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Primera pieza del pacto: las Mesas del Congreso y del Senado",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Antes que los ministerios toca repartir las Mesas, que se votan el 23 de diciembre. Según <em>El Independiente</em>, la propuesta inicial del PP es quedarse con la presidencia del Congreso, repartir de forma equitativa el resto de puestos y ceder a Vox la presidencia del Senado, lo que dejaría en el aire el papel de Pedro Rollán. A Vox no termina de convencerle. En 2023 renunció a las presidencias; ahora reclama estar en la Mesa «indiscutiblemente», como tercera fuerza. El PP insiste en que no se ha negociado ningún nombre."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La oferta publicada por <em>El Debate</em> —cuatro ministerios, entre ellos Defensa, y una vicepresidencia para Abascal— sigue sin confirmarse; Vox remite al mensaje de su líder contra las «especulaciones interesadas». De Hoces solo se comprometió a una cosa: «Estamos trabajando todos los días para echar a Pedro Sánchez lo antes posible». Feijóo, por su parte, recuerda que el PP tiene «el 72 % de los diputados del cambio», una cifra con la que pretende fijar la proporción del reparto."
+            }
+          ],
+          "key": "Le Pen citó el domingo a España, junto a Italia y Francia, como pieza de su alianza para frenar a Bruselas. Para tu TFG, el dato a seguir es quién se queda Defensa y con qué línea europea: de ese ministerio depende buena parte de la postura española en los programas de defensa y espacio de la UE."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Catalunya · 12–17 dic",
+              "title": "Puigdemont vuelve el sábado: aeropuerto, Parlament y, después, Illa",
+              "text": "El expresident tomará un vuelo a las nueve de la mañana en Bruselas y, al aterrizar en El Prat, irá directamente al Parlament, adonde llegará hacia mediodía. Lo recibirán los presidentes de la ANC, Òmnium, el Consell de la República y la AMI, cientos de alcaldes de Junts, ERC, la CUP e independientes, y el Govern del 1-O. Hablará ante los diputados de las legislaturas desde 2015 invitados por Josep Rull. El lunes 14 asistirá a la ejecutiva de Junts; el miércoles 16, a las 9.00, a la sesión de control a Illa; y el jueves 17, a las 19.00, dará una conferencia en el CCIB. La reunión con Illa en el Palau será la semana del 21, sin fecha cerrada.",
+              "link": {
+                "url": "https://www.vilaweb.cat/noticies/setmana-retorn-puigdemont-exili/",
+                "source": "VilaWeb"
+              }
+            },
+            {
+              "kicker": "Vox · 6 dic",
+              "title": "Mensaje único y silencio: la consigna de Bambú en el Congreso",
+              "text": "La delegación de Vox en el Congreso —De Hoces, los diputados Alberto Rodríguez, Juanjo Aizcorbe y José María Sánchez, el senador Ángel Pelayo Gordillo y la presidenta de las Corts valencianas, Llanos Massó— cumplió la orden de «silencio absoluto» de la dirección. Dentro del partido conviven dos ritmos: unos quieren que la negociación «vaya rápido»; otros creen que, tras «ocho años de Gobierno de Sánchez», pueden aguantar «ocho días más» si el acuerdo pasa de las fiestas.",
+              "link": {
+                "url": "https://www.elindependiente.com/espana/2026/12/06/vox-pp-debate-reparto-mesas-congreso-senado-pacto-programatico-feijoo-abascal/",
+                "source": "El Independiente"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "China · EE.UU. · 5 dic",
+        "title": "El jefe militar de EE.UU. en el Pacífico confirma que China disparó desde la órbita contra un misil",
+        "dek": "El almirante Samuel Paparo es el primer mando estadounidense que habla en público del ensayo del satélite Shiyan-33. Según Reuters, en octubre lanzó un proyectil contra un misil disparado desde tierra. No se sabe si acertó.",
+        "body": [
+          "«Una carga útil espacial para defensa aérea y antimisiles integrada»: así describió el sábado el almirante Samuel Paparo, jefe del Mando Indo-Pacífico, lo que China probó en octubre, en el Foro Nacional de Defensa Reagan, en California. Añadió que Pekín intentó enmascarar el ensayo con un lanzamiento tierra-aire simultáneo. Un día antes, Reuters había publicado, citando a tres personas conocedoras del test, que el satélite Shiyan-33 disparó desde la órbita baja un arma para interceptar en pleno vuelo un misil lanzado desde tierra. «No está claro si la prueba funcionó», escribe la agencia. Es el primer ensayo conocido públicamente de una defensa antimisiles basada en el espacio.",
+          "El Shiyan-33 despegó el 27 de marzo desde Jiuquan en una variante del Larga Marcha 2C; la prensa estatal china lo presentó como un satélite para «experimentos científicos relacionados con la exploración del entorno espacial». Según <em>The War Zone</em>, el astrónomo Jonathan McDowell y otros analistas independientes han cruzado su trayectoria con un ensayo de misil desde Taiyuan hacia las 05.00 UTC del 31 de octubre, sin confirmar el vínculo; la empresa Vantor ha difundido imágenes orbitales del satélite. Dos fuentes de Reuters añaden que Washington lo ve también como una amenaza para sus satélites, porque un arma capaz de interceptar misiles podría apuntar a naves espaciales. El Ministerio de Exteriores chino dijo el miércoles que Pekín se opone a la «militarización» del espacio. «Van muy rápido», resumió el secretario de la Fuerza Aérea, Troy Meink."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/ADM_Samuel_J._Paparo_Jr._%283%29.jpg/1280px-ADM_Samuel_J._Paparo_Jr._%283%29.jpg",
+          "alt": "Retrato oficial del almirante Samuel J. Paparo con uniforme de la Armada de EE.UU.",
+          "credit": "U.S. Navy · Wikimedia Commons · Dominio público",
+          "caption": "El almirante Samuel Paparo, jefe del Mando Indo-Pacífico de EE.UU."
+        },
+        "link": {
+          "url": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
+          "source": "The War Zone"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Los 260 millones que la ESA pedirá mover en Roma",
+          "note": "Reasignación propuesta, en millones de euros",
+          "bars": [
+            {
+              "label": "Estudios de vehículo tripulado europeo",
+              "value": 100,
+              "display": "100 M€",
+              "highlight": true
+            },
+            {
+              "label": "Alianza para una misión lunar robótica",
+              "value": 100,
+              "display": "100 M€"
+            },
+            {
+              "label": "Módulos de servicio europeos para Orion",
+              "value": 60,
+              "display": "60 M€"
+            }
+          ],
+          "footnote": "Fuente: Ars Technica (4 dic) y European Spaceflight (5 dic), vía New Space Economy. Propuesta pendiente de aprobación ministerial el 15 de diciembre."
+        },
+        {
+          "type": "analysis",
+          "title": "Armas en órbita: lo que cambia para Europa",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El ensayo chino llega mientras EE.UU. discute cómo pagar su propio escudo. En el mismo foro, Hegseth pidió al Congreso 1,5 billones de dólares para defensa y que «invierta en nuestra ventaja espacial»; los 350.000 millones del proyecto de reconciliación incluyen la Cúpula Dorada (<em>Golden Dome</em>), con interceptores en el espacio, y siguen bloqueados. La carrera ya no es solo de lanzadores o constelaciones: es de capacidades de combate en órbita baja, justo donde operan los satélites comerciales."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Europa no tiene nada comparable ni un debate abierto sobre ello. Su agenda inmediata es más modesta: el 15 de diciembre, en Roma, la ESA pedirá a los ministros reasignar 260 millones, de los que solo 100 irían a estudiar un vehículo tripulado propio, con el objetivo de volar astronautas desde Europa en 2036. El programa completo, estimado en unos 10.000 millones, se decidiría en la ministerial de 2028. Si los satélites se convierten en blancos, la resiliencia de constelaciones como IRIS² y la observación militar europea pasan a ser una cuestión de seguridad, no solo industrial."
+            }
+          ],
+          "key": "Este caso es oro para tu marco teórico: un Estado que firma la defensa del uso pacífico en COPUOS prueba un interceptor orbital, y la potencia rival responde con más presupuesto. La autonomía estratégica europea en el espacio tendrá que incluir protección de activos, no solo acceso a la órbita."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "EE.UU. · Simi Valley, 5 dic",
+              "title": "Hegseth llama «requisito absoluto» a los 1,5 billones de defensa; la Cúpula Dorada, en el aire",
+              "text": "La petición se divide en 1,15 billones de presupuesto base y 350.000 millones en un proyecto de reconciliación que incluye la Cúpula Dorada, drones y compras plurianuales de munición. El Pentágono funciona con una prórroga presupuestaria que expira el 11 de diciembre y los republicanos, que controlan ambas cámaras, no han sacado adelante la reconciliación, con lo que la financiación de los interceptores espaciales sigue pendiente.",
+              "link": {
+                "url": "https://keeptrack.space/space-brief/space-brief-2026-12-06",
+                "source": "KeepTrack"
+              }
+            },
+            {
+              "kicker": "ESA · Roma, 15 dic",
+              "title": "Ocho días para la ministerial: astronautas desde Europa en 2036 como objetivo",
+              "text": "Según European Spaceflight, el dinero procede de los fondos liberados por los cambios en Gateway y Mars Sample Return y de las reservas de lanzamiento de ExoMars, después de que la NASA aportara el cohete. El director de Exploración de la ESA, Daniel Neuenschwander, fija la meta de lanzar astronautas europeos desde Europa en 2036. La misión lunar robótica sería una colaboración público-privada antes de 2030.",
+              "link": {
+                "url": "https://newspaceeconomy.ca/2026/12/05/esa-260-million-reallocation-crew-transport-lunar-exploration/",
+                "source": "New Space Economy"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "7 días",
+            "text": "Plazo máximo para que la Knéset vote el Gobierno de Eisenkot desde que lo comunicó a Herzog. Le basta con más votos a favor que en contra, no con 61 escaños."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "7 dic",
+                "what": "Falcon 9 con satélites OneWeb de Eutelsat desde California (previsto)"
+              },
+              {
+                "when": "9–13 dic",
+                "what": "Votación del Gobierno de Eisenkot en la Knéset · 11 dic, vence la prórroga presupuestaria de EE.UU."
+              },
+              {
+                "when": "12 dic",
+                "what": "Regreso de Puigdemont al Parlament"
+              },
+              {
+                "when": "15 dic",
+                "what": "Ministerial intermedia de la ESA en Roma"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Guarda la exclusiva de Reuters sobre el Shiyan-33 y las palabras de Paparo: son la primera prueba pública de un arma antimisiles en órbita. Ponla junto al principio de uso pacífico del Tratado del Espacio Exterior y los debates de COPUOS para argumentar por qué la autonomía europea exige también capacidad de protección."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Las armas en órbita disparan la demanda de conocimiento del entorno espacial: seguimiento de satélites, análisis de maniobras e imágenes de inspección orbital como las de Vantor o LeoLabs. Europa tiene empresas en este nicho y el dinero de defensa empieza a mirar hacia allí: es un buen sector para tus primeros contactos de desarrollo de negocio."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: The Jerusalem Post (6–7 dic), Times of Israel (6 dic), Ukrinform (6 dic), Ukrainska Pravda (6 dic), LB.ua (7 dic), AFP vía Yahoo News (6 dic), Rapporteur vía Eurasia Review (7 dic), Asharq Al-Awsat (6 dic), Saudi Gazette (6–7 dic), MS NOW (6 dic), elDiario.es (6 dic), El Independiente (6 dic), El Debate (5–6 dic), VilaWeb (6 dic), Reuters vía The War Zone (4 dic), KeepTrack (6 dic), New Space Economy (5 dic). Las cifras de ataques en Ucrania proceden del Gobierno ucraniano. El éxito del ensayo del Shiyan-33 no está confirmado y China no ha reconocido la prueba. La oferta de ministerios del PP a Vox no ha sido confirmada por los partidos. La reasignación de 260 millones de la ESA es una propuesta pendiente de aprobación. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 07.12.2026."
+}
