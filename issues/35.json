@@ -1,0 +1,390 @@
+{
+  "number": 35,
+  "week": 50,
+  "date": "2026-12-08",
+  "dateLabel": "Martes, 8 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Trump amenaza con retirar tropas de Europa y cortar la ayuda a Ucrania —inteligencia incluida— si los demócratas fuerzan el cierre del Gobierno federal, que puede llegar el sábado 12. Según <em>The Wall Street Journal</em>, Hegseth ya tiene redactada la orden para el Pentágono, aunque la ley obliga a mantener 76.000 militares en Europa salvo un largo procedimiento.",
+      "Los aliados europeos de Kyiv cierran un marco de negociación con Rusia que levantaría sanciones por fases, con un mecanismo para reimponerlas al instante; el jefe de la CIA cree que Putin no negociará antes de primavera. Rusia lanzó 114 drones la noche del domingo contra la red energética, y en Israel la votación del Gobierno de Eisenkot no llegará antes del jueves.",
+      "Vox marca el orden del pacto con Feijóo: «Primero el programa, después el Gobierno». En el espacio, Eutelsat inicia la renovación de OneWeb con 32 satélites europeos lanzados en un Falcon 9 de SpaceX, y la NASA presenta las primeras imágenes del telescopio Roman."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "EE.UU. · Europa · 7 dic",
+        "title": "Trump amenaza con sacar tropas de Europa y cortar la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
+        "dek": "El presidente vincula la seguridad europea a la negociación presupuestaria en el Congreso. Según el <em>Wall Street Journal</em>, Hegseth ha redactado un memorando para retirar miles de soldados de Europa y suspender el intercambio de inteligencia, la logística y la munición para Kyiv.",
+        "body": [
+          "«Si los demócratas fuerzan un cierre, nos veremos obligados a mover nuestras tropas de Asia, Europa (incluidas Ucrania y la OTAN), África y otras partes del mundo», escribió el lunes Donald Trump en Truth Social. Añadió que, en ese caso, Washington no estaría «en condiciones de dar más ayuda exterior, incluida Ucrania». Horas después, <em>The Wall Street Journal</em> informó de que el secretario de Defensa, Pete Hegseth, ha redactado una orden para la cúpula del Pentágono, incluido el jefe del Estado Mayor Conjunto: «Debido al cierre del Gobierno de EE.UU. y a la financiación insuficiente de la Fuerza Conjunta, el departamento está obligado a tomar medidas correctivas», dice el texto recogido por <em>The Telegraph</em>. Prevé retirar miles de militares desplegados en Europa y detener el intercambio de inteligencia, la logística y el suministro de munición a Ucrania.",
+          "La financiación federal expira a medianoche del viernes y el cierre podría empezar el sábado 12. Los republicanos controlan el Congreso hasta enero, pero en el Senado necesitan al menos siete votos demócratas para superar el umbral de 60. El gran escollo es la guerra con Irán, iniciada sin autorización del Congreso: los demócratas quieren dejar de financiarla, mientras los republicanos piden más gasto militar. La amenaza tiene límites legales: EE.UU. está obligado a mantener 76.000 militares en Europa salvo que se cumplan varios requisitos, entre ellos un plazo de espera de 60 días, más largo que el cierre más prolongado de la historia."
+        ],
+        "quote": {
+          "text": "¿No es irónico que el Congreso esté dispuesto a dar cantidades ilimitadas de dinero, munición y las armas más sofisticadas a Ucrania, pero no el dinero y el apoyo necesarios para Estados Unidos y nuestras grandes tropas?",
+          "author": "Donald Trump · Presidente de EE.UU., en Truth Social"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Ramstein_Air_Base.jpg/1280px-Ramstein_Air_Base.jpg",
+          "alt": "Vista de la base aérea de Ramstein, en Alemania, con hangares y aviones en la pista",
+          "credit": "Be0000 · Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "La base aérea de Ramstein (Alemania), uno de los grandes nodos militares de EE.UU. en Europa."
+        },
+        "link": {
+          "url": "https://www.yahoo.com/news/politics/articles/trump-threatens-pull-troops-europe-194429265.html",
+          "source": "The Telegraph vía Yahoo News"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Quién vende las armas: ingresos del Top 100 de SIPRI en 2025",
+          "note": "Ingresos por armas y servicios militares de las mayores empresas del sector, por país o región, en miles de millones de dólares",
+          "bars": [
+            {
+              "label": "EE.UU. (38 empresas)",
+              "value": 352,
+              "display": "352"
+            },
+            {
+              "label": "Europa (27 empresas)",
+              "value": 182,
+              "display": "182",
+              "highlight": true
+            },
+            {
+              "label": "China (8 empresas)",
+              "value": 98,
+              "display": "98,0"
+            },
+            {
+              "label": "Rusia (2 empresas, estimación)",
+              "value": 45.5,
+              "display": "45,5"
+            },
+            {
+              "label": "Japón (6 empresas)",
+              "value": 17.7,
+              "display": "17,7"
+            },
+            {
+              "label": "Corea del Sur (4 empresas)",
+              "value": 16.3,
+              "display": "16,3"
+            }
+          ],
+          "footnote": "Fuente: SIPRI, «The SIPRI Top 100 Arms-producing and Military Services Companies, 2025» (7 dic 2026), vía Defence Blog. Total del Top 100: 766.000 millones de dólares. Las cifras rusas son estimaciones con un alto grado de incertidumbre, según SIPRI."
+        },
+        {
+          "type": "analysis",
+          "title": "Un cierre presupuestario que se paga en Europa",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "No es la primera vez que Trump amenaza con retirar tropas de Europa y de Asia, y los analistas europeos han dudado siempre de que lo cumpla por su coste estratégico. Lo nuevo es el vínculo explícito con un pulso de política interior y que el Pentágono tenga ya un texto preparado. La parte más sensible para Kyiv no son los soldados, sino la inteligencia: sin los datos estadounidenses, Ucrania pierde buena parte de su capacidad para anticipar ataques y fijar blancos en profundidad, justo cuando Rusia castiga su red eléctrica."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El calendario es corto: la financiación vence la noche del viernes al sábado. Si hay acuerdo, la amenaza habrá servido como presión sobre los demócratas; si no, habrá que ver si Hegseth firma el memorando y qué parte se aplica de inmediato —la ayuda a Ucrania no tiene la protección legal que sí tienen los 76.000 militares—. Las capitales europeas tendrán que responder en una semana en la que también se discute el marco de paz con Rusia."
+            }
+          ],
+          "key": "Es el argumento de tu TFG llevado al terreno militar: una capacidad crítica —inteligencia, satélites, logística— que depende de la política interna de otro país no es soberana. Fíjate en el dato de SIPRI: la industria europea ya factura el 24 % del Top 100, su mayor cuota en una década, pero sigue sin cubrir lo que aporta EE.UU. en inteligencia y espacio."
+        },
+        {
+          "type": "analysis",
+          "title": "Paz por fases: el marco europeo para negociar con Moscú",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Según <em>Politico</em>, citado por <em>The Kyiv Independent</em>, los asesores de seguridad nacional europeos han cerrado, tras varias reuniones con los enviados estadounidenses Steve Witkoff y Jared Kushner, un formato de negociación con plenarios y cuatro grupos de trabajo: disputas territoriales, vigilancia del alto el fuego, garantías de seguridad para Ucrania y futuro de la seguridad europea. Participarían Ucrania, Rusia, EE.UU., la OTAN, la UE, Francia, Alemania, el Reino Unido, Italia y Polonia. Las sanciones a Rusia se levantarían de forma gradual si cumple un acuerdo, con un mecanismo de reactivación inmediata (<em>snapback</em>) ante cualquier violación."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Bruselas no aflojará solo con un acuerdo de paz: exigirá también pactos sobre territorio y seguridad, según una fuente oficial. Washington, en cambio, ya ha relajado algunas restricciones a la energía rusa. Rusia no ha aceptado aún el formato multilateral con europeos y no hay fecha para la próxima ronda, aunque se baraja de nuevo Abu Dabi. La alta representante, Kaja Kallas, cargó contra Kushner: «Es evidente que ha asumido todas las narrativas rusas». Y el director de la CIA, John Ratcliffe, cree que Putin esperará a ver si el invierno quiebra a Ucrania antes de negociar."
+            }
+          ],
+          "key": "El <em>snapback</em> es un instrumento que conoces del acuerdo nuclear con Irán. Que la UE lo diseñe para Rusia muestra que Europa intenta fijar sus propias condiciones en lugar de aceptar las de Washington: es autonomía estratégica en su versión diplomática, y un buen paralelo para tu capítulo sobre gobernanza."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Ucrania · 7 dic",
+              "title": "114 drones contra la red energética: siete muertos y 47 heridos en un día",
+              "text": "Rusia lanzó en la noche del domingo 114 drones —78 de ellos a reacción—, además de Gerbera, misiles Banderol y señuelos Parodiya; la defensa aérea derribó o neutralizó 88, según la Fuerza Aérea. El primer ministro, Serhii Koretskyi, denunció ataques deliberados contra centrales que dan calor y electricidad a las ciudades, subestaciones de alta tensión e instalaciones de gas en Poltava y Járkiv, donde murió un trabajador. Una bomba planeadora mató a dos personas e hirió a once, cinco de ellas menores, en Izium. El Ministerio de Energía cifra en 150 los ataques a infraestructura energética la semana pasada.",
+              "link": {
+                "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Rusia · 5–7 dic",
+              "title": "La CIA cree que Putin no negociará antes de primavera; Zelenski pide a Trump «cambiar de táctica»",
+              "text": "«Putin ha prometido que este es el invierno en que los ucranianos caerán, y si no ocurre, creo que incluso él tendrá que considerar opciones diplomáticas», dijo Ratcliffe en el Foro Reagan. El jefe de la CIA habla de un «estancamiento estratégico» y cree que Ucrania resistirá. Zelenski pidió en Newsmax que Washington use su poder económico y militar para forzar a Moscú a negociar, y criticó que Trump haya invitado a Putin, y no a él, a la cumbre del G20 en Florida.",
+              "link": {
+                "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+                "source": "CNBC"
+              }
+            },
+            {
+              "kicker": "Israel · 7 dic",
+              "title": "Eisenkot y los ultraortodoxos, cerca del acuerdo; la investidura, no antes del jueves",
+              "text": "Las negociaciones entre Yashar y Judaísmo Unido de la Torá (UTJ) avanzaron el lunes y podrían cerrarse a final de semana, según <em>The Jerusalem Post</em>. El marco de reclutamiento ha cambiado su redacción sobre cuotas y sanciones para evitar el rechazo interno, aunque seguirá exigiendo que un número de ultraortodoxos se aliste. La polémica llegó por un documento filtrado por <em>Israel Hayom</em> en el que UTJ pide derecho de veto sobre cualquier cambio en el <em>statu quo</em> religioso; el partido lo califica de «documento de trabajo interno». El presidente de la Knéset fija el pleno como tarde el lunes 14.",
+              "link": {
+                "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917415",
+                "source": "The Jerusalem Post"
+              }
+            },
+            {
+              "kicker": "Ormuz · 6–7 dic",
+              "title": "EE.UU. inutiliza el séptimo buque que desafía el bloqueo; Irán ofrece reabrir el estrecho en dos días",
+              "text": "El Mando Central inutilizó en el golfo de Omán el petrolero <em>Fogas</em>, con bandera de Angola, que había salido de un puerto iraní. Desde julio, sus fuerzas han desviado 166 buques mercantes y dejado fuera de servicio a siete, y calcula que el bloqueo ha impedido a Irán exportar más de 35.000 millones de dólares en crudo. Araghchi dijo que Teherán espera respuesta y reabrirá Ormuz en dos días si se atienden sus demandas; Trump respondió que Irán «no tiene petróleo» y que EE.UU. ya no «necesita tratar» con él.",
+              "link": {
+                "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+                "source": "CNBC"
+              }
+            },
+            {
+              "kicker": "Industria de defensa · 7 dic",
+              "title": "SIPRI: récord de 766.000 millones y la mayor cuota europea en una década",
+              "text": "Los ingresos por armas de las 100 mayores empresas crecieron un 7,7 % en 2025. Las 27 europeas aumentaron todas sus ventas, un 13 % en conjunto, y suman el 24 % del total; la checa CSG (+54 %) y Rheinmetall (+28 %) lideran el salto. La cuota estadounidense cae a un mínimo histórico del 46 %, aunque Lockheed Martin sigue primera. Anduril (+115 %) y Palantir (+67 %) entran por primera vez en la lista.",
+              "link": {
+                "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025",
+                "source": "SIPRI"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "184",
+        "statLabel": "escaños suman PP (132) y Vox (52), ocho por encima de la mayoría absoluta de 176",
+        "title": "Vox marca el orden del pacto con Feijóo: «Primero el programa, después el Gobierno»",
+        "body": [
+          "El secretario general de Vox, Ignacio Garriga, fijó en un vídeo difundido por el partido la secuencia de la negociación abierta por Feijóo y Abascal en un hotel de Madrid: primero, qué hará el Gobierno; después, quién se sienta en él. Según <em>Estrella Digital</em>, Vox quiere cerrar el acuerdo este mismo mes, dice llegar con «cientos de documentos preparados» y su portavoz para la negociación, Ainhoa García, considera el reparto de ministerios una cuestión «secundaria» por ahora. Sus tres prioridades para el programa son la desregulación, la «prioridad nacional» y la «remigración», las mismas que ha trasladado a los acuerdos autonómicos.",
+          "Feijóo, por su parte, confía en tener el acuerdo programático antes de la constitución de las Cortes, el 23 de diciembre, y sitúa su investidura después de Reyes. Ambos partidos han pactado mantener en reserva los avances y los puntos de fricción. Con 184 escaños —186 con los dos de UPN—, el centroderecha no necesita a nadie más para gobernar por primera vez desde la mayoría absoluta de Rajoy en 2011. En Génova se baraja la entrada de Vox en el Consejo de Ministros con cuatro carteras, y para Defensa suenan incluso generales retirados próximos al partido, según el mismo medio; nada de ello está confirmado."
+        ],
+        "link": {
+          "url": "https://www.estrelladigital.es/espana/vox-pacto-feijoo-primero-programa-despues-gobierno-garriga-tellado-diciembre/20261207201859454769.html",
+          "source": "Estrella Digital"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Un pacto por escrito y una oposición en reconstrucción",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Vox ha negociado y gobierna con el PP en cuatro comunidades y sabe que su electorado juzgará el acuerdo como un programa cumplido o como un reparto de sillones. El PP necesita lo contrario: rapidez para llegar a la investidura de enero sin sobresaltos. La «remigración» es el punto más delicado; Feijóo ya ha dicho que su referencia es el Pacto Europeo de Retorno, que permite crear centros de retorno en terceros países."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Enfrente, el PSOE estrena dirección provisional. La gestora presidida por Francina Armengol se constituye formalmente este miércoles 9 y fijará antes de fin de año la fecha del congreso extraordinario que elegirá al sucesor de Pedro Sánchez, que cada vez parece más probable después de las autonómicas y municipales del 23 de mayo. Armengol hará una gira por las federaciones hasta comienzos de 2027. Illa defendió la «madurez» del partido y su apoyo «unánime» a la gestora."
+            }
+          ],
+          "key": "Para tu TFG importa quién se quede Defensa y con qué línea europea: de ese ministerio, y del de Ciencia, depende la postura española en los programas espaciales y de defensa de la UE, desde IRIS² hasta la ministerial de la ESA del día 15."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "PSOE · 9 dic",
+              "title": "Armengol constituye la gestora y prepara una gira «a pie de obra»",
+              "text": "El órgano, aprobado por unanimidad en el comité federal del sábado, estará integrado por representantes de todos los territorios. La Constitución del domingo fue el último acto de Armengol como presidenta del Congreso. Los barones piden un mandato de entre tres y nueve meses para la gestora y abordar la sucesión con calma.",
+              "link": {
+                "url": "https://www.elindependiente.com/espana/2026/12/07/armengol-barones-fecha-congreso-gira-federaciones-reforzar-psoe-pie-obra/",
+                "source": "El Independiente"
+              }
+            },
+            {
+              "kicker": "Catalunya · 12–17 dic",
+              "title": "Cuatro días para el retorno de Puigdemont: «Sin pedir perdón ni permiso»",
+              "text": "El expresident volará de Bruselas a Barcelona el sábado e irá directamente al Parlament. Asistirá al último pleno del año, el miércoles 16, y el jueves 17 dará una conferencia para hacer balance de nueve años de exilio, analizar «los activos y los pasivos» del independentismo y presentar su «propuesta» para reimpulsarlo. Junts llega tras un mal resultado el 29-N y con malestar interno, y el propio Puigdemont ha abierto la puerta a renovar la dirección, «no de forma inmediata».",
+              "link": {
+                "url": "https://naciodigital.cat/politica/puigdemont-tornara-a-catalunya-el-12-de-desembre.html",
+                "source": "NacióDigital"
+              }
+            },
+            {
+              "kicker": "El Prat · 8 dic",
+              "title": "Nueva jornada de huelga en los controles de seguridad del aeropuerto",
+              "text": "Los vigilantes de I-SEC, convocados por CSIF, vuelven a parar hoy tras las largas colas del viernes en la T1. Denuncian vacaciones impuestas y jornadas de hasta 28 días y 260 horas al mes, frente a las 162 ordinarias. Si la mediación prevista para el día 11 fracasa, la huelga se retomará el 21 de diciembre, en plena operación de Navidad. Afecta también a los viajeros del Camp que vuelan desde Barcelona.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/catalunya/277418/largas-colas-controles-aeropuerto-prat-jornada-huelga-vigilantes.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "Eutelsat · OneWeb · 7 dic",
+        "title": "Satélites europeos, cohete estadounidense: Eutelsat empieza a renovar OneWeb con un Falcon 9",
+        "dek": "Los primeros 32 de los 669 satélites de relevo, fabricados por Airbus en Toulouse, despegaron desde California. Eutelsat recurrió a SpaceX porque el manifiesto de Ariane 6 está lleno, según SpaceNews.",
+        "body": [
+          "El Falcon 9 despegó el lunes a las 7.50 hora local desde la base de Vandenberg, en California, y liberó los 32 satélites en 16 tandas durante 90 minutos; Eutelsat confirmó la señal de todos ellos. Es la primera misión del programa de renovación de 669 satélites de la constelación OneWeb, que ya tiene más de 600 en órbita y da conectividad en órbita baja a Gobiernos, aviación, transporte marítimo y empresas. «Hoy empieza un nuevo capítulo», dijo el consejero delegado, Jean-François Fallacher, que promete ir «más allá» de garantizar la continuidad del servicio.",
+          "La paradoja es evidente. Eutelsat, participada por el Estado francés y pieza central de la constelación soberana europea IRIS², depende de su principal competidor para mantener su red: SpaceX opera Starlink. Según SpaceNews, la compañía ya había anunciado que usaría el Falcon 9 para estas misiones ante el manifiesto completo del Ariane 6, cuyo próximo vuelo, con el satélite meteorológico Metop-SGB1, está previsto para el 17 de diciembre. Eutelsat planea migrar a sus clientes a IRIS² entre mediados de 2032 y finales de 2034."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Iridium-1_Launch_%2832312419215%29.jpg/1280px-Iridium-1_Launch_%2832312419215%29.jpg",
+          "alt": "Un cohete Falcon 9 despega desde Vandenberg entre una columna de humo y llamas",
+          "credit": "SpaceX · Wikimedia Commons · CC0",
+          "caption": "Un Falcon 9 despega desde Vandenberg (imagen de archivo de 2017)."
+        },
+        "link": {
+          "url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-12-7-eutelsat-successfully-launches-32-new-satellites-opening-a-new-chapter-for-its-global-connectivity-network",
+          "source": "Eutelsat vía Business Wire"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "32",
+              "label": "satélites de relevo lanzados el 7 de diciembre"
+            },
+            {
+              "value": "669",
+              "label": "satélites en el programa de renovación de OneWeb"
+            },
+            {
+              "value": "+600",
+              "label": "satélites OneWeb ya en órbita baja"
+            },
+            {
+              "value": "2032–34",
+              "label": "migración prevista de clientes a IRIS²"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "La soberanía orbital europea, en un cohete ajeno",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "OneWeb es hoy la única constelación europea de banda ancha en órbita baja con escala global y la base sobre la que se apoyará IRIS² hasta que esta esté operativa. Renovarla es imprescindible para que la UE tenga una alternativa a Starlink en los próximos años. Pero el acceso al espacio sigue siendo el cuello de botella: Ariane 6 vuela pocas veces al año y ya reparte capacidad entre misiones institucionales y clientes como Amazon Leo, que lanzó 36 satélites en su décimo vuelo, el 24 de noviembre."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Cuántas de las próximas misiones de renovación vuelan en cohetes europeos y si la ministerial de la ESA en Roma, el 15 de diciembre, mueve algo en lanzadores. Ese mismo día los ministros decidirán la reasignación de fondos para estudiar un vehículo tripulado propio. El debate es el mismo en ambos casos: autonomía de acceso al espacio frente a coste y plazos."
+            }
+          ],
+          "key": "Es un ejemplo perfecto para tu TFG: satélites europeos, operador europeo y financiación pública que dependen de un lanzador de EE.UU. justo la semana en que Trump amenaza con retirar apoyo a Europa. Úsalo para mostrar que la dependencia no está solo en Starlink o Starshield, sino en toda la cadena, desde el lanzamiento hasta la explotación."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "NASA · San Francisco, 7 dic",
+              "title": "Las primeras imágenes del telescopio Roman: 300 millones de estrellas en un mosaico",
+              "text": "La NASA presentó en la reunión anual de la American Geophysical Union siete imágenes de la campaña inicial, entre ellas un mosaico del núcleo de la Vía Láctea con 300 millones de estrellas y una vista de la nebulosa de Carina de 1.300 millones de píxeles con 2,5 millones de estrellas, montada en solo nueve horas. «No hay pantalla en la Tierra capaz de mostrarlas a resolución completa», dijo el administrador, Jared Isaacman. Roman despegó el 30 de agosto en un Falcon Heavy y comenzará las operaciones científicas regulares en enero.",
+              "image": {
+                "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/carina-nebula-complex/Carina%20Little%20Jewel%20Box%20Close-Up.jpg?w=1280",
+                "alt": "Detalle de un cúmulo estelar en la nebulosa de Carina captado por el telescopio Roman",
+                "credit": "NASA, STScI, Caltech/IPAC · Dominio público",
+                "caption": "Detalle de la nebulosa de Carina en una de las primeras imágenes de Roman."
+              },
+              "link": {
+                "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+                "source": "NPR"
+              }
+            },
+            {
+              "kicker": "China · 5 dic",
+              "title": "Tianwen-2 toma sus primeras muestras del asteroide Kamo’oalewa",
+              "text": "Según la Administración Nacional del Espacio de China (CNSA), la sonda igualó la rotación del asteroide 2016 HO3 desde 30 metros de altura, descendió de forma autónoma y recogió material con un «muestreador de excitación». Seguirá tomando muestras y observaciones antes de emprender el regreso en abril; la cápsula debe aterrizar en el desierto de Gobi en noviembre de 2027. Si lo logra, China será el tercer país en traer muestras de un asteroide, tras EE.UU. y Japón.",
+              "link": {
+                "url": "https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html",
+                "source": "CGTN"
+              }
+            },
+            {
+              "kicker": "NASA · 3 dic",
+              "title": "Europa Clipper pasa a 3.228 km de la Tierra rumbo a Júpiter",
+              "text": "La sonda completó la asistencia gravitatoria a las 15.14 (hora de la costa este) del jueves, aprovechó el paso para calibrar sus instrumentos y sigue en ruta hacia la luna Europa, adonde llegará en 2030, según la NASA.",
+              "link": {
+                "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+                "source": "NASA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "76.000",
+            "text": "Militares que EE.UU. está obligado por ley a mantener en Europa, salvo que se cumplan varios requisitos, entre ellos un plazo de espera de 60 días."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "9 dic",
+                "what": "Se constituye la gestora del PSOE presidida por Armengol"
+              },
+              {
+                "when": "10–14 dic",
+                "what": "Votación del Gobierno de Eisenkot en la Knéset (no antes del jueves 10) · 11 dic, mediación en la huelga de El Prat"
+              },
+              {
+                "when": "12 dic",
+                "what": "Posible cierre del Gobierno de EE.UU. · Regreso de Puigdemont al Parlament"
+              },
+              {
+                "when": "15–17 dic",
+                "what": "Ministerial intermedia de la ESA en Roma (15) · Ariane 6 con Metop-SGB1 (17, previsto)"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Junta dos piezas de hoy: la amenaza de cortar la inteligencia a Ucrania y el lanzamiento de OneWeb en un Falcon 9. Juntas ilustran tu tesis de que la dependencia europea es estructural —lanzadores, inteligencia, conectividad— y que puede activarse por razones de política interna estadounidense, no solo estratégicas."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Con 669 satélites por renovar en OneWeb y la escasez de lanzamientos europeos, crece la demanda de servicios de integración, pruebas y operaciones en órbita para constelaciones. Proveedores de subsistemas, ensayos térmicos y software de misión que trabajan con Airbus en Toulouse son un buen objetivo para tus primeros contactos."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: The Telegraph y The Wall Street Journal vía Yahoo News (7 dic), SIPRI (7 dic), Defence Blog (7 dic), Politico vía The Kyiv Independent (7 dic), h.ua (7 dic), The Kyiv Independent (7 dic), LB.ua (7 dic), CNBC (7 dic), The Jerusalem Post (7–8 dic), Times of Israel (7 dic), Al Jazeera (8 dic), Estrella Digital (7 dic), Moncloa.com (7 dic), El Independiente (7 dic), NacióDigital (25 nov), Diari de Tarragona (4 dic), Eutelsat vía Business Wire (7 dic), SpaceNews (7 dic), NPR (7 dic), CGTN (5 dic), NASA (3 dic). Las cifras de ataques en Ucrania proceden del Gobierno ucraniano. El memorando de Hegseth se conoce por la información del Wall Street Journal y no ha sido publicado. El marco europeo de negociación procede de fuentes anónimas citadas por Politico. Las cifras de SIPRI sobre empresas rusas son estimaciones. El reparto de ministerios entre PP y Vox no está confirmado por los partidos. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 08.12.2026."
+}
