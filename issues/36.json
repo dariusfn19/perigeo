@@ -1,0 +1,386 @@
+{
+  "number": 36,
+  "week": 50,
+  "date": "2026-12-09",
+  "dateLabel": "Miércoles, 9 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Qatar acusa a Irán de atacar su metanero <em>Umm Slal</em> en el golfo y se reserva «todas las medidas necesarias»: es el segundo ataque a un buque de gas en una semana y golpea al principal mediador de la región. En Washington, a tres días del posible cierre del Gobierno, los analistas leen como un farol la amenaza de Trump de retirar tropas de Europa, pero nadie lo descarta del todo.",
+      "Rusia mata a tres personas en Vinnytsia y lanza esta noche misiles Zircon e Iskander contra Ucrania mientras Finlandia cierra 340 millones en ayuda militar; en Israel, la Knéset votará el jueves el Gobierno de Eisenkot, todavía sin el acuerdo con los ultraortodoxos firmado.",
+      "El PP entrega a Moncloa 93 exigencias para el traspaso de poderes y la gestora del PSOE se reúne por primera vez. En el espacio, Italia firma con la NASA el primer hábitat de la Base Lunar, a seis días de que la ESA pida a sus ministros el visto bueno para lanzar astronautas desde Europa."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Golfo · Ormuz · 7–8 dic",
+        "title": "Qatar acusa a Irán de atacar uno de sus metaneros y avisa de que se reserva el derecho a responder",
+        "dek": "El <em>Umm Slal</em>, de la naviera estatal Nakilat, fue alcanzado el lunes por un proyectil en el golfo y ardió durante horas. Es el segundo buque de gas natural licuado atacado en una semana, y el golpe llega al país que más ha mediado entre Washington y Teherán.",
+        "body": [
+          "La naviera Nakilat informó el lunes de que su metanero <em>Umm Slal</em> había sido alcanzado por «un objeto no identificado» mientras cruzaba el golfo. La agencia británica de seguridad marítima UKMTO lo situó a unas nueve millas náuticas al noreste de Jasab, en la península omaní de Musandam, junto al estrecho de Ormuz, y avisó esa noche de que el fuego a bordo seguía fuera de control. La tripulación salió ilesa. El martes, el Ministerio de Exteriores de Qatar señaló directamente a Irán: habló de una «flagrante violación del derecho internacional y de la Carta de la ONU», exigió a Teherán que cese «de inmediato» los actos hostiles contra sus vecinos y advirtió de que se reserva «el derecho a adoptar todas las medidas necesarias». El Consejo de Cooperación del Golfo y Emiratos condenaron el ataque. Irán no ha respondido a la acusación; el mismo martes, la Armada de los Guardianes de la Revolución afirmó que otro petrolero se incendió tras chocar con una mina al norte de Jasab.",
+          "El ataque llega en el peor momento para el mercado del gas. Qatar fue el año pasado el segundo exportador mundial de GNL y está aumentando sus envíos para aliviar a Asia y Europa en pleno invierno. Los bombardeos iraníes de marzo dañaron dos trenes de licuefacción de Ras Laffan, cerca del 17 % de su capacidad exportadora, que no volverán a operar antes de mediados de 2029, según su ministro de Energía, Saad al Kaabi. Hasta ahora no hay señales de que Doha frene sus cargamentos, pero los operadores vigilan cualquier cambio. Es el segundo ataque a un metanero en Ormuz en una semana, tras el del <em>Glasgow</em>, con bandera liberiana, el 2 de diciembre."
+        ],
+        "quote": {
+          "text": "Este ataque representa una grave escalada y refleja un enfoque temerario, contrario a los principios de buena vecindad, que socava los esfuerzos para rebajar las tensiones y promover la seguridad y la estabilidad en la región.",
+          "author": "Ministerio de Asuntos Exteriores de Qatar · Comunicado del 8 de diciembre"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lijmiliya_LNG_carrier_QatarGas.jpg/1280px-Lijmiliya_LNG_carrier_QatarGas.jpg",
+          "alt": "Un gran buque metanero de Qatargas navega cargado, con sus tanques esféricos en cubierta",
+          "credit": "devopstom · Wikimedia Commons · CC BY-SA 2.0",
+          "caption": "Un metanero de la flota qatarí, el <em>Lijmiliya</em> (imagen de archivo de 2010)."
+        },
+        "link": {
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
+          "source": "The National"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Cuando el mediador se convierte en blanco",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Desde julio, EE.UU. bloquea los puertos iraníes y Teherán responde con minas, drones y ataques contra buques que considera «infractores». Hasta ahora, Qatar había mantenido un perfil de mediador entre las dos partes y comparte con Irán el mayor yacimiento de gas del mundo. Que Doha acuse por su nombre a Teherán, en lugar de hablar de un «incidente», es un cambio de tono relevante y alinea a los países del golfo con la tesis de Washington de que Irán usa el estrecho como arma."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Las primas de seguro y los fletes del GNL en las próximas jornadas, y si Qatar desvía o espacia cargamentos. En el plano diplomático, si Doha mantiene su papel de canal con Teherán o se lo cede a Omán. Y en Israel, donde el futuro primer ministro, Gadi Eisenkot, ha hablado ya con Trump de la amenaza iraní: un Gobierno nuevo podría estar más dispuesto a coordinar con EE.UU. una respuesta militar."
+            }
+          ],
+          "key": "Europa importa una parte creciente de su gas por mar y Qatar es uno de sus grandes proveedores. Para tu TFG es un buen ejemplo de cómo un cuello de botella físico —un estrecho, una órbita, un lanzador— se convierte en palanca geopolítica: la autonomía estratégica empieza por saber de qué pasos ajenos dependes."
+        },
+        {
+          "type": "analysis",
+          "title": "Tres días para el cierre: ¿farol o palanca?",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La financiación federal vence a medianoche del viernes. Los demócratas, reforzados tras ganar las legislativas de noviembre, usan el plazo para forzar el fin de la guerra con Irán, y Trump ha respondido con la amenaza de sacar tropas de Asia, Europa y África y cortar toda ayuda a Ucrania. Los expertos consultados por <em>Al Jazeera</em> lo ven sobre todo como una táctica: «Es una amenaza principalmente doméstica», dice Sascha Bruchmann (IISS); «es sobre todo fanfarronería», añade Paul Musgrave (Georgetown en Qatar). <em>Axios</em> recuerda que la propia guía del Pentágono para cierres, de enero de 2026, mantiene las operaciones necesarias para proteger vidas y bienes. El senador republicano Thom Tillis calificó la amenaza de «repugnante, peligrosa y mortal»."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Aunque sea un farol, el daño de confianza ya está hecho. Washington anunció en mayo la retirada de unos 5.000 soldados de Alemania, ha dejado de autorizar nueva ayuda militar a Kyiv y exige que los europeos paguen las armas estadounidenses que reciben. A eso se suma lo publicado por <em>The Kyiv Independent</em>: los enviados Witkoff y Kushner sacaron en una reunión con asesores europeos la falsa transcripción rusa de una llamada entre Macron y Burnham. Europa negocia la paz de Ucrania con un mediador que, a veces, repite argumentos de Moscú."
+            }
+          ],
+          "key": "Guarda este caso para el capítulo de dependencias: la seguridad europea queda expuesta no solo a decisiones estratégicas de EE.UU., sino a un pulso presupuestario interno. Es el mismo riesgo que corre cualquier capacidad espacial europea que dependa de contratos, lanzadores o datos estadounidenses."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Israel · 8–10 dic",
+              "title": "La Knéset votará el jueves el Gobierno de Eisenkot; el pacto con los ultraortodoxos, aún sin firma",
+              "text": "El presidente de la cámara, Matan Kahana, convocó el pleno a las 14.00 del jueves para votar la investidura del líder de Yashar. Los acuerdos de coalición deben registrarse 24 horas antes, así que el plazo vence hoy a las 14.00. El pacto con Judaísmo Unido de la Torá (UTJ) está en su fase final, pero su líder, Yaakov Asher, avisa de que sus diputados votarán en contra si se presenta el Gobierno sin acuerdo. Dentro de Yashar, el diputado Elyasaf Peretz se plantea votar en contra por las concesiones a los ultraortodoxos y la dependencia de apoyos externos; el reclutamiento de jóvenes haredíes sigue siendo el gran escollo. El plazo legal para la votación acaba el lunes 14.",
+              "link": {
+                "url": "https://www.tribuneindia.com/news/world/israel-eisenkot-government-confidence-vote-set-for-thursday-amid-ongoing-utj-negotiations",
+                "source": "The Tribune (ANI)"
+              }
+            },
+            {
+              "kicker": "Ucrania · 8–9 dic",
+              "title": "Tres muertos en Vinnytsia y misiles Zircon en el ataque de esta noche",
+              "text": "Un ataque ruso contra una instalación de infraestructura civil a las afueras de Vinnytsia mató el martes a tres personas e hirió a 13, según la gobernadora Natalia Zabolotna; fue el segundo golpe del día contra la ciudad. En Poltava, un dron alcanzó un edificio de viviendas y dejó ocho heridos, entre ellos un niño. Desde las 18.00 del martes, Rusia lanzó misiles balísticos Iskander-M, S-400 y Zircon y 76 drones Shahed a reacción; la defensa aérea neutralizó 50 y hubo impactos en 24 lugares, según la Fuerza Aérea.",
+              "link": {
+                "url": "https://www.kyivpost.com/post/92394",
+                "source": "Kyiv Post"
+              }
+            },
+            {
+              "kicker": "Finlandia · Ucrania · 8 dic",
+              "title": "Helsinki cierra 340 millones en ayuda militar y la coalición de refugios reúne 115 millones",
+              "text": "El primer ministro finlandés, Petteri Orpo, aprobará esta semana un paquete de 340 millones de euros con defensa antiaérea, cuyo contenido no se hará público. La cumbre de la Coalición de Refugios Civiles comprometió otros 115 millones para 87 proyectos en 16 regiones, capaces de proteger a más de 12.000 personas. Zelenski aseguró que los viejos F-16 ucranianos derriban el 80 % de los misiles de crucero, pero que faltan medios. Orpo marcó una línea: «No somos parte de esta guerra y no debe desbordarse a nuestras fronteras». Kyiv cerró además el sábado con el FMI un tramo de 1.600 millones de dólares, pendiente del visto bueno del directorio.",
+              "link": {
+                "url": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Rusia · Europa · 4–7 dic",
+              "title": "Witkoff y Kushner sacan en las negociaciones la falsa llamada Macron-Burnham",
+              "text": "Según <em>The Kyiv Independent</em>, los enviados de Trump mencionaron el 4 de diciembre, ante los asesores de seguridad nacional europeos y con los ucranianos conectados en línea, una supuesta transcripción de una llamada del 16 de octubre en la que Macron y el primer ministro británico, Andy Burnham, habrían acordado prolongar la guerra «al menos hasta 2029» y amenazado Kaliningrado. Londres y París la califican de burda falsificación. Los enviados pidieron a los europeos que la desmintieran en público. Moscú, que convocó a los embajadores británico y francés, la usa para cuestionar la presencia europea en la mesa.",
+              "link": {
+                "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "China · Polonia · 8 dic",
+              "title": "Xi recibe a Tusk: las diferencias entre China y Europa son «temporales»",
+              "text": "El presidente chino recibió en el Gran Palacio del Pueblo al primer ministro polaco, en el décimo aniversario de la asociación estratégica entre ambos países. «Muchas diferencias entre China y Europa son de naturaleza temporal y pueden resolverse con el desarrollo», dijo Xi según Xinhua, y pidió garantizar el funcionamiento del tren de mercancías China-Europa, que cruza Polonia. Tusk habló de conversaciones «muy prometedoras»; según <em>Euronews</em>, firmaron tres acuerdos, uno de ellos agrícola, y Pekín se comprometió a recuperar el vuelo directo con Varsovia.",
+              "link": {
+                "url": "http://en.people.cn/n3/2026/1209/c90000-20527366.html",
+                "source": "People’s Daily (Xinhua)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "93",
+        "statLabel": "exigencias del PP al Gobierno en funciones para ordenar el traspaso de poderes, en un documento de diez páginas",
+        "title": "Sin indultos, sin nombramientos y sin la SEPI: el PP fija las reglas del traspaso a Sánchez",
+        "body": [
+          "El PP ha enviado a Moncloa un documento de diez páginas, adelantado por <em>El Mundo</em> y al que ha tenido acceso la ACN, con 93 condiciones repartidas en ocho apartados. Pide que el Gobierno en funciones no conceda indultos, que no haga nombramientos ni ceses más allá del despacho ordinario —con atención especial a la Policía Nacional—, que paralice determinadas operaciones de la Sociedad Estatal de Participaciones Industriales (SEPI) y que no asuma compromisos de gasto extraordinarios ni plurianuales. Reclama además conocer por adelantado lo que vaya a aprobar el Consejo de Ministros, que hoy celebra su segunda reunión tras el 29-N, y un mecanismo de consulta para los asuntos de «especial trascendencia».",
+          "El texto también pide las previsiones de déficit y deuda para 2026 y 2027, el gasto comprometido hasta 2030, la gestión de los fondos europeos y los compromisos internacionales en curso. En el apartado territorial, quiere la lista de convenios bilaterales con las comunidades y de los traspasos de competencias acordados o pendientes, en especial en financiación autonómica. Mientras, PP y Vox siguen negociando con discreción el acuerdo programático que Feijóo quiere cerrar antes de la constitución de las Cortes, el 23 de diciembre. Desde hoy y hasta el 22, los diputados electos pueden recoger sus credenciales en el Congreso."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Columnas_y_fachada_del_Congreso_de_los_Diputados_de_Espa%C3%B1a.JPG/1280px-Columnas_y_fachada_del_Congreso_de_los_Diputados_de_Espa%C3%B1a.JPG",
+          "alt": "Fachada iluminada del Palacio del Congreso de los Diputados, en Madrid, con sus columnas y leones",
+          "credit": "Dilema · Wikimedia Commons · CC BY 3.0",
+          "caption": "El Palacio del Congreso de los Diputados, en Madrid. Las nuevas Cortes se constituyen el 23 de diciembre."
+        },
+        "link": {
+          "url": "https://www.diaridetarragona.com/espana/277636/pp-traslada-moncloa-93-exigencias-traspaso-poderes.html",
+          "source": "Diari de Tarragona (ACN)"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "El nuevo Congreso tras el voto exterior",
+          "note": "Escaños de los principales grupos tras el escrutinio del voto CERA, que movió un diputado de A Coruña del BNG al PSOE",
+          "bars": [
+            {
+              "label": "PP + Vox",
+              "value": 184,
+              "display": "184",
+              "highlight": true
+            },
+            {
+              "label": "PP",
+              "value": 132,
+              "display": "132"
+            },
+            {
+              "label": "PSOE",
+              "value": 117,
+              "display": "117"
+            },
+            {
+              "label": "Vox",
+              "value": 52,
+              "display": "52"
+            }
+          ],
+          "footnote": "Fuente: El Liberal (6 dic) y El Español (4 y 7 dic), con datos del escrutinio del voto de residentes ausentes. La mayoría absoluta está en 176 de 350 escaños. Resultados provisionales hasta su proclamación oficial."
+        },
+        {
+          "type": "analysis",
+          "title": "Una transición con reglas escritas y una oposición que se organiza",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La ley del Gobierno ya limita a un Ejecutivo en funciones al «despacho ordinario» de los asuntos públicos, pero no detalla qué cabe en esa expresión. El PP intenta rellenar el hueco por escrito y, de paso, marcar el relato: cualquier decisión de Sánchez en estas semanas —un indulto, un nombramiento, una operación industrial— podrá presentarse como un incumplimiento. La SEPI es el punto más sensible por su peso en empresas estratégicas, desde Indra hasta Telefónica."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "La gestora del PSOE, presidida por Francina Armengol y coordinada por Rebeca Torró, celebra hoy su primera reunión: no cerrará aún los portavoces parlamentarios, pero sí empezará a definir una oposición de «muro de contención» frente a PP y Vox. Su mandato estatutario es de 90 días, prorrogable, y el congreso que elegirá al sucesor de Sánchez puede llegar después de las autonómicas y municipales de mayo."
+            }
+          ],
+          "key": "Si te interesa el sector espacial, fíjate en la SEPI: es accionista de referencia de Indra, el grupo que concentra cada vez más peso en la industria espacial y de defensa española. Lo que el Gobierno saliente haga o deje de hacer con esas participaciones condiciona la estrategia industrial con la que España llegará a IRIS² y a los programas de la ESA."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Tarragona · 9 dic",
+              "title": "Operación Vulchan: seis detenidos en la provincia por un fraude de 153 millones con el IVA del combustible",
+              "text": "La UCO sitúa en Tarragona a la mayoría de los cabecillas residentes en España de una trama que, entre finales de 2021 y el verano de 2024, cobraba el IVA en la compraventa de hidrocarburos y no lo ingresaba. El principal depósito fiscal que usó estaba en el Port de Tarragona, cuya Autoritat Portuària no está implicada. Dos sociedades de Tarragona y Amposta habrían causado un perjuicio de más de 15 millones. Hubo 19 detenidos —seis en Tarragona, El Vendrell, Altafulla, Amposta y La Ràpita— y registros en España, Italia, Bulgaria y Malta.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/277735/seis-empresarios-tarragona-detenidos-fraude-millonario-iva-hidrocarburos.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Camp de Tarragona · 7 dic",
+              "title": "Viñuales: la intermodal de Vila-seca repite «el mismo patrón» que la estación del Camp",
+              "text": "El alcalde de Tarragona recuerda que unos 700.000 de los 1,4 millones de usuarios de la estación del AVE salen de su ciudad y defiende una estación en la Horta Gran, junto al Francolí, frente a la de La Plana. El proyecto de Vila-seca sigue bloqueado: hace más de dos años que espera la declaración de impacto ambiental del Ministerio para la Transición Ecológica. Viñuales pide a un futuro Gobierno del PP que lo reconsidere, lo que reabre el choque con Reus y Vila-seca.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/RN103007TarJPVL.JPG",
+                "alt": "Un tren de alta velocidad Velaro de Renfe detenido en el andén de la estación del Camp de Tarragona",
+                "credit": "Jean-Pierre Vergez-Larrouy · Wikimedia Commons · CC BY-SA 3.0",
+                "caption": "Un AVE en la estación del Camp de Tarragona (imagen de archivo de 2007)."
+              },
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/277584/vinuales-alerta-intermodal-repite-error-estacion-camp-patron-identicos-resultados.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Elecciones · 4–7 dic",
+              "title": "El voto exterior da al PSOE un escaño más en A Coruña a costa del BNG",
+              "text": "El escrutinio del voto de residentes ausentes otorgó el octavo diputado de A Coruña al PSOE: entra Ana Alvite y sale Rosana Pérez, del BNG, que se queda con dos escaños. En el exterior, el PP fue el más votado en la provincia, pero la diferencia entre socialistas y nacionalistas bastó para mover el escaño. Los socialistas suben a 117 diputados, y el PSOE ganó el voto exterior en 34 de las 42 provincias escrutadas. La suma de PP y Vox no cambia.",
+              "link": {
+                "url": "https://www.elespanol.com/espana/20261204/voto-cera-da-escano-psoe-coruna-sube-arrebata-bng-queda-diputados/1003744485020_0.html",
+                "source": "El Español"
+              }
+            },
+            {
+              "kicker": "Catalunya · 9–12 dic",
+              "title": "Puigdemont se despide hoy de Bruselas; el PSC no irá a su recepción en el Parlament",
+              "text": "El expresident celebra esta tarde en Bruselas un acto de despedida con el preestreno del documental <em>Exili al cor de Europa</em>, antes de volar a Barcelona el sábado 12. Los socialistas han anunciado que no asistirán a la recepción institucional en el Parlament, aunque Illa lo recibirá como presidente en el Palau de la Generalitat, previsiblemente la semana del 21. Puigdemont ocupará su escaño en el pleno del 16.",
+              "link": {
+                "url": "https://www.elnacional.cat/ca/politica/psc-no-assistira-rebuda-institucional-carles-puigdemont-parlament-12d_1733927_102.html",
+                "source": "ElNacional.cat"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "NASA · ASI · Washington, 8 dic",
+        "title": "Italia construirá la primera casa de la Base Lunar de la NASA a cambio de dos plazas para sus astronautas",
+        "dek": "La Agencia Espacial Italiana diseñará el módulo de habitación polivalente y la NASA lo lanzará y lo llevará al polo sur lunar. Es el primer gran acuerdo internacional desde que Washington anunció la Base Lunar este año, y se firma por la vía bilateral, no a través de la ESA.",
+        "body": [
+          "El administrador de la NASA, Jared Isaacman, y el comisario especial de la ASI, el embajador Mario Cospito, firmaron el acuerdo el martes en el Día del Espacio Italiano, en la embajada de Italia en Washington, ante la tripulación de Artemis III, entre ellos el astronauta de la ESA Luca Parmitano, que será el piloto. La ASI diseñará y desarrollará el hábitat presurizado y la NASA lo integrará, lanzará y depositará en la superficie, donde astronautas estadounidenses e internacionales podrán vivir hasta 30 días. El módulo tendrá soporte vital, cocina, dormitorios, higiene y comunicaciones. A cambio, la NASA ofrecerá a Italia dos oportunidades de vuelo de astronautas en futuras misiones a la superficie, con fechas por determinar.",
+          "«Estados Unidos vuelve a la Luna para quedarse», dijo Isaacman, que habló de una «nueva edad de oro» de la exploración. El embajador Marco Peronaci subrayó la presencia de las grandes empresas aeroespaciales italianas en la firma. La NASA recuerda que EE.UU. e Italia estuvieron entre los ocho firmantes originales de los Acuerdos Artemis en 2020, que hoy suman 78 países. El comunicado no incluye coste ni fecha de lanzamiento del módulo."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/LRO_WAC_South_Pole_Mosaic.jpg/1280px-LRO_WAC_South_Pole_Mosaic.jpg",
+          "alt": "Mosaico en blanco y negro de la región del polo sur de la Luna, llena de cráteres y zonas en sombra",
+          "credit": "NASA/GSFC/Arizona State University · Dominio público",
+          "caption": "El polo sur lunar visto por la cámara gran angular del Lunar Reconnaissance Orbiter, en un mosaico de unos 600 km. Allí se levantará la Base Lunar."
+        },
+        "link": {
+          "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+          "source": "NASA"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "30 días",
+              "label": "estancia máxima en el hábitat italiano"
+            },
+            {
+              "value": "2",
+              "label": "vuelos de astronautas prometidos a Italia"
+            },
+            {
+              "value": "78",
+              "label": "países firmantes de los Acuerdos Artemis"
+            },
+            {
+              "value": "260 M€",
+              "label": "que la ESA pedirá reasignar el 15 de diciembre"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "La Luna, a dos velocidades europeas",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Italia ya fabricó varios de los módulos presurizados de la Estación Espacial Internacional, en parte mediante acuerdos bilaterales con la NASA, y su industria —Thales Alenia Space en Turín— lidera en Europa los hábitats espaciales. El nuevo acuerdo refuerza esa especialización y le garantiza plazas en la superficie lunar. Pero llega a seis días de la ministerial de la ESA en Roma, donde la agencia pedirá a sus 23 Estados apoyo político para lanzar astronautas desde Europa en 2036, precisamente para depender menos de la NASA."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Europa avanza hacia la Luna por dos carriles: el multilateral de la ESA, lento y ligado a la autonomía, y el bilateral de capitales como Roma, que intercambian <em>hardware</em> por asientos con Washington. Los dos pueden convivir, pero compiten por los mismos fondos e ingenieros, y el bilateral refuerza la arquitectura de la NASA y sus Acuerdos Artemis como marco de reglas por defecto en la región del polo sur."
+            }
+          ],
+          "key": "Es un caso de manual para tu TFG: un Estado miembro de la ESA que negocia por su cuenta su presencia en la Luna. Compáralo con la ILRS sino-rusa, donde los socios se suman al proyecto de una potencia, y pregúntate si la autonomía estratégica europea es compatible con que cada país busque su propio acuerdo con la NASA."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "ESA · Roma, 15 dic",
+              "title": "La ESA pedirá permiso para preparar vuelos tripulados propios en 2036",
+              "text": "«Queremos tener la capacidad operativa de lanzar astronautas europeos desde Europa en 2036», dijo Daniel Neuenschwander, director de Exploración Humana y Robótica. La agencia estima el coste del transporte en unos 9.000 millones de euros y propondrá en Roma reasignar 260 millones de otros presupuestos para empezar. Europa necesita una cápsula propia y adaptar cohete e infraestructura en Kurú; el Ariane 6 servirá de referencia, pero la elección del lanzador no llegará hasta dentro de unos cinco años. «En la situación geopolítica actual, la respuesta de la ESA es clarísima: tenemos que hacerlo ahora», añadió.",
+              "link": {
+                "url": "https://tech.yahoo.com/science/articles/esa-plans-launch-european-astronauts-191831946.html",
+                "source": "Yahoo News"
+              }
+            },
+            {
+              "kicker": "Galileo · EUSPA",
+              "title": "Un receptor rumano prueba en órbita el servicio de alta precisión de Galileo",
+              "text": "OrbFIX, de la empresa Romanian InSpace Engineering (RISE), se convirtió en el primer receptor que procesa en órbita las correcciones operativas del servicio de alta precisión (HAS) de Galileo. A bordo del cubesat EMISAR, a 520 km, logró una precisión de 0,65 metros frente a 1,85 metros con GNSS convencional, una mejora de alrededor del 65 %, según la Agencia de la UE para el Programa Espacial. Abre la puerta a satélites que vuelen en formación o maniobren de forma autónoma con un servicio europeo y gratuito.",
+              "link": {
+                "url": "https://www.euspa.europa.eu/newsroom-events/news/galileo-high-accuracy-service-demonstrated-orbit-rises-orbfix-receiver",
+                "source": "EUSPA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "17 %",
+            "text": "De la capacidad de exportación de GNL de QatarEnergy que sigue fuera de servicio por los ataques iraníes de marzo; los dos trenes dañados no volverán antes de mediados de 2029."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "10 dic",
+                "what": "Votación de investidura del Gobierno de Eisenkot en la Knéset (14.00) · Kallas, en Skopje"
+              },
+              {
+                "when": "11–12 dic",
+                "what": "Vence la financiación federal de EE.UU. (medianoche del viernes) · Regreso de Puigdemont"
+              },
+              {
+                "when": "15 dic",
+                "what": "Ministerial intermedia de la ESA en Roma: vuelos tripulados europeos"
+              },
+              {
+                "when": "17–23 dic",
+                "what": "Consejo Europeo (17) · Ariane 6 con Metop-SGB1 (17, previsto) · Constitución de las Cortes (23)"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Pon en paralelo el acuerdo NASA-ASI y la propuesta de la ESA para Roma. Te dan un argumento empírico para discutir si la autonomía estratégica europea en el espacio se construye desde la ESA o si los acuerdos bilaterales con Washington la erosionan, y cómo encaja eso con la expansión de los Acuerdos Artemis hasta 78 países."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "El hábitat lunar italiano abre una cadena de subcontratas en soporte vital, control térmico, estructuras presurizadas y aviónica, con Thales Alenia Space como probable integrador. Si te mueves hacia <em>business development</em>, las pymes españolas con experiencia en módulos de la EEI o en ensayos térmicos tienen aquí una puerta de entrada a programas de la NASA vía Italia."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: The National (8 dic), Gulf News (8 dic), Al Jazeera (8 dic), Axios (7 dic), The Kyiv Independent (6–8 dic), The Times of Israel vía The Tribune / ANI (9 dic), Kyiv Post (8 dic), Ukrinform (9 dic), People’s Daily / Xinhua (8 dic), Euronews (8 dic), Diari de Tarragona (7–9 dic), EFE vía Infobae (8 dic), El Español (4–7 dic), El Liberal (6 dic), ElNacional.cat (1 dic), NASA (8 dic), Yahoo News (dic), EUSPA y GSC Europa (dic). Las cifras de víctimas y de ataques en Ucrania proceden de autoridades ucranianas. La autoría iraní del ataque al <em>Umm Slal</em> es una acusación de Qatar que Irán no ha respondido. Lo dicho por Witkoff y Kushner procede de fuentes anónimas citadas por The Kyiv Independent. El documento del PP se conoce por El Mundo y la ACN. Los resultados electorales son provisionales. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 09.12.2026."
+}
