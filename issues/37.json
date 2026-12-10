@@ -1,0 +1,419 @@
+{
+  "number": 37,
+  "week": 50,
+  "date": "2026-12-10",
+  "dateLabel": "Jueves, 10 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Ucrania, EE.UU. y los europeos dicen haber acordado posiciones para las próximas rondas de paz, pero Rubio llama «desagradecido» a Zelenski y avisa de que la guerra «no está a punto de resolverse», mientras Putin promete tomar todo Zaporiyia y un ataque ucraniano con drones mata a ocho personas en Taganrog.",
+      "Israel vota esta tarde el Gobierno de Eisenkot, ya con los ultraortodoxos dentro y Lieberman en Defensa; en Washington, la Cámara aprueba una prórroga presupuestaria sin límites a la guerra con Irán a dos días del cierre, y Arabia Saudí y los hutíes elevan el tono con 133 bombardeos sobre Saná y un misil contra la torre Kingdom de Riad.",
+      "Vox recurre el voto exterior y frena la entrega de credenciales a los diputados, mientras Sánchez y Feijóo fijan para el lunes su reunión de traspaso. En el espacio, la ESA cifra en 10.000 millones en diez años el precio de lanzar astronautas europeos y BepiColombo separa sus dos orbitadores en Mercurio."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · EE.UU. · Europa · 9–10 dic",
+        "title": "Kyiv, Washington y los europeos cierran posiciones para negociar, pero Rubio llama «desagradecido» a Zelenski",
+        "dek": "La reunión virtual semanal entre Ucrania, EE.UU., los europeos y la OTAN acaba con un mensaje de unidad. A la vez, el secretario de Estado reprocha al presidente ucraniano que dude de que Washington quiera su victoria, y París aplaza la visita de Zelenski prevista para hoy.",
+        "body": [
+          "El negociador jefe ucraniano, Rustem Umerov, anunció el miércoles en Telegram que representantes de Ucrania, EE.UU., Europa y la OTAN habían «acordado posiciones sobre el futuro del proceso de negociación» en su reunión virtual semanal. Hablaron también de las garantías de seguridad para Kyiv y de un «Plan de Prosperidad para Ucrania» destinado a la reconstrucción. El enviado estadounidense Jared Kushner confirmó en X la sintonía, pero con una advertencia: «Aunque siguen existiendo desafíos significativos, los equipos continúan trabajando de forma estrecha e intensa hacia los objetivos compartidos de acabar con esta terrible guerra». El jefe de la Oficina del Presidente, Kyrylo Budanov, había precisado que Rusia no participaba, aunque los mediadores hablan con Moscú «casi a diario».",
+          "El tono cambió horas después. En una entrevista con <em>Politico</em>, Zelenski dijo que la Administración Trump «no quiere» que Ucrania gane, que el apoyo estadounidense es a veces «mínimo» y que Trump tiene el poder de frenar a Putin con sanciones y defensa antiaérea, pero que no ve «la voluntad». Marco Rubio respondió en la última rueda de prensa del año del Departamento de Estado: «Creo que es una declaración desagradecida. Estados Unidos ha dado más ayuda a Ucrania que cualquier otro país del mundo». Poco después, el Elíseo anunció que la visita de Zelenski a París, prevista para este jueves, se aplazaba «de mutuo acuerdo» por problemas de agenda. Debía preparar la reunión de la coalición antimisiles balísticos que Ucrania y sus socios europeos celebrarán en París el 16 de diciembre."
+        ],
+        "quote": {
+          "text": "Deberíamos partir todos de la hipótesis de que una guerra que dura ya casi cinco años no está a punto de resolverse.",
+          "author": "Marco Rubio, secretario de Estado de EE.UU. · Rueda de prensa del 9 de diciembre"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg/1280px-Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025.jpg",
+          "alt": "Retrato oficial de Marco Rubio con traje oscuro y corbata ante las banderas de Estados Unidos y del Departamento de Estado",
+          "credit": "Departamento de Estado de EE.UU. · Dominio público",
+          "caption": "Marco Rubio, en su retrato oficial como secretario de Estado (enero de 2025)."
+        },
+        "link": {
+          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+          "source": "Al Jazeera"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Cuánto ha avanzado Rusia en 2026, según quién lo cuente",
+          "note": "Territorio ucraniano ocupado por Rusia en lo que va de año, en kilómetros cuadrados",
+          "bars": [
+            {
+              "label": "Estado Mayor ruso (Guerásimov)",
+              "value": 8000,
+              "display": "más de 8.000 km²",
+              "highlight": true
+            },
+            {
+              "label": "Inteligencia británica (MI6)",
+              "value": 1811,
+              "display": "≈ 1.811 km²"
+            }
+          ],
+          "footnote": "Fuentes: Valeri Guerásimov ante Putin, 9 dic, y la jefa del MI6, Blaise Metreweli, 5 dic, citados por Al Jazeera / Reuters. Según el MI6, el avance equivale a cerca del 0,3 % del territorio de Ucrania. Ninguna de las dos cifras es verificable de forma independiente."
+        },
+        {
+          "type": "analysis",
+          "title": "Unidad en la mesa, grietas en público",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El mismo miércoles, Putin escenificó con su jefe del Estado Mayor, Valeri Guerásimov, que Rusia tomará «con el tiempo» toda la región de Zaporiyia y que el resto de Donetsk sigue siendo prioritario. Guerásimov aseguró que Ucrania solo controla un 8 % de Donetsk, que sus tropas preparan el asalto a la ciudad de Zaporiyia y que avanzan unos 1.000 km² al mes. La jefa del MI6 había dado el sábado una foto muy distinta: un avance de apenas el 0,3 % del territorio ucraniano en el año y más de 600.000 soldados rusos muertos desde 2022. Kyiv, por su parte, dice haber recuperado la aldea de Komar, en Donetsk, y un ataque con drones ucranianos mató a ocho personas e hirió a 77 en Taganrog, según el gobernador de Rostov."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Moscú negocia como si el tiempo jugara a su favor, y la cifra que difunde —ocho veces la británica— está pensada para reforzar esa idea ante Washington. El pesimismo de Rubio y el choque con Zelenski le dan argumentos. Para los europeos, la cita clave es el 16 de diciembre en París: si la coalición antimisiles no cierra entregas concretas antes del invierno, las garantías de seguridad de las que se habla en las videoconferencias seguirán siendo papel."
+            }
+          ],
+          "key": "Fíjate en la batalla de cifras: Guerásimov y el MI6 miden lo mismo y difieren en un factor de cuatro. Gran parte de esa verificación —qué se ocupa, qué se destruye— depende de imágenes de satélite, y Europa sigue comprando muchas a proveedores estadounidenses. Es un ejemplo práctico, para tu TFG, de por qué la observación de la Tierra soberana es una pieza de la autonomía estratégica."
+        },
+        {
+          "type": "analysis",
+          "title": "Israel estrena Gobierno: halcones en Defensa y Exteriores",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Gadi Eisenkot someterá hoy a la Knéset su Gobierno de «emergencia», cuatro días antes del plazo legal. La votación, convocada primero a las 14.00, se ha retrasado a las 17.30 (hora israelí) y, si sale adelante, la jura será inmediata. Eisenkot cerró por fin el pacto con Judaísmo Unido de la Torá (UTJ), que entra en el Ejecutivo con Yitzhak Goldknopf en Vivienda y Meir Porush en una cartera de Jerusalén, Néguev, Galilea y tradición judía. El acuerdo promete fijar por ley «el principio de servicio para todos» y, a la vez, formalizar «el estatus de los estudiantes de la Torá». Avigdor Lieberman será ministro de Defensa, Yair Lapid de Exteriores y Yair Golan, el único socio abierto a un Estado palestino, de Seguridad Interior. Con unos 54 escaños, será un Gobierno en minoría que necesitará la abstención de los partidos árabes."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Los votos sueltos: el diputado de Yashar Chili Tropper renunció el martes a su escaño para no votar en contra, y Elyasaf Peretz sigue dudando por las concesiones a los ultraortodoxos. Después, la política exterior: Lapid apoyó en febrero el ataque a Irán y Lieberman es un halcón de la derecha, y Teherán ya ha advertido a Eisenkot de que evite el fracaso de Trump y Netanyahu, según Al Jazeera. No esperes un giro en Irán ni en Gaza; sí un estilo menos personalista y más coordinado con Washington."
+            }
+          ],
+          "key": "Para seguir Oriente Medio, el dato relevante no es el relevo de Netanyahu, sino que el nuevo Gobierno depende de abstenciones externas: cualquier crisis con Irán o en Cisjordania puede tumbarlo. Ten presente esa fragilidad cuando leas sobre Ormuz y el precio del gas que importa Europa."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "EE.UU. · Washington, 9 dic",
+              "title": "La Cámara aprueba una prórroga hasta marzo sin límites a la guerra con Irán; el Senado decide antes del viernes",
+              "text": "La Cámara de Representantes aprobó por 344 votos contra 74 una ley que financia casi toda la Administración hasta marzo y no incluye restricciones a la guerra con Irán. El Senado, también republicano, prefiere un paquete mayor con la ley de Defensa (NDAA) de 2027 y una ley agrícola a cinco años. La demócrata Tammy Duckworth, que impulsa una enmienda para cortar los fondos a operaciones ofensivas sin autorización del Congreso —bloqueo naval incluido—, dijo el martes estar «muy cerca» de un acuerdo; el bloqueo es el principal escollo. Trump insistió en que EE.UU. está «ganando la guerra con Irán» y no puede «traer a las tropas a casa y abandonar». El plazo vence a medianoche del viernes.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Yemen · Arabia Saudí · 9–10 dic",
+              "title": "Un misil hutí hiere a 13 personas en la torre Kingdom de Riad; Arabia Saudí responde con 133 bombardeos sobre Saná",
+              "text": "La Defensa Civil saudí informó de que un proyectil lanzado por los hutíes dañó las primeras plantas del Kingdom Center, de 302 metros, e hirió a 13 personas: siete saudíes y seis residentes extranjeros. Los hutíes atacan Arabia Saudí desde julio y, desde finales de noviembre, se centran en edificios emblemáticos de Riad. El Gobierno yemení reconocido internacionalmente afirma que se lanzaron 133 ataques aéreos contra objetivos hutíes en Saná en 24 horas, entre ellos una instalación donde, según sus fuentes, se produce combustible para misiles y se montan drones; el portavoz hutí, Yahya Saree, habla de 68. En Taiz, un centro de salud cercano al frente quedó destruido sin heridos.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Sudán · 9 dic",
+              "title": "Rubio pide un alto el fuego inmediato de 90 días días después de que Emiratos abandone el Quad",
+              "text": "El secretario de Estado calificó la guerra entre el Ejército y las Fuerzas de Apoyo Rápido de «guerra por delegación» y lamentó que, cada vez que se acerca un acuerdo, las partes «se levantan de la mesa». Su petición llega después de que los Emiratos Árabes Unidos dejaran el grupo de cuatro países que buscaba una salida. ACLED contabiliza más de 58.000 muertes registradas, aunque la cifra real podría estar entre 150.000 y 400.000; según la ONU, más del 80 % de los 1.390 civiles muertos en el primer semestre lo fueron por drones.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Venezuela · 10 dic",
+              "title": "Quinta ronda de diálogo tutelado por EE.UU., otra vez sin Machado ni elecciones a la vista",
+              "text": "El Gobierno de la presidenta interina Delcy Rodríguez y una delegación opositora se reúnen hoy por quinta vez, de nuevo sin María Corina Machado ni Edmundo González. Casi un año después de la operación militar estadounidense del 3 de enero que capturó a Nicolás Maduro —juzgado en Nueva York—, Rodríguez ha abierto el petróleo a la inversión extranjera y pactado el mes pasado cooperar con el Ejército de EE.UU. «La presión es alta por todos lados y la capacidad de cumplir, limitada», resume Laura Dib (WOLA).",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Colombia · Pasto, 9 dic",
+              "title": "De la Espriella denuncia un ataque con dron contra su helicóptero: una mujer muerta",
+              "text": "El presidente colombiano asegura que un dron dirigido contra el helicóptero presidencial y su escolta en un helipuerto de Pasto (Nariño) falló el blanco y cayó cerca, matando a una mujer y dejando a otra persona en estado crítico. Desde que asumió el cargo en agosto, el exabogado aplica una política de mano dura contra los grupos armados y rechaza la negociación. «Caerá sobre ustedes todo el peso de la ley», advirtió.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+                "source": "Al Jazeera"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "93,3 %",
+        "statLabel": "es lo que ha crecido el voto exterior del PSOE respecto a 2023, según los recursos de Vox: de 42.140 a 81.477 votos en 40 circunscripciones",
+        "title": "Vox recurre el voto exterior y frena la entrega de credenciales a dos semanas de que se constituyan las Cortes",
+        "body": [
+          "Vox ha presentado recursos ante todas las juntas electorales provinciales por lo que considera un «aumento desproporcionado» del voto de los residentes en el extranjero (CERA) a favor del PSOE en las generales del 29 de noviembre. Según sus cálculos, el voto exterior socialista creció un 93,3 % respecto a 2023, frente al 39 % del PP. Los recursos han paralizado la entrega de credenciales a los diputados electos, que debía hacerse en el Congreso entre el 9 y el 22 de diciembre. Las juntas que ya se han pronunciado los han rechazado y los han elevado a la Junta Electoral Central, que debe decidir ahora.",
+          "El partido de Abascal relaciona el aumento con la entrada en el censo exterior de más de 400.000 electores desde 2023 y con la suspensión cautelar, por el Supremo, de la inscripción de 113.326 personas nacionalizadas por la llamada ley de nietos. Pide comprobar que sus sobres se apartaron y no se contaron, y cotejar el voto computado con la Oficina del Censo Electoral. Vox sostiene que ni estos recursos ni los que pueda llevar después al Supremo y al Constitucional impedirán la sesión constitutiva del 23 de diciembre, y recuerda que en 2023 el Supremo resolvió un recurso sobre Madrid ocho días después de constituidas las Cortes. El escrutinio del voto exterior fue el que dio la semana pasada al PSOE un escaño más en A Coruña."
+        ],
+        "link": {
+          "url": "https://www.diaridetarragona.com/espana/277811/vox-recurre-voto-exterior-paraliza-entrega-credenciales-diputados.html",
+          "source": "Diari de Tarragona (EFE)"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "El voto exterior que Vox discute",
+          "note": "Votos CERA del PSOE en las 40 circunscripciones con cifras exactas, según los recursos de Vox",
+          "bars": [
+            {
+              "label": "Elecciones de 2023",
+              "value": 42140,
+              "display": "42.140"
+            },
+            {
+              "label": "Elecciones de 2026",
+              "value": 81477,
+              "display": "81.477",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuente: datos aportados por Vox en sus recursos, recogidos por EFE / Diari de Tarragona (9 dic). No han sido contrastados por la Administración electoral; las juntas que se han pronunciado han rechazado los recursos."
+        },
+        {
+          "type": "analysis",
+          "title": "Traspaso con fecha y una mayoría que desconfía del recuento",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Pedro Sánchez y Alberto Núñez Feijóo se reunirán el lunes a las 10.00 en la Moncloa para hablar del traspaso de poderes y de la posición de España en el Consejo Europeo de la semana que viene. Llegan después de que el PP enviara sus 93 condiciones al Gobierno en funciones. El recurso de Vox complica el clima: el futuro socio de Feijóo cuestiona el recuento que, precisamente, no altera la mayoría de PP y Vox. A la vez, la izquierda empieza su relevo: el ministro de Cultura en funciones, Ernest Urtasun, renuncia a su escaño."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Cuánto tarda la Junta Electoral Central en resolver: si se alarga, los diputados podrían llegar justos al 23 de diciembre. También el tono de Feijóo, que necesita a Vox para el acuerdo programático que quiere cerrar antes de Nochebuena, pero no le conviene alimentar dudas sobre el sistema electoral que le da la victoria. Y la cita del lunes: es la primera vez que Feijóo podrá influir en lo que España lleve a Bruselas."
+            }
+          ],
+          "key": "El Consejo Europeo del 17 de diciembre cae en plena transición. Si estudias la posición española en defensa y espacio, apúntalo: será Sánchez quien hable, pero con un sucesor ya en la sala de espera, y cualquier compromiso plurianual —incluidos los de la industria de defensa— entra en la lista de lo que el PP pide no firmar."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Sumar · Comuns · 9 dic",
+              "title": "Urtasun no recogerá su acta: «Esta nueva etapa no la debemos protagonizar quienes lideramos la anterior»",
+              "text": "El ministro de Cultura en funciones, número dos del Frente Amplio por Barcelona tras Ada Colau, anunció en una carta que renuncia al escaño y deja la primera línea parlamentaria, aunque seguirá en la dirección de los Comuns y de Movimiento Sumar. El Frente Amplio sacó el 29-N diez diputados y el 5,1 % de los votos, lejos de los 31 escaños de 2023; los Comuns pasaron de siete a tres. Urtasun cree que el nuevo ciclo exigirá «mucha inteligencia colectiva y generosidad».",
+              "link": {
+                "url": "https://www.diaridetarragona.com/espana/277868/ernest-urtasun-renuncia-acta-diputado-deja-primera-linea-parlamentaria.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · 9 dic",
+              "title": "Reus estrena el complejo de la Riera: 340 plazas de aparcamiento y 48 pisos asequibles de madera",
+              "text": "El antiguo aparcamiento de zona azul de la Hispània se ha convertido en una plaza pública que conecta el centro con Horts de Miró, sobre un párking de 340 plazas en tres plantas —125 preparadas para recarga eléctrica— con un máximo de 4,50 euros al día. El complejo incluye una promoción municipal de 48 viviendas asequibles de gestión directa (26 de dos habitaciones, 18 de tres y cuatro de una), de 47 a 70 m², para unas 220 personas, levantadas con construcción industrializada en madera, y un equipamiento de 1.100 m² aún sin uso definido.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/277867/reus-inaugura-nou-complex-riera-amb-340-places-d-aparcament-i-48-pisos-assequibles.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Tarragona · Pesca · 14 dic",
+              "title": "Viñuales convoca a los alcaldes de la provincia ante el Parlamento Europeo contra el recorte de días de pesca",
+              "text": "El alcalde de Tarragona ha pedido a todos los alcaldes de la demarcación que acudan el lunes 14, a las 16.30, a la Oficina del Parlamento Europeo en Barcelona, coincidiendo con el Consejo de Agricultura y Pesca de la UE que fijará los días de faena de 2027. La propuesta inicial de la Comisión reduce de 143 a 97 los días de la flota de arrastre, que en la provincia suma 85 barcos. «No queremos un Mediterráneo sin peces, pero tampoco un Mediterráneo sin pescadores», dice Viñuales.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/277803/vinuales-llama-todos-alcaldes-tarragona-frente-comun-europa-defensa-pesca.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "ESA · París, 9 dic",
+        "title": "La ESA pone precio a los astronautas europeos: unos 10.000 millones en diez años, pagados «por etapas»",
+        "dek": "A seis días de la ministerial de Roma, Josef Aschbacher da por hecho que los Estados aprobarán mover 260 millones a exploración, 100 de ellos para empezar a diseñar una nave tripulada europea. El objetivo es tenerla operativa en 2036.",
+        "body": [
+          "En una llamada con periodistas, el director general de la ESA, Josef Aschbacher, dijo que espera que los ministros aprueben el 15 de diciembre en Roma la reasignación de 260 millones de euros, de los que 100 millones irán a los primeros trabajos de una nave tripulada de fabricación europea. «Salvo que pase algo realmente inesperado, que no veo en este momento, creo que irá bastante bien», afirmó. La agencia calcula que necesitará unos 10.000 millones en la próxima década para tener esa capacidad lista en 2036. «No pediremos los 10.000 millones de una vez. Se financiará por etapas», explicó. La cifra se afinará con estudios industriales antes de la ministerial de 2028 y todavía no incluye una posible cofinanciación privada.",
+          "Aschbacher abrió además la puerta a que contribuyan grandes socios internacionales no europeos y defendió que el plan busca que Europa sea «más autónoma para reforzar sus capacidades, en absoluto para aislarse». Los 260 millones no son dinero nuevo: proceden, según el director de Exploración Humana y Robótica, Daniel Neuenschwander, de proyectos «detenidos unilateralmente por los estadounidenses», como la estación lunar Gateway y el retorno de muestras de Marte. Hoy, Europa depende de proveedores de EE.UU. para llevar a sus astronautas a órbita."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Columbus_module_-_cropped.jpg/1280px-Columbus_module_-_cropped.jpg",
+          "alt": "El módulo europeo Columbus acoplado a la Estación Espacial Internacional, con la Tierra de fondo",
+          "credit": "NASA · Dominio público",
+          "caption": "El laboratorio europeo Columbus en la Estación Espacial Internacional, fotografiado por la tripulación del STS-127 en 2009. Es la mayor contribución tripulada de la ESA hasta hoy."
+        },
+        "link": {
+          "url": "https://uk.news.yahoo.com/esa-open-contributions-other-countries-095638750.html",
+          "source": "Reuters (Yahoo News)"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "≈ 10.000 M€",
+              "label": "coste estimado en diez años de la capacidad tripulada europea"
+            },
+            {
+              "value": "260 M€",
+              "label": "a reasignar en Roma el 15 de diciembre"
+            },
+            {
+              "value": "100 M€",
+              "label": "para los primeros trabajos de la nave"
+            },
+            {
+              "value": "2036",
+              "label": "año objetivo para lanzar astronautas desde Europa"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "El camino hacia una nave tripulada europea",
+          "note": "Fechas objetivo · sujetas a cambios",
+          "items": [
+            {
+              "when": "15 dic 2026",
+              "title": "Ministerial intermedia · Roma",
+              "text": "Los 23 Estados deciden reasignar 260 M€ a exploración.",
+              "highlight": true
+            },
+            {
+              "when": "2027–2028",
+              "title": "Estudios industriales",
+              "text": "La ESA afina el coste de unos 10.000 M€ y explora cofinanciación privada y de socios externos."
+            },
+            {
+              "when": "2028",
+              "title": "Ministerial ordinaria",
+              "text": "Primera gran petición de fondos para el programa tripulado."
+            },
+            {
+              "when": "2036",
+              "title": "Capacidad operativa",
+              "text": "Astronautas europeos lanzados desde Europa.",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuentes: Josef Aschbacher (ESA), vía Reuters, 9 dic 2026; ESA, página de la ministerial intermedia de 2026."
+        },
+        {
+          "type": "analysis",
+          "title": "Autonomía a plazos",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La ministerial de Roma no pedirá dinero nuevo: según la ESA, servirá para fijar una dirección común en acceso humano a la órbita baja, ciencia y robótica lunar y preparación de Marte, tras la cumbre espacial de París de septiembre. Lo que se juega es político: un mandato para empezar. La ruptura de facto con la NASA en Gateway y en el retorno de muestras ha convertido la dependencia de EE.UU. en el argumento central, mientras Italia firma por su cuenta con Washington el hábitat de la Base Lunar."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Pagar «por etapas» reduce el choque presupuestario, pero también el compromiso: cada ministerial podrá frenar el programa. Y unos 1.000 millones al año compiten con IRIS², los lanzadores y el gasto en defensa de los mismos Estados."
+            }
+          ],
+          "key": "Esta es tu noticia del día para el TFG. Aschbacher define la autonomía como «reforzar capacidades», no como aislarse: compáralo con la ILRS, donde China ofrece plazas a socios dentro de su propio sistema, y con el modelo bilateral italiano. Guarda la cita y la cifra de 10.000 millones para el capítulo sobre capacidades."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "BepiColombo · Mercurio, 9–10 dic",
+              "title": "Los dos orbitadores de BepiColombo se separan en Mercurio tras ocho años de viaje juntos",
+              "text": "La estación de JAXA en Usuda recibió la primera señal de Mio, despierto ya fuera del parasol del orbitador europeo, y después ESA captó en su antena de New Norcia la telemetría del MPO, que reconoció la separación y funciona como nave independiente. ESA advierte de que el equipo seguirá revisando la salud de ambos durante la noche e informará esta mañana de si la separación ha sido un éxito. La ciencia empezará en abril de 2027.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/BepiColombo_stack_with_sunshield.jpg/1280px-BepiColombo_stack_with_sunshield.jpg",
+                "alt": "La pila completa de BepiColombo, con sus módulos apilados y el parasol, en una sala limpia del centro de pruebas de la ESA",
+                "credit": "ESA–C. Carreau · CC BY-SA 3.0 IGO",
+                "caption": "BepiColombo en el centro de pruebas de la ESA en 2017: el orbitador japonés Mio viajaba bajo el parasol, encima del MPO europeo."
+              },
+              "link": {
+                "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+                "source": "ESA"
+              }
+            },
+            {
+              "kicker": "Órbita baja · 8 dic",
+              "title": "Satélites comerciales de EE.UU. fotografían por dentro el avión espacial chino Shenlong",
+              "text": "La empresa Vantor, antes Maxar, publicó imágenes del vehículo reutilizable chino tomadas por sus satélites WorldView en las que se ve, por primera vez, el interior de la bodega con las compuertas abiertas: un panel solar desplegado, un componente y una zona aparentemente vacía. Una de las fotos se tomó el 30 de noviembre desde 121 km de distancia, con 6,1 centímetros por píxel. Shenlong, comparable al X-37B estadounidense, cumple su cuarta misión desde febrero.",
+              "link": {
+                "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+                "source": "Space.com"
+              }
+            },
+            {
+              "kicker": "NASA · Marte, 8 dic",
+              "title": "Fin de Mars Odyssey: la nave que más tiempo ha operado en Marte se queda sin combustible",
+              "text": "En órbita desde octubre de 2001, el orbitador cartografió los minerales de Marte y buscó hielo bajo los polos. El fallo de una segunda rueda de reacción le obligó a orientarse con sus propulsores, y la hidracina se agotó antes de lo previsto. La NASA envió la orden de fin de misión el 7 de diciembre.",
+              "link": {
+                "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+                "source": "Space.com"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "6,1 cm",
+            "text": "Por píxel: la resolución con la que un satélite comercial estadounidense fotografió el 30 de noviembre, a 121 km, la bodega abierta del avión espacial militar chino Shenlong."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "10 dic",
+                "what": "Investidura de Eisenkot en la Knéset (17.30, hora israelí) · ESA y JAXA informan sobre BepiColombo · Quinta ronda Gobierno-oposición en Venezuela"
+              },
+              {
+                "when": "11–12 dic",
+                "what": "Vence la financiación federal de EE.UU. (medianoche del viernes) · Regreso de Puigdemont (12)"
+              },
+              {
+                "when": "14–15 dic",
+                "what": "Sánchez y Feijóo, en la Moncloa (14, 10.00) · Consejo de Pesca de la UE · Ministerial de la ESA en Roma (15)"
+              },
+              {
+                "when": "16–17 dic",
+                "what": "Coalición antimisiles balísticos en París (16) · Consejo Europeo y Ariane 6 con Metop-SGB1 (17, previsto)"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Junta tres piezas de hoy: los 10.000 millones de la ESA, la referencia a proyectos «detenidos unilateralmente por los estadounidenses» y las fotos comerciales de Shenlong. Juntas muestran que la autonomía estratégica en el espacio tiene tres capas: transporte propio, socios fiables y capacidad de vigilar la órbita sin pedir permiso."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Los 100 millones para la nave tripulada se traducirán en estudios industriales hasta 2028: soporte vital, sistemas térmicos, escudos y aviónica cualificada para humanos. Es el momento de que pymes y startups europeas de ingeniería se posicionen como subcontratistas antes de que se cierren los consorcios; quien entre en los estudios suele quedarse en el desarrollo."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Al Jazeera (9–10 dic; con AFP, AP, Reuters y Anadolu), The Times of Israel (9 dic), Politico vía Al Jazeera (9 dic), Diari de Tarragona (9–10 dic, con EFE), Reuters vía Yahoo News (9 dic), ESA (9–10 dic), Space.com (8–9 dic) y SpacePolicyOnline (dic). Las cifras sobre el frente proceden del Estado Mayor ruso y del MI6 y no son verificables de forma independiente; los daños en Taganrog, de las autoridades rusas. Las cifras de bombardeos en Yemen proceden de cada una de las partes. Los datos del voto exterior los aporta Vox en sus recursos. La separación de BepiColombo es preliminar hasta la confirmación de la ESA. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 10.12.2026."
+}
