@@ -1,0 +1,399 @@
+{
+  "number": 38,
+  "week": 50,
+  "date": "2026-12-11",
+  "dateLabel": "Viernes, 11 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Putin cierra el año sin calendario para la paz: en su rueda de prensa de cuatro horas condiciona cualquier acuerdo a tomar todo el Donbás, presume de 8.100 km² conquistados —el ISW verifica menos de 600— y anuncia nuevos medios militares en Kaliningrado.",
+      "Gadi Eisenkot jura como primer ministro de Israel tras ganar la investidura por 58 votos contra 50 gracias a la abstención de la Lista Conjunta, y Netanyahu pasa a la oposición después de 19 años en el poder. En Washington, el Senado vota hoy la prórroga presupuestaria sin límites a la guerra con Irán, horas antes del cierre.",
+      "Sánchez escribe a Costa que no puede negociar en funciones el presupuesto europeo 2028-2034, y la UE aplaza a enero el acuerdo y el préstamo de 45.000 millones para Ucrania. En el espacio, BepiColombo ya tiene dos naves en órbita de Mercurio."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Rusia · Ucrania · Moscú, 10 dic",
+        "title": "Putin cierra el año sin fecha para la paz: primero todo el Donbás, después «veremos»",
+        "dek": "En su rueda de prensa anual, combinada con la «Línea Directa» con los ciudadanos, el presidente ruso presume de avances que los analistas consideran inflados, no menciona las negociaciones mediadas por EE.UU. y promete reforzar Kaliningrado.",
+        "body": [
+          "Durante casi cuatro horas de retransmisión, Vladímir Putin respondió preguntas sobre la guerra, la economía y la inteligencia artificial. Lo primero que hizo al hablar del frente fue dar una cifra: «Este año son unos 8.100 kilómetros cuadrados», dijo, citando el informe que le entregó el miércoles su jefe del Estado Mayor. Aseguró que Ucrania solo controla un 8 % de la región de Donetsk, que el objetivo es «completar su liberación» en primavera y que la iniciativa estratégica está «por completo» en manos rusas. Preguntado por cuándo acabará la guerra, desgranó agravios contra Kyiv y Occidente y volvió siempre a la misma condición: Rusia debe tomar el Donbás antes de plantearse en serio un acuerdo. Según <em>The Moscow Times</em>, no hizo ninguna mención a las conversaciones que impulsan los enviados de Trump, Steve Witkoff y Jared Kushner.",
+          "Putin dijo estar dispuesto a firmar garantías de seguridad dentro de un acuerdo y negó que Rusia tenga planes de atacar Europa. A la vez, anunció que desplegará en Kaliningrado unos «medios» militares sin especificar para que nadie «se plantee» anexionar el enclave, y retó a Macron y al primer ministro británico, Andy Burnham, a desmentir «personalmente» una supuesta conversación entre ambos —que Londres y París califican de burda falsificación— sobre bloquear el enclave y prolongar la guerra. También admitió que la vida en Crimea es cada vez más difícil por los cortes de luz y la escasez de combustible, aunque «no crítica», reafirmó la relación «estratégica» con Irán y llamó a Xi Jinping «camarada fiable»."
+        ],
+        "quote": {
+          "text": "Creo que la liberación completa es inevitable. La cuestión, por supuesto, es el plazo.",
+          "author": "Vladímir Putin, presidente de Rusia · Rueda de prensa anual, 10 de diciembre"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Vladimir_Putin_17-11-2021_%28cropped%29.jpg",
+          "alt": "Retrato de Vladímir Putin con traje oscuro y corbata, sentado en un despacho del Kremlin",
+          "credit": "Kremlin.ru · CC BY 4.0",
+          "caption": "Vladímir Putin, en una imagen del servicio de prensa del Kremlin (noviembre de 2021)."
+        },
+        "link": {
+          "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
+          "source": "The Moscow Times"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Cuánto ha avanzado Rusia en 2026: tres cifras para un mismo frente",
+          "note": "Territorio ucraniano ocupado por Rusia en lo que va de año, en kilómetros cuadrados, según cada fuente",
+          "bars": [
+            {
+              "label": "Putin (cifra del Estado Mayor ruso)",
+              "value": 8100,
+              "display": "≈ 8.100 km²",
+              "highlight": true
+            },
+            {
+              "label": "Inteligencia británica (MI6)",
+              "value": 1811,
+              "display": "≈ 1.811 km²"
+            },
+            {
+              "label": "Avances verificados por el ISW",
+              "value": 600,
+              "display": "menos de 600 km²"
+            }
+          ],
+          "footnote": "Fuentes: Putin en su rueda de prensa del 10 dic (The Moscow Times, Al Jazeera); la jefa del MI6, 5 dic, citada por Al Jazeera; Institute for the Study of War, citado por Al Jazeera el 10 dic. El ISW contabiliza solo los avances que puede comprobar con imágenes y fuentes abiertas."
+        },
+        {
+          "type": "analysis",
+          "title": "Un Kremlin que negocia ganando tiempo",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La comparecencia llega en el peor momento de la relación entre Kyiv y Washington: Zelenski acaba de decir a <em>Politico</em> que Trump «no quiere» que Ucrania gane y Rubio le ha llamado «desagradecido». El Estado Mayor ucraniano respondió con sarcasmo a las cifras rusas, y acusó a Guerásimov de engañar a Putin con «victorias sobre el papel». Mientras, la economía rusa acusa las sanciones y los ataques ucranianos contra refinerías, que han provocado escasez de combustible; Putin optó por explicar por qué las dificultades «no son tan graves» en lugar de prometer soluciones."
+            },
+            {
+              "label": "Qué implica",
+              "text": "El mensaje es que Moscú no tiene prisa: fija la primavera como horizonte militar y deja la diplomacia para después. Que no citara el proceso de Witkoff y Kushner es en sí una señal. El anuncio sobre Kaliningrado, apoyado en una llamada que Londres y París consideran falsa, apunta a la frontera de Polonia y Lituania y sube la presión sobre la OTAN justo cuando los europeos discuten cómo financiar a Ucrania en 2027."
+            }
+          ],
+          "key": "La distancia entre 8.100 y menos de 600 km² es la mejor clase práctica que tendrás sobre la guerra de la información. El ISW llega a su cifra con imágenes de satélite y fuentes abiertas, y en Europa buena parte de esa verificación depende todavía de proveedores comerciales estadounidenses. Para tu TFG, es un argumento concreto a favor de una capacidad europea propia de observación de la Tierra."
+        },
+        {
+          "type": "analysis",
+          "title": "Israel cambia de primer ministro, no de frentes",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Gadi Eisenkot, de 66 años, exjefe del Estado Mayor y líder de Yashar, ganó el jueves la investidura en la Knéset por 58 votos contra 50, con 11 abstenciones y una ausencia, y juró de inmediato con su Gobierno. Es un Gobierno en minoría: le votaron los islamistas de Ra’am y la abstención de los 11 diputados de la Lista Conjunta le permitió superar la votación. «Los votos que inclinaron la balanza fueron las abstenciones», resumió Ahmad Tibi. Eisenkot será también ministro del Interior, con Lieberman en Defensa, Lapid en Exteriores y Golan en Seguridad Nacional. Netanyahu, 19 años en el poder y procesado en tres causas de corrupción, acusó al nuevo Gobierno de basarse en «mentiras» y prometió volver."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Eisenkot prometió crear «en la primera semana» una comisión de investigación sobre el 7 de octubre de 2023, y se dirigió a los ciudadanos árabes tras semanas de ataques contra ellos. Pero dejó claro que «los frentes de guerra siguen abiertos»: Hamás en Gaza e Irán, al que promete impedir el arma nuclear, aunque no ve necesario reanudar ya los ataques conjuntos con EE.UU. Trump, que dice haber hablado «muchas veces» con él, cree que será «excelente». Un analista citado por Al Jazeera lo describe como un Gobierno «construido sobre contradicciones», que intentará sobrevivir hasta que Netanyahu deje la política."
+            }
+          ],
+          "key": "Para seguir Oriente Medio, fíjate en que el nuevo Gobierno depende de partidos árabes que no forman parte de él. Cualquier escalada en Gaza, Cisjordania o con Irán puede tumbarlo, y eso hace más probable una política exterior prudente y muy coordinada con Washington."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Alemania · Magdeburgo, 8 dic",
+              "title": "La AfD gobierna por primera vez un estado alemán: cae el «cortafuegos» en Sajonia-Anhalt",
+              "text": "Ulrich Siegmund juró el martes como ministro-presidente de Sajonia-Anhalt, la primera vez desde la Segunda Guerra Mundial que la extrema derecha gobierna un estado alemán. La rama regional de la AfD está clasificada como extremista por los servicios de inteligencia internos. Siegmund se quedó a un voto de la mayoría en la primera ronda (41 de 83) y obtuvo 44 en la segunda, así que diputados de otros partidos le apoyaron en secreto. Merz habló de un «profundo punto de inflexión» y negó que la CDU le diera votos. El estado, de unos dos millones de habitantes, controla educación, policía y parte de las deportaciones.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Washington, 10–11 dic",
+              "title": "El cierre del Gobierno pierde fuerza: los demócratas renuncian a condicionar los fondos a la guerra con Irán",
+              "text": "El líder republicano del Senado, John Thune, abandonó su paquete amplio con la ley de Defensa y la ley agrícola y llevará a votación la prórroga aprobada por la Cámara, que financia casi todo el Gobierno hasta el 19 de marzo. Schumer pidió apoyarla y Tammy Duckworth, que negociaba con la Casa Blanca límites a las operaciones ofensivas contra Irán a cambio de reponer munición, dijo que votará en contra pero no la bloqueará. Trump también ve la prórroga como la vía más sencilla. El plazo vence esta medianoche, hora de Washington.",
+              "link": {
+                "url": "https://www.huffpost.com/entry/government-shutdown-senate-house-cr_n_6b1ae208e4b0043a1fe3e72e",
+                "source": "HuffPost"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Irán · 10 dic",
+              "title": "La Cámara vota por cuarta vez poner fin a la guerra con Irán sin autorización del Congreso",
+              "text": "La resolución de Thomas Massie y Ro Khanna, basada en la ley de Poderes de Guerra de 1973, salió adelante por 213 votos contra 208 con el apoyo de cuatro republicanos. No fija plazos ni corta fondos, y una medida similar aprobada en junio por ambas cámaras no frenó las operaciones. La Casa Blanca alega «riesgos inmediatos» para las tropas. Es la primera votación desde que los republicanos perdieron las dos cámaras en noviembre; los demócratas toman el control el 3 de enero.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Irán · 10 dic",
+              "title": "Irán cierra escuelas y universidades en cinco provincias para ahorrar energía; Rubio: «Están pagando un precio»",
+              "text": "Las clases pasarán a ser en línea en Azerbaiyán Occidental y Oriental, Kermanshah, Lorestán y Guilán hasta el 21 de diciembre, después de que el Gobierno declarara el miércoles festivo nacional para ahorrar recursos. En Teherán hay cortes de luz de unas dos horas algunos días. Rubio afirmó que Irán no puede llevar su energía al mercado, que el coste «seguirá y se acumulará» y que, por ahora, «no hay grandes operaciones de combate»: Washington prioriza la presión económica y el bloqueo de Ormuz.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "EE.UU. · China · 10 dic",
+              "title": "Trump prorrogará la tregua comercial con China antes de ver a Xi en el G20 de Miami",
+              "text": "El acuerdo de Busan, que vencía el 10 de enero, rebajó aranceles estadounidenses a cambio de que Pekín relajara las restricciones sobre tierras raras. «Lo prorrogaremos, sí, lo haremos mejor. Van a comprar mucha más soja», dijo Trump sin precisar el plazo. Será su cuarto encuentro con Xi este año, el lunes en el G20.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Nobel de la Paz · Oslo, 10 dic",
+              "title": "Navi Pillay recoge el Nobel y defiende el informe de la ONU que acusó a Israel de genocidio en Gaza",
+              "text": "«He sido demonizada por el trabajo de esta comisión», dijo la jurista sudafricana, expresidenta de la comisión de investigación de la ONU y ex Alta Comisionada para los Derechos Humanos. Pidió proteger a la Corte Penal Internacional de las «amenazas existenciales» de las grandes potencias. Israel calificó el premio de «traición vergonzosa» al legado del galardón.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize",
+                "source": "Al Jazeera"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "≈ 2 billones €",
+        "statLabel": "es el presupuesto plurianual de la UE para 2028-2034 que propuso la Comisión, y cuyo acuerdo se aplaza a enero porque España no puede negociarlo en funciones",
+        "title": "Sánchez escribe a Costa que no puede comprometer a España y la UE aplaza a enero el presupuesto y la ayuda a Ucrania",
+        "body": [
+          "El presidente del Consejo Europeo, António Costa, recibió el jueves una carta de Pedro Sánchez en la que le informa de su «incapacidad, en el actual contexto institucional, para negociar y comprometerse con un acuerdo» sobre el próximo Marco Financiero Plurianual (MFF) en la cumbre de diciembre. Tras hablar con Alberto Núñez Feijóo, como líder del partido ganador de las elecciones, y consultar a otros líderes, Costa decidió aplazar el debate a la segunda mitad de enero, «con vistas a alcanzar un acuerdo final». También retrasa la nueva propuesta de cifras que pensaba presentar este viernes.",
+          "El aplazamiento arrastra el préstamo de 45.000 millones de euros a Ucrania para 2027, que algunos Estados habían ligado al presupuesto, según un funcionario europeo citado por Reuters. Los Veintisiete querían cerrar el MFF antes de las elecciones de 2027 en Francia, Italia y Polonia, por temor a que la financiación de la guerra se convirtiera en arma electoral. La cumbre del 17 y 18 de diciembre queda reducida, en la práctica, a una cena el día 16 con el primer ministro indio, Narendra Modi. «Llegar a un acuerdo sobre el próximo presupuesto a largo plazo sigue siendo tan urgente como siempre», insistió el portavoz de Costa."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Europa_building_Brussels_2026_01.jpg/1280px-Europa_building_Brussels_2026_01.jpg",
+          "alt": "Fachada del edificio Europa, sede del Consejo Europeo en Bruselas, con su estructura acristalada",
+          "credit": "FrDr / Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "El edificio Europa, en Bruselas, donde se reúnen los jefes de Estado y de Gobierno de la UE."
+        },
+        "link": {
+          "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate",
+          "source": "Al Jazeera (con Reuters)"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "La transición española ya tiene coste en Bruselas",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Es la primera consecuencia europea tangible del 29-N. Sánchez, en funciones, podía haber negociado y dejado a su sucesor un compromiso cerrado; ha preferido no hacerlo, y Costa ha convertido a Feijóo en interlocutor de facto antes incluso de su investidura. El lunes, ambos se ven en la Moncloa para hablar del traspaso y de la posición española ante el Consejo Europeo. Mientras, la Junta Electoral Central estudia hoy los primeros recursos de Vox contra el voto exterior, que retrasan la entrega de credenciales a los diputados."
+            },
+            {
+              "label": "Qué implica",
+              "text": "El MFF 2028-2034 se negociará con un Gobierno del PP y Vox, más reticente al endeudamiento común y muy pendiente de la PAC y de los fondos de cohesión. Para Ucrania, el retraso de un mes es incómodo pero no dramático; el riesgo es que enero se cruce con otras crisis y que el préstamo de 45.000 millones vuelva a quedar atado a la negociación presupuestaria."
+            }
+          ],
+          "key": "Este presupuesto es el que decidirá cuánto dinero europeo hay para espacio y defensa a partir de 2028: la propuesta de la Comisión agrupa ambas áreas dentro del nuevo Fondo de Competitividad. Si tu TFG habla de la financiación de IRIS² o de una capacidad tripulada europea, apunta que la posición española la fijará ya el Gobierno de Feijóo."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Congreso · Madrid, 10 dic",
+              "title": "La Junta Electoral Central se reúne hoy sobre los recursos de Vox; algunos diputados ya pueden recoger su credencial",
+              "text": "Fuentes de la JEC dijeron a EFE que los diputados de al menos ocho provincias pueden recoger sus credenciales porque allí los recursos de Vox contra el voto exterior llegaron fuera de plazo, aunque no detallaron cuáles. En Salamanca algún diputado ya la tiene; en Sevilla deberán esperar a la próxima semana. La Junta resolverá este viernes una primera parte de los recursos. El Congreso reabrió el jueves las salas para entregar credenciales, cerradas la víspera por falta de diputados.",
+              "link": {
+                "url": "https://www.infobae.com/espana/agencias/2026/12/10/los-diputados-de-ocho-provincias-pueden-recoger-sus-credenciales-pese-al-recurso-de-vox/",
+                "source": "Infobae (EFE)"
+              }
+            },
+            {
+              "kicker": "Catalunya · TSJC, 10 dic",
+              "title": "El TSJC amnistía a Jové y Salvadó y cierra la última causa judicial del procés",
+              "text": "La Sala Civil y Penal archiva definitivamente la causa por presunta malversación en la organización del 1-O contra los dos diputados de ERC, detenidos el 20 de septiembre de 2017 cuando eran altos cargos de Economía. El tribunal esperaba al TJUE, que la semana pasada declaró inadmisibles sus cuestiones prejudiciales. El auto, del magistrado Jesús María Barrientos, entiende que los hechos encajan en la ley de amnistía.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/catalunya/277924/tsjc-concede-amnistia-jove-salvado-pone-causas-judiciales-proces.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Catalunya · Parlament, 12 dic",
+              "title": "Puigdemont vuelve mañana: del aeropuerto al Parlament, sin el PSC en la recepción",
+              "text": "El expresident volará el sábado desde Bruselas y irá directamente al Parlament, donde la Mesa aprobó por unanimidad una recepción a las 12.00 en el auditorio, con discursos suyos y de Josep Rull, sin turno de grupos ni votación. El PSC ha anunciado que, en principio, no asistirá. Puigdemont quiere intervenir en el pleno de la semana del 14.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Palau_del_Parlament_de_Catalunya.jpg/1280px-Palau_del_Parlament_de_Catalunya.jpg",
+                "alt": "Fachada del Palau del Parlament de Catalunya, en el parque de la Ciutadella de Barcelona",
+                "credit": "Victoriano Izquierdo / Flickr · CC BY-SA 2.0",
+                "caption": "El Palau del Parlament, en la Ciutadella, donde Puigdemont será recibido el sábado."
+              },
+              "link": {
+                "url": "https://www.infobae.com/espana/2026/12/01/carles-puigdemont-vuelve-a-espana-el-12-de-diciembre-y-se-abrira-el-parlament-para-una-recepcion-institucional/",
+                "source": "Infobae"
+              }
+            },
+            {
+              "kicker": "Camp de Tarragona · Hidrógeno, 11 dic",
+              "title": "La red de hidrógeno de Enagás tendrá dos entradas al polo químico de Tarragona y una estación en Móra la Nova",
+              "text": "Los dos primeros tramos en la provincia suman 137 km y unos 225 millones: Caspe-Tivissa (75 km, 98,35 millones) y Tivissa-polígono de Tarragona (62 km, 126,56 millones), ambos en tramitación. La red, de unos 2.600 km en toda España y en servicio a partir de 2030, enlazará con Barcelona y el ducto submarino Barmar hacia Europa. Móra la Nova acogerá una de sus tres estaciones de compresión, aún sin ubicación exacta.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/economia/277960/tuberia-hidrogeno-enagas-tendra-circuito-conectar-quimica-tarragona-europa.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · 10 dic",
+              "title": "Reus convoca el concurso para su mayor parque: 18 hectáreas entre el Estadi Municipal y las piscinas",
+              "text": "El parque ocupará 182.000 m², seis veces el de Sant Jordi, y comenzará con un complejo multideportivo de unos 12.000 m² de césped artificial para rugby, fútbol americano, sóftbol y fútbol. Incluye un parque fluvial de 2,6 millones, ya aprobado pero sin financiación, que creará una zona inundable en la confluencia de los barrancos del Molí y de la Font dels Capellans.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/277916/reus-impulsa-parc-mes-gran-ciutat-18-hectarees-d-esport-lleure-i-natura.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "ESA · JAXA · Mercurio, 10 dic",
+        "title": "BepiColombo ya son dos: la ESA y JAXA confirman la separación de sus orbitadores en Mercurio",
+        "dek": "Tras ocho años de viaje apilados, el MPO europeo y el Mio japonés vuelan por separado. Es la primera misión que estudiará Mercurio con dos naves a la vez.",
+        "body": [
+          "Las comprobaciones de salud realizadas durante la noche y la telemetría detallada confirmaron que la separación del Mercury Planetary Orbiter (MPO) de la ESA y del Mio de JAXA fue un éxito, según anunciaron el jueves el director general de la ESA, Josef Aschbacher, y el presidente de JAXA, Hiroshi Yamakawa, en una rueda de prensa en el centro de operaciones ESOC de Darmstadt. La primera señal de Mio llegó a la estación japonesa de Usuda a las 00.37 (hora peninsular) y, una hora después, la antena de la ESA en New Norcia (Australia) recibió la del MPO, que reconocía la separación y funcionaba ya como nave independiente.",
+          "Es el último paso de una fase de llegada que empezó el 3 de septiembre con la separación del módulo de transferencia y siguió el 21 de noviembre con la entrada en órbita, en una órbita de 75 horas en lugar de las 58 previstas, ya compensada sin maniobras adicionales. Ahora cada orbitador se colocará en su órbita científica: el MPO estudiará la superficie y el interior del planeta, y Mio, su magnetosfera. La ciencia empezará en abril de 2027."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/1280px-Mercury_in_color_-_Prockter07_centered.jpg",
+          "alt": "Mercurio en color realzado, con su superficie llena de cráteres en tonos ocres, grises y azulados",
+          "credit": "NASA / JHU APL / Carnegie Institution · Dominio público",
+          "caption": "Mercurio en color realzado, fotografiado por la sonda MESSENGER de la NASA. BepiColombo será la segunda misión en orbitar el planeta."
+        },
+        "link": {
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+          "source": "ESA"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "8 años",
+              "label": "de viaje por el sistema solar interior antes de llegar a Mercurio"
+            },
+            {
+              "value": "2",
+              "label": "orbitadores: el MPO europeo y el Mio japonés"
+            },
+            {
+              "value": "75 h",
+              "label": "de periodo orbital tras la captura (58 h previstas)"
+            },
+            {
+              "value": "abril 2027",
+              "label": "inicio de la fase científica"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "La ciencia europea funciona; la dependencia está en otra parte",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "BepiColombo llega a buen puerto cuatro días antes de la ministerial de la ESA en Roma, donde Aschbacher pedirá mover 260 millones a exploración y empezar a diseñar una nave tripulada europea. El mismo jueves, en Washington, el candidato a dirigir el Mando Espacial de EE.UU. aseguró al Senado que el Pentágono, y no SpaceX, controla la red militar de comunicaciones que construye la empresa de Musk."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La ESA demuestra que sabe liderar misiones científicas complejas y cooperar con Japón en igualdad. Donde Europa sigue siendo dependiente es en el acceso tripulado y en la conectividad militar segura. Las dos noticias de Washington de esta semana —la red de SpaceX para el Pentágono y la ley de autorización de la NASA, centrada en ganar a China— recuerdan que EE.UU. diseña su política espacial pensando en sí mismo."
+            }
+          ],
+          "key": "BepiColombo es un buen caso para tu TFG: una cooperación entre iguales (ESA–JAXA) en la que cada socio aporta su nave. Compáralo con la relación asimétrica de Artemis, donde Europa entrega módulos de servicio a cambio de plazas, y con la ILRS, organizada en torno a China."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "EE.UU. · Senado, 10 dic",
+              "title": "El candidato al Mando Espacial asegura que SpaceX no controla la red militar que construye para el Pentágono",
+              "text": "El teniente general de la Fuerza Espacial David Miller, nominado por Trump para dirigir el Mando Espacial de EE.UU., garantizó en su audiencia de confirmación en el Comité de Fuerzas Armadas del Senado que la empresa no decide cómo usan los militares la creciente flota de satélites de comunicaciones que fabrica para el Pentágono. Según SpaceNews, Miller explicó que la Space Data Network, de propiedad gubernamental, suma ya 240 satélites.",
+              "link": {
+                "url": "https://spacenews.com/space-command-nominee-assures-senators-u-s-controls-spacex-built-military-network",
+                "source": "SpaceNews"
+              }
+            },
+            {
+              "kicker": "NASA · Congreso, 8–9 dic",
+              "title": "La nueva ley de autorización de la NASA blinda Artemis «para que lidere EE.UU., no China»",
+              "text": "Las comisiones de Ciencia de la Cámara y de Comercio del Senado publicaron el texto final, de 277 páginas. Recomienda 26.000 millones de dólares para la NASA, frente a los 18.800 que pidió la Administración, aunque las leyes de autorización no asignan fondos. Ordena mantener presencia humana continua en órbita baja hasta septiembre de 2032, sin exigir que sea en la ISS, y pide a la NASA un plan para un retorno de muestras de Marte.",
+              "link": {
+                "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
+                "source": "SpacePolicyOnline"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "240",
+            "text": "Satélites de comunicaciones que suma ya la Space Data Network, la red militar estadounidense de propiedad gubernamental fabricada por SpaceX, según el candidato a dirigir el Mando Espacial de EE.UU."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "11 dic",
+                "what": "El Senado de EE.UU. vota la prórroga presupuestaria (vence a medianoche) · La Junta Electoral Central estudia los recursos de Vox"
+              },
+              {
+                "when": "12 dic",
+                "what": "Regreso de Puigdemont y recepción en el Parlament (12.00)"
+              },
+              {
+                "when": "14–15 dic",
+                "what": "Sánchez y Feijóo, en la Moncloa (14, 10.00) · Trump y Xi, en el G20 de Miami (14) · Consejo de Pesca de la UE (14) · Ministerial de la ESA en Roma (15)"
+              },
+              {
+                "when": "16–18 dic",
+                "what": "Coalición antimisiles balísticos en París y cena de los líderes de la UE con Modi (16) · Consejo Europeo, ya sin el presupuesto (17–18)"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Hoy tienes las tres caras de la autonomía estratégica en un mismo día: BepiColombo (ciencia propia en cooperación), la red militar de SpaceX que el Pentágono asegura controlar (conectividad, donde Europa depende de IRIS²) y el aplazamiento del presupuesto europeo, que decidirá cuánto dinero habrá para espacio a partir de 2028. Juntas muestran que la autonomía se juega en las capacidades, pero también en el calendario político de Bruselas."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "El aplazamiento del MFF a enero retrasa también la letra pequeña del futuro Fondo de Competitividad, donde irán las líneas de espacio y defensa. Para una empresa NewSpace es tiempo útil: preparar consorcios y casos de uso de doble uso —comunicaciones seguras, observación de la Tierra— para cuando se definan las convocatorias, y seguir de cerca qué prioridades lleve a Bruselas el nuevo Gobierno español."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: The Moscow Times (10 dic), Al Jazeera (10–11 dic; con AFP y Reuters), HuffPost (10 dic), Infobae (1 y 10 dic, con EFE), Diari de Tarragona (10–11 dic), ESA (10 dic), SpaceNews (10 dic) y SpacePolicyOnline (9 dic). Las cifras sobre el frente proceden del Kremlin, del MI6 y del ISW, y solo la última se basa en verificación independiente. El resultado de la votación del Senado de EE.UU. sobre la prórroga no se conocía al cierre. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 11.12.2026."
+}
