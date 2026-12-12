@@ -1,0 +1,430 @@
+{
+  "number": 39,
+  "week": 50,
+  "date": "2026-12-12",
+  "dateLabel": "Sábado, 12 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Trump anuncia tras hablar con Putin y Zelenski dos treguas navideñas en Ucrania —del 31 de diciembre al 2 de enero y del 6 al 8 de enero— y el mayor canje de prisioneros de la guerra, 3.404 personas. Llega tras uno de los días más sangrientos del año: un coche bomba en Kyiv y 25 muertos en ataques con drones contra autobuses en Zaporiyia.",
+      "Una cadena de explosiones arrasa una fábrica estatal de explosivos a las afueras de Belgrado: 11 muertos y más de 1.600 heridos, y el ministro de Defensa no descarta un sabotaje. En Washington, el Senado aprueba la prórroga presupuestaria y evita el cierre del Gobierno hasta el 19 de marzo.",
+      "Puigdemont vuelve a Catalunya después de nueve años y, en el Parlament, pide reactivar el independentismo. La Junta Electoral Central rechaza los recursos de Vox contra el voto exterior y Feijóo promete un Gobierno «europeísta y fiable»."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Rusia · Ucrania · EE.UU. · 11 dic",
+        "title": "Dos treguas navideñas y el mayor canje de prisioneros de la guerra, tras uno de sus días más sangrientos",
+        "dek": "Trump habló el viernes por separado con Putin y con Zelenski. Moscú propuso dos pausas de tres días por Año Nuevo y la Navidad ortodoxa; Kyiv pide añadir del 24 al 26 de diciembre. Ninguna de las treguas anteriores ha resistido sin acusaciones de violaciones.",
+        "body": [
+          "Tras una llamada de 45 minutos con Vladímir Putin, la séptima de este año, Donald Trump anunció en Truth Social dos altos el fuego: del 31 de diciembre al 2 de enero y del 6 al 8 de enero, «empezando cada uno a las 00.01». El asesor del Kremlin Yuri Ushakov confirmó el acuerdo y precisó que fue Putin quien lo propuso. Trump añadió que una tercera pausa, del 24 al 26 de diciembre, «está siendo considerada por ambas partes», aunque esas fechas no figuran en la lista rusa. Es la que más le importa a Kyiv: desde hace tres años Ucrania celebra la Navidad el 25 de diciembre, como Occidente. Zelenski, que habló después más de 50 minutos con Trump, Witkoff, Kushner y Rubio, respaldó el plan: «El presidente estadounidense propuso un alto el fuego y Ucrania lo apoya».",
+          "La llamada cerró también los detalles del intercambio de prisioneros pactado en noviembre en Abu Dabi: 3.404 personas, 1.702 por cada lado, según Trump, el mayor de la guerra, por encima del 1.000 por 1.000 de Estambul en mayo de 2025. Ushakov lo sitúa, de forma provisional, el 15 y 16 de diciembre. Moscú obtuvo además el compromiso de liberar a Mijaíl Akinchenko, corresponsal del Canal Uno ruso detenido este mes en EE.UU. El anuncio llegó al final de una jornada durísima: un coche bomba mató en Kyiv a cuatro personas que, según Al Jazeera, serían altos mandos militares, y al menos 25 personas murieron en dos ataques rusos con drones contra autobuses en Zaporiyia."
+        ],
+        "quote": {
+          "text": "Nos gustaría mucho evitar tener que volver a la guerra después de esta tregua. Momentos así son una buena oportunidad para detener la guerra y negociar una paz duradera.",
+          "author": "Volodímir Zelenski, presidente de Ucrania · Mensaje en X, 11 de diciembre"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Destructions_in_Zaporizhzhia_after_Russian_attack%2C_2023-12-29_%2801%29.jpg/1280px-Destructions_in_Zaporizhzhia_after_Russian_attack%2C_2023-12-29_%2801%29.jpg",
+          "alt": "Edificios dañados y escombros en una calle de Zaporiyia tras un ataque ruso con misiles y drones",
+          "credit": "Policía Nacional de Ucrania / Wikimedia Commons · CC BY 4.0",
+          "caption": "Destrozos en Zaporiyia tras un ataque ruso en diciembre de 2023. La ciudad volvió a ser el viernes escenario de uno de los ataques más mortíferos del año."
+        },
+        "link": {
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+          "source": "Al Jazeera"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "3.404",
+              "label": "prisioneros en el canje anunciado, 1.702 por cada parte: el mayor de la guerra"
+            },
+            {
+              "value": "2 + 1",
+              "label": "treguas pactadas (31 dic–2 ene y 6–8 ene) y una tercera en estudio (24–26 dic)"
+            },
+            {
+              "value": "7.ª",
+              "label": "llamada entre Trump y Putin este año, según el Kremlin"
+            },
+            {
+              "value": "≈ 2.300",
+              "label": "violaciones que Ucrania denunció en la tregua de Pascua de abril (Rusia, casi 2.000)"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Treguas de calendario, no de fondo",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Las pausas por fechas señaladas tienen mal historial. En 2023 Zelenski rechazó la tregua rusa de Navidad ortodoxa por considerarla una forma de ganar tiempo; las de Pascua de 2025 y de 2026 y la del Día de la Victoria acabaron con acusaciones cruzadas. Solo la pausa local de Oleshky, en octubre, sirvió para algo concreto: evacuar a unas 800 personas y meter ayuda. Y todo llega un día después de que Putin, en su rueda de prensa anual, condicionara cualquier acuerdo a tomar todo el Donbás."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Tres cosas: si el canje se hace de verdad el 15 y 16 de diciembre, si Moscú acepta añadir el 24–26 de diciembre y cuántas violaciones se registran en la primera tregua. Que la propuesta saliera del Kremlin y que Trump la hiciera suya refuerza su papel de mediador justo cuando la relación con Kyiv está en su peor momento. Los europeos, que discuten cómo financiar a Ucrania en 2027 con el préstamo de 45.000 millones aplazado a enero, no aparecen en el acuerdo."
+            }
+          ],
+          "key": "Para tu TFG, fíjate en quién verifica las treguas. Sin observadores sobre el terreno, el recuento de violaciones dependerá de imágenes de satélite y de datos de cada bando. Es otro ejemplo de que la capacidad de observación propia es poder diplomático, y de que Europa queda fuera de la mesa cuando no la aporta."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Serbia · Belgrado, 12 dic",
+              "title": "Una cadena de explosiones en una fábrica estatal de explosivos deja 11 muertos y más de 1.600 heridos",
+              "text": "La primera explosión se produjo hacia las 3.00 en la planta de Prva Iskra-Namenska Proizvodnja en Barič, a unos 20 km del centro de Belgrado, y la siguieron varias más. «Hasta ahora, 1.642 personas se han presentado con heridas, 11 están confirmadas como fallecidas», dijo un responsable del Ministerio del Interior; entre los muertos hay un bombero. El ministro de Defensa en funciones, Bratislav Gašić, no descarta un «sabotaje», y la Fiscalía de crimen organizado investiga con la policía y el ejército. Las autoridades evacuaron los barrios cercanos y piden no beber agua del grifo por riesgo de contaminación química.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Belgrade_-_Panorama_from_the_left_side_of_Sava.jpg/1280px-Belgrade_-_Panorama_from_the_left_side_of_Sava.jpg",
+                "alt": "Panorámica de Belgrado vista desde la orilla izquierda del río Sava, con la fortaleza y el casco antiguo",
+                "credit": "Mihajlo Anđelković / Wikimedia Commons · CC BY-SA 3.0",
+                "caption": "Belgrado desde el Sava. Barič, donde estaba la fábrica, queda a unos 20 km al suroeste del centro."
+              },
+              "link": {
+                "url": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
+                "source": "NBC News (con Reuters)"
+              }
+            },
+            {
+              "kicker": "Irán · Estrecho de Ormuz, 11 dic",
+              "title": "Irán vetará durante dos años el paso por Ormuz a cualquier barco que haga escala en un puerto israelí",
+              "text": "La Autoridad iraní del Estrecho anunció que, desde el 1 de enero de 2027, todo buque que atraque en «los puertos de la Palestina ocupada» tendrá prohibido el paso durante 24 meses. Hasta ahora el veto afectaba a barcos con vínculos israelíes de origen, destino, propiedad o fletamento; ahora alcanza a cualquier naviera de cualquier país. «El horizonte de 24 meses es el mensaje: Teherán se prepara para un enfrentamiento largo», resume Ali Vaez, del International Crisis Group. La guerra entre EE.UU. e Irán cumple diez meses con bloqueos cruzados en el estrecho; Reino Unido y los europeos condenan el cierre iraní pero no se han sumado al bloqueo estadounidense.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Washington, 11 dic",
+              "title": "El Senado evita el cierre del Gobierno: prórroga hasta el 19 de marzo, sin límites a la guerra con Irán",
+              "text": "La prórroga salió adelante por 82 votos contra 14, horas antes de la medianoche, y pasa a la firma de Trump. Mantiene casi todo el gasto federal en los niveles actuales durante tres meses, con dinero adicional para construcción naval y programas militares de ciberseguridad e inteligencia artificial. Quedan pendientes la ley de Defensa y la renovación de la Sección 702 de la ley de vigilancia exterior, que ha expirado. El 19 de marzo los demócratas ya controlarán las dos cámaras, desde el 3 de enero.",
+              "link": {
+                "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+                "source": "NPR"
+              }
+            },
+            {
+              "kicker": "Israel · Palestina, 11 dic",
+              "title": "Diez palestinos muertos en Gaza y Cisjordania en el primer día del Gobierno Eisenkot",
+              "text": "Nueve murieron en Gaza, sobre todo en ataques con drones contra tiendas de desplazados en Zeitún, Nuseirat y Mawasi, entre ellos una niña de seis años. En Cisjordania, Munir Rami Qadah, de 22 años, murió por disparos israelíes cerca de Ramala horas después de celebrar su compromiso. «Todo el mundo aquí cree que el Gobierno saliente de Netanyahu y el nuevo de Eisenkot son dos caras de la misma moneda», dijo el corresponsal de Al Jazeera en Deir el-Balah. Mustafa Barghouti contabiliza 19 ataques de colonos en las primeras 24 horas.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Bélgica · Bruselas, 12 dic",
+              "title": "De Wever vuelve a presentar su dimisión al rey tras otra ruptura sobre el presupuesto",
+              "text": "El primer ministro belga entregará otra vez la renuncia de su Gobierno a Felipe de Bélgica, que la rechazó el 2 de noviembre y le pidió seguir negociando. La coalición de cinco partidos debe encontrar 10.000 millones de euros de ahorro hasta 2029 con un déficit de más del 5 % del PIB, de los más altos de Europa. Los socialistas flamencos de Vooruit rechazan recortar sanidad y subir el IVA, y prefieren más impuestos a los ricos; los recortes han provocado varias huelgas generales.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/2025_Bart_De_Wever_%28cropped%29.jpg",
+                "alt": "Retrato de Bart De Wever, primer ministro de Bélgica, con traje oscuro",
+                "credit": "U.S. Department of Homeland Security · Dominio público",
+                "caption": "Bart De Wever, en el puerto de Amberes en septiembre de 2025."
+              },
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+                "source": "Al Jazeera (con AFP)"
+              }
+            },
+            {
+              "kicker": "RD Congo · Salud global, 11 dic",
+              "title": "El brote de ébola del Congo supera los 13.000 casos y avanza hacia el peor registro de la historia",
+              "text": "El Ministerio de Sanidad contabiliza 13.037 casos y 6.495 muertes en siete meses. El brote, de la cepa Bundibugyo, para la que no hay vacunas ni tratamientos aprobados, se declaró en mayo en Ituri y ya alcanza ocho de las 26 provincias. Cuatro de ellas llevan 42 días sin casos, pero Kivu Norte concentra más de la mitad de los nuevos. El director general de la OMS, Tedros Adhanom Ghebreyesus, avisa de que los combates hacen el brote «casi imposible» de contener; la epidemia de África Occidental de 2014-2016 mató a unas 11.000 personas.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+                "source": "Al Jazeera (con Reuters)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "3.330 días",
+        "statLabel": "han pasado desde el 30 de octubre de 2017, cuando Puigdemont llegó a Bruselas, hasta su vuelta de hoy al Parlament",
+        "title": "Puigdemont vuelve a Catalunya y pide desde el Parlament «volver a ponerse en marcha»",
+        "body": [
+          "El expresident aterrizó en El Prat a las 10.05 de este sábado procedente de Bélgica y hacia las 12.00 llegó al Parlament, donde le recibió Josep Rull entre una ovación, el canto de <em>Els Segadors</em> y gritos de «independencia». Saludó a cuatro expresidentes de la Generalitat —Jordi Pujol, Artur Mas, Quim Torra y Pere Aragonès— y a buena parte de su Govern de 2017, con un saludo más bien frío a Oriol Junqueras. No estaban Salvador Illa ni ningún miembro de su Govern, ni los diputados del PSC —salvo dos miembros de la Mesa—, PP, Vox y Aliança. Su vuelta es posible desde que el Supremo le aplicó la amnistía en noviembre y cerró la causa penal.",
+          "En un discurso de unos diez minutos, se disculpó con ironía «por el retraso: he tardado nueve años en venir», defendió la legitimidad del 1-O y de la proclamación de independencia, y admitió que los retos de Catalunya, entre el rearme global y la erosión de las democracias, «son más grandes ahora que hace nueve años». «El país necesita garantizar su futuro, la fórmula existe y sabemos que funciona; entre todos la tenemos que poner en marcha», dijo antes de cerrar con un «visca Catalunya lliure!». Rull habló de un «día histórico» y recordó que el retorno «no es sinónimo de renuncia». Puigdemont seguirá hacia Amer, su pueblo natal, y según Al Jazeera presentará el jueves su plan para relanzar el independentismo."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Retrat_oficial_del_President_Carles_Puigdemont_%28cropped%29.jpg/1280px-Retrat_oficial_del_President_Carles_Puigdemont_%28cropped%29.jpg",
+          "alt": "Retrato oficial de Carles Puigdemont como presidente de la Generalitat, con traje oscuro y corbata",
+          "credit": "Generalitat de Catalunya / Wikimedia Commons · Atribución",
+          "caption": "Carles Puigdemont en su retrato oficial como president de la Generalitat (2016)."
+        },
+        "link": {
+          "url": "https://www.publico.es/politica/partidos/puigdemont-recupera-tono-combativo-retorno-catalunya-tenemos-volver-poner-marcha.html",
+          "source": "Público"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Un regreso simbólico en un mapa que ya ha cambiado",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Puigdemont vuelve a un país distinto del que dejó. El independentismo está dividido en cuatro partidos con estrategias enfrentadas, gobierna el PSC con Illa y, en Madrid, el PP ganó el 29-N y podrá formar Gobierno con Vox sin necesitar a Junts. La amnistía que le permite volver fue el precio de la investidura de Sánchez en 2023, una moneda que ya no sirve. El politólogo Marc Sanjaume-Calvet, de la Pompeu Fabra, recuerda que el acto también es «un momento histórico para las instituciones catalanas», y algunos lo comparan con la vuelta de Tarradellas en 1977."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El plan que presente el jueves y si ERC y la CUP se suman o lo ven como una operación de Junts; la reunión con Illa en el Palau, prevista «en unos días»; y cómo reacciona el futuro Gobierno de PP y Vox, muy crecido en parte por su oposición al independentismo. Diez meses antes del décimo aniversario del 1-O, el tono es combativo, pero sin hoja de ruta concreta."
+            }
+          ],
+          "key": "En el Camp también se ha notado: el exalcalde de Tarragona Joan Miquel Nadal prefirió no ir a Barcelona y esperar a que Puigdemont visite la ciudad, y Rosa Maria Ibarra (PSC), miembro de la Mesa del Parlament, lo recibió hablando de «regreso a la normalidad». Si sigues la política catalana para tu zona, la clave de 2027 serán las municipales: el regreso puede reactivar a Junts en el territorio."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Elecciones · Junta Electoral Central, 11–12 dic",
+              "title": "La JEC rechaza los recursos de Vox contra el voto exterior: al «pucherazo» solo le queda el Supremo",
+              "text": "El viernes inadmitió una docena de recursos por llegar fuera de plazo y desestimó los de PP y Vox sobre Melilla, donde el PSOE se llevó los tres escaños; el sábado rechazó los presentados contra 35 juntas provinciales. Vox sostiene que hubo un «incremento desproporcionado» de voto socialista desde el extranjero. Solo cambió un escaño, en A Coruña, del BNG al PSOE. La proclamación definitiva de electos debe llegar como tarde el 16 de diciembre y las Cortes se constituyen el 23.",
+              "link": {
+                "url": "https://www.infobae.com/espana/2026/12/11/la-jec-rechaza-los-recursos-de-vox-impugnando-el-voto-exterior-de-las-elecciones-y-ya-solo-puede-acudir-a-los-tribunales/",
+                "source": "Infobae"
+              }
+            },
+            {
+              "kicker": "España · PP, 12 dic",
+              "title": "Feijóo promete a Forza Italia un Gobierno «de centroderecha, reformista, europeísta y fiable»",
+              "text": "En un vídeo emitido en el Consejo Nacional del partido de Berlusconi, socio de Meloni, el líder del PP dijo que «en las próximas semanas» España tendrá ese Gobierno y volverá a ser «un socio leal para el pueblo italiano». Es un guiño al Partido Popular Europeo antes de su reunión del lunes con Sánchez en la Moncloa para hablar del traspaso y de la posición española en Bruselas.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/espana/278075/feijoo-espana-tendra-gobierno-centroderecha-reformista-europeista-fiable.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · Hospital Sant Joan, 11 dic",
+              "title": "Reus estrena una unidad de ensayos clínicos que evitará viajar a Barcelona a 800.000 pacientes del sur de Catalunya",
+              "text": "La Unidad de Investigación Clínica del IRB Catalunya Sud ocupa 550 m², ha costado 4,3 millones —del Instituto de Salud Carlos III y de los fondos Next Generation— y podrá hacer ensayos de todas las fases, incluidos los de fase I, que prueban por primera vez fármacos en personas. Dará servicio desde las Terres de l’Ebre hasta el Baix Penedès y arrancará en 2027.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/278020/reus-estrena-pol-investigacio-clinica-elit-acosta-tractaments-innovadors-pacients.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · Emergencias, 11 dic",
+              "title": "Los trabajadores del 112 de Reus cierran más de tres años de huelga indefinida",
+              "text": "La plantilla de Serveo aprobó con el 58 % de los votos un acuerdo igual al de la sede de L’Hospitalet: dos subidas del 2,5 % en 2027 y 2028, el plus de nocturnidad de 5,07 a 9,55 euros y el de antigüedad de 33 a 47 euros por trienio. El comité admite que no está satisfecho, pero que la gente estaba «cansada».",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/278009/trabajadores-112-reus-ponen-tres-anos-huelga-alcanzar-acuerdo-serveo.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Ribera d’Ebre · Energía, 11 dic",
+              "title": "Ascó II completa su 30.ª recarga, pero sigue parada y con licencia solo hasta 2031",
+              "text": "La parada ha costado 28,4 millones, con más de 11.000 órdenes de trabajo, unos 1.000 trabajadores adicionales —más de la mitad del entorno— y la renovación de 60 de los 157 elementos del núcleo. La unidad no volverá aún a la red porque hay trabajos pendientes en un generador de vapor.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/economia/278023/asco-ii-completa-recarga-combustible-pendiente-futuro-licencia-2031.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "China · Tianwen-2 · Kamo’oalewa",
+        "title": "China se convierte en el tercer país que toma muestras de un asteroide: la «cuasiluna» de la Tierra",
+        "dek": "La sonda Tianwen-2 tocó el 5 de diciembre la superficie de Kamo’oalewa, un asteroide de unos 20 metros que acompaña a la Tierra en su órbita, y recogió su primera muestra. Prepara un segundo intento con una técnica nunca probada.",
+        "body": [
+          "La Administración Nacional del Espacio de China (CNSA) confirmó que la nave descendió el 5 de diciembre y tomó la muestra con la técnica de «tocar y salir», la misma que usaron la japonesa Hayabusa y la estadounidense OSIRIS-REx. China se une así a Japón y EE.UU. como únicos países que han muestreado un asteroide. Lanzada el 28 de mayo de 2025, Tianwen-2 llegó a Kamo’oalewa en julio de 2026 y desde entonces lo ha cartografiado para elegir el punto de muestreo. Sus imágenes indican que el asteroide mide unos 20 metros.",
+          "Kamo’oalewa (2016 HO3) es una cuasiluna: gira alrededor del Sol, pero su órbita traza bucles en torno a la Tierra. La sonda intentará ahora una segunda recogida con el método de «anclar y fijarse», que exige descender y sujetarse a la superficie de forma autónoma por el retraso de las comunicaciones. Después enviará una cápsula a la Tierra antes de que acabe 2027 y seguirá hacia el cometa del cinturón principal 311P/PANSTARRS, al que llegará a mediados de la década de 2030."
+        ],
+        "link": {
+          "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa",
+          "source": "The Planetary Society"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Tianwen-2, de la Tierra a un cometa",
+          "note": "Fechas confirmadas y previstas",
+          "items": [
+            {
+              "when": "28 may 2025",
+              "title": "Lanzamiento",
+              "text": "Primera misión china de retorno de muestras de un asteroide."
+            },
+            {
+              "when": "Jul 2026",
+              "title": "Llegada a Kamo’oalewa",
+              "text": "Meses de cartografía para elegir el punto de muestreo."
+            },
+            {
+              "when": "5 dic 2026",
+              "title": "Primera muestra",
+              "text": "Técnica de «tocar y salir». China, tercer país en muestrear un asteroide.",
+              "highlight": true
+            },
+            {
+              "when": "Pendiente",
+              "title": "Segundo muestreo",
+              "text": "Método inédito de «anclar y fijarse», sin fecha pública."
+            },
+            {
+              "when": "Fin 2027*",
+              "title": "Regreso de la cápsula",
+              "text": "Entrega de las muestras en la Tierra.",
+              "highlight": true
+            },
+            {
+              "when": "Mediados 2030s",
+              "title": "Cometa 311P/PANSTARRS",
+              "text": "Órbita y estudio a distancia de un cometa del cinturón principal."
+            }
+          ],
+          "footnote": "* The Planetary Society sitúa el retorno «antes de que acabe 2027»; EarthSky apunta a noviembre de 2027 en el desierto de Gobi. Fuentes: The Planetary Society, SpaceNews, EarthSky."
+        },
+        {
+          "type": "chart",
+          "title": "Lo que la ESA pedirá el martes en Roma: 260 millones reordenados",
+          "note": "Reasignación de fondos de exploración ya existentes que propondrá la ESA a sus ministros el 15 de diciembre, en millones de euros",
+          "bars": [
+            {
+              "label": "Estudios para una nave tripulada europea",
+              "value": 100,
+              "display": "100 M€",
+              "highlight": true
+            },
+            {
+              "label": "Aterrizador lunar robótico (colaboración público-privada)",
+              "value": 100,
+              "display": "100 M€"
+            },
+            {
+              "label": "Más módulos de servicio para Orion (NASA)",
+              "value": 60,
+              "display": "60 M€"
+            }
+          ],
+          "footnote": "Fuente: Orbital Wire, con declaraciones de Josef Aschbacher (9 dic) y Daniel Neuenschwander. Es una reasignación dentro del presupuesto de la ESA, no dinero nuevo; otras informaciones citan cifras iniciales distintas."
+        },
+        {
+          "type": "analysis",
+          "title": "Muestras chinas, dinero americano y una Europa que decide el martes",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Tianwen-2 confirma que China domina ya las operaciones de proximidad y el muestreo autónomo en cuerpos pequeños, la misma familia de capacidades que necesita para la exploración lunar robótica y para la ILRS que lidera con Rusia. Mientras, en EE.UU., Blue Origin acaba de cerrar su primera ronda externa de más de 10.000 millones de dólares, y la ESA llega a su ministerial del martes en Roma pidiendo apenas 100 millones para empezar a estudiar una nave tripulada propia."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La comparación de escalas es elocuente: un solo actor privado estadounidense capta cien veces lo que Europa reasigna para dar su primer paso hacia el acceso tripulado. La ESA puede alegar que la ciencia europea funciona —BepiColombo lo acaba de demostrar—, pero las capacidades estratégicas se financian por etapas y con dinero ya comprometido en otras partidas."
+            }
+          ],
+          "key": "Un buen marco para tu TFG: China avanza con misiones estatales muy encadenadas (Tianwen, Chang’e, ILRS); EE.UU., con capital privado masivo y contratos públicos; Europa, con reasignaciones prudentes que esperan a 2028. El resultado del martes en Roma dirá si la autonomía tripulada pasa del discurso al presupuesto."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "ESA · Roma, 15 dic",
+              "title": "Un 68 % de los europeos quiere astronautas lanzados desde Europa, según una encuesta del ESPI antes de la ministerial",
+              "text": "El European Space Policy Institute preguntó a 15.500 personas de los 23 Estados de la ESA y Canadá. Un 68 % ve importante lanzar astronautas propios y un 62 %, tener infraestructura independiente como una base lunar; pero solo un 38 % quiere más inversión espacial, otro 38 % mantenerla y un 14 % recortarla. Aschbacher cree que los ministros aprobarán la reasignación «salvo imprevistos»; la ESA quiere capacidad tripulada operativa en 2036, con un coste estimado de unos 10.000 millones en diez años.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/ESA_European_Astronaut_Centre.jpg/1280px-ESA_European_Astronaut_Centre.jpg",
+                "alt": "Edificio del Centro Europeo de Astronautas de la ESA en Colonia, Alemania",
+                "credit": "ESA / M. Trovatello · CC BY-SA 3.0 IGO",
+                "caption": "El Centro Europeo de Astronautas (EAC), en Colonia, base de los astronautas de la ESA."
+              },
+              "link": {
+                "url": "https://orbital-wire.com/space-policy-history/esa-member-states-canada-human-spaceflight-vote/",
+                "source": "Orbital Wire"
+              }
+            },
+            {
+              "kicker": "NewSpace · EE.UU., 7 dic",
+              "title": "Blue Origin abre su capital por primera vez: más de 10.000 millones de dólares con Amazon, Nvidia y OpenAI",
+              "text": "Coatue y Jeff Bezos codirigieron la ronda, la primera con inversores externos desde que Bezos fundó la empresa en 2000, con una valoración superior a 140.000 millones, según varios medios. El dinero irá a aumentar la cadencia de New Glenn —parado desde la explosión de su plataforma en mayo— y a sus constelaciones TeraWave, de conectividad con enlaces ópticos, y Project Sunrise, de centros de datos en órbita.",
+              "link": {
+                "url": "https://www.satellitetoday.com/finance/2026/12/07/blue-origin-raises-outside-capital-for-first-time-in-10b-raise/",
+                "source": "Via Satellite"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "≈ 20 m",
+            "text": "Lo que mide Kamo’oalewa según las imágenes de Tianwen-2: el asteroide más pequeño del que se han tomado muestras, más o menos la longitud de dos autobuses."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "14 dic",
+                "what": "Sánchez y Feijóo, en la Moncloa · Cumbre del G20 en Miami (14–15) y reunión Trump–Xi"
+              },
+              {
+                "when": "15–16 dic",
+                "what": "Ministerial de la ESA en Roma (15) · Canje de 3.404 prisioneros entre Rusia y Ucrania, fecha provisional · Proclamación de electos, como tarde el 16"
+              },
+              {
+                "when": "17–18 dic",
+                "what": "Puigdemont presenta su plan para el independentismo (17) · Consejo Europeo en Bruselas"
+              },
+              {
+                "when": "23 dic",
+                "what": "Constitución de las nuevas Cortes Generales"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Guarda la encuesta del ESPI: un 68 % apoya astronautas europeos, pero solo un 38 % quiere gastar más en espacio. Esa brecha entre apoyo simbólico y disposición a pagar es un argumento central para explicar por qué la autonomía estratégica europea avanza por etapas. Compárala con Tianwen-2, una misión que China ha financiado de principio a fin sin depender de la opinión pública."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Si los ministros aprueban el martes los 100 millones, la ESA repartirá contratos de arquitectura entre tres equipos industriales que compiten por la futura nave tripulada, y otros 100 millones irán a un aterrizador lunar público-privado. Para una empresa NewSpace es el momento de entrar como proveedor de subsistemas —soporte vital, recuperación, segmento terreno— en esos consorcios antes de que se cierren en 2027."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Al Jazeera (11–12 dic; con AFP y Reuters), NBC News (11–12 dic, con Reuters), NPR (11 dic), Público (12 dic), Infobae (11 dic), Diari de Tarragona (11–12 dic), The Planetary Society, SpaceNews (11 dic), EarthSky, Orbital Wire (dic 2026) y Via Satellite (7 dic). Las cifras de víctimas de Belgrado proceden del Ministerio del Interior serbio y podían cambiar al cierre; la identidad de los fallecidos en el coche bomba de Kyiv no estaba confirmada. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 12.12.2026."
+}
