@@ -1,0 +1,429 @@
+{
+  "number": 40,
+  "week": 50,
+  "date": "2026-12-13",
+  "dateLabel": "Domingo, 13 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "El G20 arranca mañana en el club de golf de Trump en Doral con Putin conectado por vídeo y Zelenski fuera de la lista de invitados. Según el <em>Financial Times</em>, Trump le pidió en una llamada tensa que viaje a Moscú a negociar; Putin, por su parte, anuncia hoy que el misil intercontinental Sarmat ya está en servicio de combate.",
+      "Bélgica se queda sin Gobierno: el rey acepta esta vez la dimisión de Bart De Wever tras el fracaso del presupuesto, y Serbia decreta tres días de luto con 13 muertos y más de 1.700 heridos por las explosiones de Barič. En Ormuz, la Guardia Revolucionaria asegura que cinco petroleros han chocado con minas desde la madrugada.",
+      "Sánchez y Feijóo se ven mañana en la Moncloa, 21 meses después de su último cara a cara, para empezar el traspaso. En el espacio, Kazajistán —el país de Baikonur— firma los Acuerdos Artemis tres días después de pactar con Roscosmos la exploración lunar."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "EE.UU. · Ucrania · Rusia · G20 Miami, 14–15 dic",
+        "title": "Un G20 con Putin en pantalla y sin Zelenski: Trump le pide que vaya a Moscú a cerrar el acuerdo",
+        "dek": "La cumbre de las grandes economías se celebra lunes y martes en el resort de Trump en Doral. Rusia participará por vídeo; Ucrania no ha sido invitada. Según el <em>Financial Times</em>, la llamada del viernes entre Trump y Zelenski fue mucho más tensa de lo que ambos contaron.",
+        "body": [
+          "Trump confirmó el sábado en el aeropuerto de Palm Beach que Vladímir Putin intervendrá en el G20 «por Zoom» y despachó la ausencia ucraniana con una frase: «Hay una diferencia: Rusia es miembro del G20, Zelenski no». Sobre la llamada del viernes, dijo que tuvo «muy buen tono» y que le insistió: «Tienes que cerrar el acuerdo, tienes que firmarlo y terminarlo. Tienes que acabar una guerra en la que mueren 25.000 personas al mes». El <em>Financial Times</em>, que adelantó la conversación, la describe como conflictiva: Trump habría acusado a Zelenski de obstaculizar la paz, habría puesto en duda el compromiso de Kyiv y le habría urgido a viajar a Moscú para negociar directamente con Putin. La Casa Blanca no lo ha comentado.",
+          "Zelenski, que aceptó las dos treguas navideñas pactadas con Moscú, se quejó en Sky News de que no le inviten: «El G20 es una oportunidad», y dejar fuera a Ucrania significa que no está en el centro de la agenda mundial. Según Reuters, varios líderes europeos llevarán Ucrania a la mesa de Doral, y un funcionario estadounidense admitió que se hablará de la guerra. El presidente del Consejo Europeo, António Costa, ha citado a Zelenski en Bruselas el jueves con Ursula von der Leyen. La agenda oficial de la presidencia estadounidense es otra: desregulación, inteligencia artificial, energía y la libertad de navegación en Ormuz. Trump cenará el martes con Xi Jinping para prorrogar la tregua comercial que vence el 10 de enero."
+        ],
+        "quote": {
+          "text": "Si no invitan a Ucrania, Ucrania no está en el centro de su agenda, de la agenda mundial.",
+          "author": "Volodímir Zelenski, presidente de Ucrania · Entrevista en Sky News, 12 de diciembre"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/P20260503DT-0457_President_Donald_J._Trump_at_the_Doral_Championship_in_Miami%2C_Florida.jpg/1280px-P20260503DT-0457_President_Donald_J._Trump_at_the_Doral_Championship_in_Miami%2C_Florida.jpg",
+          "alt": "Donald Trump en el campo de golf de Trump National Doral, en Miami, durante un torneo en mayo de 2026",
+          "credit": "The White House / Daniel Torok · Dominio público",
+          "caption": "Trump en Doral en mayo de 2026. Su club de golf en Miami acoge el lunes y el martes la primera cumbre del G20 celebrada en Florida."
+        },
+        "link": {
+          "url": "https://www.jpost.com/international/article-917950",
+          "source": "The Jerusalem Post (con Reuters)"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "≈ 85 %",
+              "label": "del PIB mundial y más del 75 % del comercio que representan los miembros del G20"
+            },
+            {
+              "value": "25.000",
+              "label": "muertos al mes en la guerra de Ucrania, según la cifra que repitió Trump el sábado"
+            },
+            {
+              "value": "10 ene",
+              "label": "vence la tregua comercial entre EE.UU. y China que Trump quiere prorrogar con Xi"
+            },
+            {
+              "value": "0",
+              "label": "representantes ucranianos previstos en Doral, según una fuente citada por Reuters"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "La mesa donde se decide sin el afectado",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El G20 nació en 2008 para coordinar la economía mundial, no para negociar guerras, y Rusia nunca fue expulsada. Trump aprovecha esa ambigüedad: da a Putin un sitio en la foto multilateral justo cuando el Kremlin presume de haber propuesto las treguas y Kyiv vive su peor momento con Washington, con Rubio llamando «desagradecido» a Zelenski. Un análisis del Chicago Council on Global Affairs prevé que la presidencia estadounidense cierre la cumbre con una declaración del presidente, que no requiere consenso, en lugar de la habitual declaración de líderes."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si los europeos logran que Ucrania aparezca en algún texto final; qué dice Putin en su intervención por vídeo, el mismo día que Moscú vuelve a agitar su arsenal estratégico; y si la cena con Xi trae una prórroga comercial que haga de Doral un éxito para Trump al margen de la guerra. Después, la cita del jueves en Bruselas y el Consejo Europeo de jueves y viernes dirán si la UE tiene respuesta propia o sigue a remolque."
+            }
+          ],
+          "key": "Para tu TFG, el G20 de Doral es un buen ejemplo de diplomacia de foro: quien preside decide quién se sienta y qué se discute. Es la misma lógica que verás en el espacio, donde EE.UU. ordena el club de los Acuerdos Artemis y China y Rusia el de la ILRS, y Europa participa en ambos debates sin presidir ninguno."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Bélgica · Bruselas, 12 dic",
+              "title": "El rey acepta la dimisión de De Wever: Bélgica queda con un Gobierno en funciones por el presupuesto",
+              "text": "Era el segundo intento en poco más de un mes. El 2 de noviembre Felipe de Bélgica rechazó la renuncia y pidió seguir negociando; esta vez la aceptó y encargó al Ejecutivo «despachar los asuntos corrientes». La coalición de cinco partidos no ha logrado pactar cómo ahorrar 10.000 millones de euros hasta 2029 —De Wever dijo al Parlamento que la cifra ya ha subido a 13.000 por los tipos de interés y la inflación— con un déficit superior al 5 % del PIB. Los socialistas flamencos de Vooruit rechazan recortar sanidad y subir el IVA y piden más impuestos a las grandes fortunas. No está claro si habrá elecciones; un funcionario belga dijo a Reuters que la crisis no afectará a la negociación del próximo presupuesto plurianual de la UE.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+                "source": "Al Jazeera (con Reuters)"
+              }
+            },
+            {
+              "kicker": "Serbia · Barič, 13 dic",
+              "title": "Serbia decreta tres días de luto: 13 muertos y más de 1.700 heridos en la fábrica de explosivos",
+              "text": "Los equipos de rescate hallaron el domingo dos cuerpos más en casas cercanas a la planta de Prva Iskra-Namenska Proizvodnja, que fabricaba TNT, y el balance de heridos sube a 1.772. «Barič ya no existe», dice un vecino que vivía a 500 metros. El presidente interino, Aleksandar Čupić, reunió el Consejo de Seguridad Nacional y pidió evitar especulaciones, mientras el ministro de Defensa en funciones mantiene abierta la hipótesis del sabotaje. El contexto pesa: el lunes, la fiscalía de Subotica acusó a siete personas de intentar introducir explosivos y drones desde Rusia en la UE.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+                "source": "Al Jazeera (con Reuters)"
+              }
+            },
+            {
+              "kicker": "Rusia · Fuerzas estratégicas, 13 dic",
+              "title": "Putin asegura que el misil intercontinental Sarmat ya está en servicio de combate",
+              "text": "En una entrevista con la televisión estatal VGTRK, preguntado por si Rusia está preparada para repeler un ataque ante las «declaraciones de responsables occidentales», Putin dijo que «hace un par de meses» las fuerzas armadas y la industria cumplieron la misión de poner en servicio el Sarmat, el nuevo misil pesado en silo llamado a ser la base de su fuerza nuclear terrestre. Conviene leerlo con cautela: el programa ha sufrido retrasos y fallos en pruebas, y según el portal ASTRA las autoridades rusas han anunciado su entrada en servicio al menos diez veces desde 2021. Llega cuando circula una supuesta transcripción de una charla entre Macron y el primer ministro británico sobre bloquear Kaliningrado, que Londres y París niegan.",
+              "link": {
+                "url": "https://www.anews.com.tr/world/2026/12/13/putin-says-russia-has-placed-new-sarmat-missile-system-on-combat-duty",
+                "source": "A News"
+              }
+            },
+            {
+              "kicker": "Irán · Estrecho de Ormuz, 13 dic",
+              "title": "La Guardia Revolucionaria dice que cinco petroleros han chocado con minas desde la madrugada",
+              "text": "En dos comunicados, la marina de los Guardianes afirma que los buques se incendiaron tras tocar minas al este del estrecho, al norte de la isla de Ghannam —frente a la península omaní de Musandam— y cerca de Qeshm, cuando usaban rutas que Irán considera «no autorizadas», pese a ir algunos escoltados por aviones estadounidenses. También dice que EE.UU. perdió otro dron MQ-9. Reuters no ha podido verificarlo, y desde finales de noviembre Teherán ha reivindicado varios impactos sin identificar un solo barco; el Mando Central estadounidense sostiene que las rutas principales siguen libres de minas. Ormuz será uno de los temas del G20.",
+              "link": {
+                "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298",
+                "source": "Arab News (con Reuters)"
+              }
+            },
+            {
+              "kicker": "UE · Ucrania, 12 dic",
+              "title": "Costa respalda las treguas navideñas y cita a Zelenski en Bruselas el jueves",
+              "text": "El presidente del Consejo Europeo habló por teléfono con Zelenski antes del G20 y celebró la posible tregua de Navidad y Año Nuevo: «Es una oportunidad para dar una oportunidad a la diplomacia. Debemos aprovecharla y trabajar hacia un alto el fuego permanente». Le invitó a una reunión de trabajo con Von der Leyen el jueves 17 para «hacer balance» y «trazar el camino» para el nuevo año, en vísperas de un Consejo Europeo que ya aplazó a enero el préstamo de 45.000 millones para Ucrania.",
+              "link": {
+                "url": "https://www.ukrinform.net/rubric-polytics/4194550-costa-welcomes-possible-new-year-ceasefire-between-ukraine-and-russia.html",
+                "source": "Ukrinform"
+              }
+            },
+            {
+              "kicker": "Yemen · Arabia Saudí, 13 dic",
+              "title": "Riad derriba un dron hutí mientras la batalla por Taiz entra en su cuarto día",
+              "text": "El portavoz de la coalición saudí, Turki al-Maliki, informó el domingo de que sus fuerzas interceptaron y destruyeron un dron lanzado por los hutíes hacia la región de Riad. En Taiz, el ejército yemení reivindica 68 ataques aéreos contra posiciones hutíes; la televisión hutí Al Masirah denuncia nueve muertos en dos bombardeos, siete de ellos —cuatro niños— en una casa de Saada. Cientos de camiones están retenidos en un nuevo control hutí al sur de Taiz, donde se exigen tasas extra. La escalada ya obligó al príncipe heredero saudí a cancelar su viaje al G20.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Colombia · Norte de Santander, 13 dic",
+              "title": "Seis soldados muertos en un ataque con drones cerca de la frontera con Venezuela",
+              "text": "El ataque, en el municipio de Ábrego, dejó además cuatro heridos; el ejército no ha atribuido la autoría. Es el último de una ola: según cifras oficiales recogidas por AFP, los ataques de grupos armados se han duplicado hasta casi dos al día desde que Abelardo de la Espriella llegó a la presidencia, y los ataques con drones han crecido un 140 %. Hay cuatro detenidos por el ataque con dron contra el helicóptero del presidente en Pasto, que mató a dos civiles y que las autoridades atribuyen a la disidencia Jacobo Arenas. «A los responsables les advierto: los perseguiremos hasta el último rincón del país», escribió De la Espriella en X.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border",
+                "source": "Al Jazeera"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "21 meses",
+        "statLabel": "desde el último cara a cara de Sánchez y Feijóo en la Moncloa, el 13 de marzo de 2025",
+        "title": "Sánchez y Feijóo abren mañana el traspaso de poderes con la desconfianza «extrema»",
+        "body": [
+          "El presidente en funciones y el ganador del 29-N se reunirán este lunes a las 10.00 en la Moncloa, en formato «café» y con fotógrafos. Será su tercer encuentro de la legislatura: el primero fue en diciembre de 2023 y el segundo, en marzo de 2025, sobre la guerra de Ucrania y el gasto en defensa; un tercero, previsto para enero de 2026, se canceló por el accidente ferroviario de Adamuz. Feijóo pedirá a Sánchez que nombre un equipo negociador y abra un «canal de trabajo leal» para intercambiar documentación, por las «urgencias nacionales e internacionales», sobre todo en Bruselas.",
+          "El ambiente es malo. El PP envió un documento de diez páginas con 93 peticiones —no comprometer gasto, no hacer nombramientos ni conceder indultos como el del ex fiscal general Álvaro García Ortiz, información del CNI— y culpa a la Moncloa de filtrarlo; el Gobierno respondió que no atenderá peticiones «ilegales o insidiosas». La carta de Sánchez a Costa para aplazar el presupuesto europeo 2028-2034, de la que Génova se enteró por la prensa, y el choque sobre las sanciones a Delcy Rodríguez han tensado más la relación. El PP negocia en paralelo con Vox y quiere cerrar el acuerdo antes del 23 de diciembre, cuando se constituyen las Cortes."
+        ],
+        "link": {
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/sanchez-y-feijoo-se-reunen-este-lunes-en-moncloa-para-tratar-el-traspaso-de-poderes-en-un-clima-de-desconfianza-mutua/",
+          "source": "Infobae (con Europa Press)"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Un traspaso que empieza por Bruselas",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "España no tiene tradición de traspasos formales: los gobiernos salientes entregaban carteras sin protocolo escrito. Esta vez el calendario europeo lo complica todo. El Consejo Europeo del 17 y 18 de diciembre, el voto sobre Venezuela, la negociación de la pesca y el presupuesto plurianual caen en manos de un Gobierno en funciones que no quiere atarse y de un Gobierno entrante que aún no puede decidir."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si de la reunión sale un equipo de traspaso con nombres y fechas; quién representa a España en Bruselas el jueves y con qué mandato; y el ritmo del pacto PP–Vox, que marcará si Feijóo llega investido a enero o si la interinidad se alarga. La proclamación definitiva de electos, como tarde el miércoles 16, cerrará el capítulo de los recursos de Vox."
+            }
+          ],
+          "key": "Para ti, la clave está en la política exterior en funciones: España llega a varias citas europeas con dos gobiernos y ninguno con mandato pleno. Es un caso práctico para entender cómo la política interna limita la capacidad de un Estado miembro en el Consejo, algo que también pesa en las decisiones espaciales de la ESA."
+        },
+        {
+          "type": "chart",
+          "title": "Días de pesca de arrastre en el Mediterráneo: lo que pide Bruselas para 2027",
+          "note": "Jornadas de actividad anuales autorizadas para la flota española",
+          "bars": [
+            {
+              "label": "Autorizadas en 2026 (lo que defiende España)",
+              "value": 143,
+              "display": "143 días"
+            },
+            {
+              "label": "Propuesta de la Comisión para 2027",
+              "value": 97,
+              "display": "97 días (−32 %)",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuente: Diari de Tarragona (13 dic), con datos del Ministerio de Agricultura, Pesca y Alimentación y la propuesta de la Comisión Europea. El Consejo de Agricultura y Pesca negocia desde el lunes 14."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Tarragona · Pesca, 13 dic",
+              "title": "España pelea en Bruselas para que la flota del Mediterráneo no pierda un tercio de sus días de pesca",
+              "text": "El ministro Luis Planas defenderá desde el lunes mantener las 143 jornadas de 2027 frente a las 97 que propone la Comisión, y califica la propuesta de «decepcionante e inasumible». Bruselas se apoya en un informe científico (STECF) según el cual 13 de las 14 poblaciones analizadas sufren sobrepesca, con especial alarma por la merluza y la cigala. El conseller Òscar Ordeig verá al comisario Costas Kadis y no descarta ir a los tribunales. La Confraria de Pescadors de Tarragona tiene hoy 20 barcas de arrastre.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tarragona_El_Serrallo_%2846245627834%29.jpg/1280px-Tarragona_El_Serrallo_%2846245627834%29.jpg",
+                "alt": "Barcas de pesca amarradas en el puerto pesquero del Serrallo, en Tarragona",
+                "credit": "Jorge Franganillo / Wikimedia Commons · CC BY 2.0",
+                "caption": "El Serrallo, barrio marinero de Tarragona y sede de su cofradía de pescadores."
+              },
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278123/espana-planta-cara-bruselas-evitar-nuevo-recorte-dias-pesca-mediterraneo.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "España · UE · Venezuela, 11 dic",
+              "title": "El Gobierno en funciones pide a la UE aplazar el voto sobre las sanciones a Delcy Rodríguez",
+              "text": "El Consejo de Asuntos Exteriores debía votar el lunes el levantamiento de las sanciones a la presidenta interina venezolana, que requiere unanimidad. El PP exigió votar en contra mientras haya más de 300 presos políticos; la Moncloa, que no quería romper el consenso de los Veintisiete, ofreció votar a favor y que el próximo Gobierno pidiera renovarlas, o aplazar. Eligió lo segundo, con un riesgo: si no hay acuerdo antes del 10 de enero, podrían decaer las sanciones a 68 dirigentes venezolanos.",
+              "link": {
+                "url": "https://www.democrata.es/politica/el-gobierno-en-funciones-pide-a-la-ue-aplazar-la-votacion-sobre-las-sanciones-a-delcy-rodriguez/",
+                "source": "Demócrata (con agencias)"
+              }
+            },
+            {
+              "kicker": "Catalunya · Vivienda, 13 dic",
+              "title": "Ninguna multa firme por alquileres ilegales en casi dos años: el Sindicat de Llogateres carga contra el Govern",
+              "text": "Según RAC1, desde que arrancó el régimen sancionador en enero de 2025 no se ha impuesto ninguna multa firme por superar el tope del alquiler. Territori precisa que hay seis expedientes con propuesta de sanción por 1,3 millones de euros y otros 77 pendientes, y lo atribuye al rigor jurídico que exigen multas tan altas. El portavoz Enric Aragonès habla de «mensaje de impunidad» y acusa al PSC de no hacer nada cuando «PP y Vox amenazan con tumbar el límite del alquiler».",
+              "link": {
+                "url": "https://www.diaridetarragona.com/catalunya/278146/sindicat-llogateres-estalla-govern-multar-alquileres-ilegales.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Tarragona · Pleno, 17 dic",
+              "title": "Viñuales reactiva el Parador del Banco de España y lo llevará a votación el jueves",
+              "text": "El alcalde (PSC) propone ceder al Estado el edificio del número 101 de la Rambla Nova, vacío desde hace 20 años, para un «uso hotelero de titularidad pública», con una inversión estatal de más de 20 millones. Lo había aparcado en octubre por la campaña del 29-N; ERC replica que si no tenía apoyos entonces «tampoco debería tenerlos ahora», y Junts y los no adscritos dudan.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278051/vinuales-reactiva-plan-parador-forzara-votacion-pleno-jueves.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Catalunya · Barcelona, 12 dic",
+              "title": "La familia de Pasqual Maragall informa de que el expresident está en estado grave",
+              "text": "El alcalde de los Juegos de 1992 y president de la Generalitat entre 2003 y 2006, de 85 años y con alzhéimer diagnosticado en 2007, está «en casa», «tranquilo» y «acompañado», según el comunicado familiar, que pide respeto a su intimidad. Salvador Illa dice estar «muy pendiente» de su evolución.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/catalunya/278088/expresidente-generalitat-pasqual-maragall-grave.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "Kazajistán · Acuerdos Artemis · ILRS",
+        "title": "El país de Baikonur firma los Acuerdos Artemis tres días después de pactar la Luna con Roscosmos",
+        "dek": "Kazajistán se suma a las normas lunares impulsadas por EE.UU. durante la visita de Tokáyev por el G20. El 10 de diciembre había firmado con Rusia un memorando de exploración lunar, y desde 2024 coopera con la estación lunar chino-rusa ILRS.",
+        "body": [
+          "Según el Ministerio kazajo de Inteligencia Artificial y Desarrollo Digital, firmó el viceprimer ministro Zhaslan Madíyev en el marco de la visita del presidente Kasim-Yomart Tokáyev a EE.UU. El ministerio presenta la adhesión como una puerta a proyectos científicos con la NASA —menciona la posibilidad de instalar un telescopio en la superficie lunar— y subraya que los Acuerdos «no son un tratado jurídicamente vinculante» y «no limitan la cooperación de Kazajistán con otros países». «Contamos con trabajar con la NASA y otros firmantes para convertir este paso en proyectos prácticos», dijo Madíyev. Con él, los firmantes superan los 75.",
+          "La otra mitad de la historia ocurrió el 10 de diciembre en Astaná: el mismo Madíyev y el director de Roscosmos, Dmitri Bakánov, firmaron un memorando de cooperación en exploración lunar y del espacio profundo, con investigación conjunta, tecnología y formación de especialistas. Kazajistán ya firmó en julio de 2024, durante la visita de Xi Jinping, un memorando para cooperar en la ILRS. Y alberga Baikonur, arrendado a Rusia hasta 2050 y punto de partida de las Soyuz hacia la Estación Espacial Internacional. Pocos países encarnan mejor la estrategia de no elegir bando en la Luna."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Soyuz_TMA-09M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%284%29.jpg/1280px-Soyuz_TMA-09M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%284%29.jpg",
+          "alt": "Cohete Soyuz con la nave TMA-09M en la plataforma de lanzamiento del cosmódromo de Baikonur, rodeado por las torres de servicio",
+          "credit": "NASA / Bill Ingalls · Dominio público",
+          "caption": "Una Soyuz en la plataforma de Baikonur (Kazajistán) en mayo de 2013. El cosmódromo sigue siendo la puerta rusa a la Estación Espacial Internacional."
+        },
+        "link": {
+          "url": "https://spacenews.com/kazakhstan-signs-the-artemis-accords/",
+          "source": "SpaceNews"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Kazajistán, con un pie en cada club lunar",
+          "note": "Acuerdos espaciales recientes de Astaná",
+          "items": [
+            {
+              "when": "Jul 2024",
+              "title": "Memorando con China",
+              "text": "Firmado durante la visita de Estado de Xi Jinping: cooperación en la ILRS chino-rusa."
+            },
+            {
+              "when": "Oct 2026",
+              "title": "Estudia Artemis",
+              "text": "Se conoce que el Gobierno evalúa adherirse a los Acuerdos impulsados por EE.UU."
+            },
+            {
+              "when": "10 dic 2026",
+              "title": "Memorando con Roscosmos",
+              "text": "Exploración lunar y del espacio profundo, firmado en Astaná por Madíyev y Bakánov.",
+              "highlight": true
+            },
+            {
+              "when": "Dic 2026",
+              "title": "Firma de los Acuerdos Artemis",
+              "text": "Durante la visita de Tokáyev a EE.UU. por el G20; anunciada el 13 de diciembre.",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuentes: SpaceNews (13 dic), Informburo, con el comunicado del Ministerio de IA y Desarrollo Digital de Kazajistán (13 dic), y AnewZ (12 dic). La fecha exacta de la ceremonia de firma no se ha publicado."
+        },
+        {
+          "type": "analysis",
+          "title": "La Luna no obliga a elegir… todavía",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Los Acuerdos Artemis son una declaración política, no un tratado, y eso es lo que permite a países como Kazajistán sumarse sin renunciar a la ILRS. Para Washington, cada firma refuerza la idea de que sus principios —zonas de seguridad, uso de recursos, interoperabilidad— son ya norma consuetudinaria en formación. Para Moscú y Pekín, que Astaná firme con Roscosmos el mismo mes resta valor simbólico a la adhesión."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La competencia se desplaza del texto a los proyectos: quien ofrezca asientos, instrumentos o lanzamientos concretos fijará la lealtad real. Italia ya lo ha entendido pagando un hábitat lunar a cambio de dos plazas en Artemis. Mientras, la ESA decide el martes en Roma si empieza a preparar su propio acceso tripulado, la otra vía para no depender de ningún club."
+            }
+          ],
+          "key": "Este caso es oro para tu TFG: demuestra que la «fase normativa» de los recursos lunares se juega con instrumentos no vinculantes y adhesiones compatibles entre sí. Compara la cláusula kazaja —«no limita la cooperación con otros países»— con la postura de los Estados europeos que firmaron Artemis y siguen negociando en COPUOS."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "5 de 5",
+              "label": "lanzamientos orbitales con éxito en la semana del 6 al 13 de diciembre (SpaceX 2, China 2, Rusia 1)"
+            },
+            {
+              "value": "11.171",
+              "label": "satélites Starlink en órbita, 11.156 operativos (recuento de Jonathan McDowell, 8 dic)"
+            },
+            {
+              "value": "17.030",
+              "label": "satélites activos en el catálogo público, frente a 15.005 objetos de basura rastreados"
+            }
+          ]
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Italia · Lanzadores, 10 dic",
+              "title": "Leonardo subirá hasta el 29,9 % de Avio mientras Meloni examina la oferta de ICEYE",
+              "text": "El grupo de defensa italiano elevará su participación en el fabricante del Vega desde el 18 %, al que considera un «activo industrial esencial» en propulsión de misiles y acceso al espacio, aunque apoya el interés de la finlandesa ICEYE, que ofrece 2.050 millones de euros por Avio. Meloni confirmó que la revisión con los poderes especiales del Gobierno sigue abierta: «Apoyo la integración vertical y la creación de campeones europeos, pero no malvender empresas estratégicas italianas».",
+              "link": {
+                "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+                "source": "European Spaceflight"
+              }
+            },
+            {
+              "kicker": "Camp de Tarragona · Cielo, 13–14 dic",
+              "title": "Esta noche, máximo de las Gemínidas: hasta 148 meteoros por hora en condiciones ideales",
+              "text": "La lluvia de estrellas más intensa del año alcanza su pico la noche del domingo al lunes, y el lunes también se verán muchas. El Parc Astronòmic de les Muntanyes de Prades aconseja alejarse de la luz urbana, empezar hacia las 22.00, mirar sin prismáticos y dejar el móvil 20 o 30 minutos para que la vista se adapte. Los 148 meteoros por hora son una tasa teórica: nubes y contaminación lumínica la reducirán mucho.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278128/seis-consejos-observar-lluvia-meteoros-geminidas-semana-tarragona.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "2050",
+            "text": "Año hasta el que Rusia tiene arrendado Baikonur a Kazajistán. El país que acaba de firmar los Acuerdos Artemis aloja la principal base de lanzamiento de Rusia."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "14 dic",
+                "what": "Sánchez y Feijóo en la Moncloa (10.00) · G20 en Doral (14–15) · Consejo de Agricultura y Pesca de la UE"
+              },
+              {
+                "when": "15–16 dic",
+                "what": "Ministerial de la ESA en Roma y cena Trump–Xi (15) · Canje de prisioneros Rusia–Ucrania, fecha provisional · Proclamación de electos, como tarde el 16"
+              },
+              {
+                "when": "17–18 dic",
+                "what": "Zelenski en Bruselas y Consejo Europeo · Pleno del Parador en Tarragona y conferencia de Puigdemont (17) · Lanzamiento del Ariane 6 con Metop-SG B1 (18)"
+              },
+              {
+                "when": "23 dic",
+                "what": "Constitución de las nuevas Cortes Generales"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Abre una tabla de «adhesiones duales»: países que han firmado Artemis y a la vez cooperan con la ILRS o con Roscosmos. Kazajistán es el caso más claro, pero no el único. Te servirá para argumentar que los Acuerdos funcionan más como club de interoperabilidad que como bloque, y que la verdadera alineación se mide en contratos, asientos y lanzadores. Ahí Europa, sin acceso propio, tiene menos margen."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Cada nuevo firmante de Artemis con poca industria propia —Kazajistán habla ya de instrumentos y de un telescopio lunar— es un cliente potencial de cargas útiles, formación y servicios de segmento terreno. Para una empresa europea de NewSpace, entrar como socio tecnológico neutral en países que no quieren depender solo de EE.UU. ni de Rusia es un nicho comercial real."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: The Jerusalem Post (12 dic, con Reuters y el <em>Financial Times</em>), CBS Miami (8 dic), Al Jazeera (12–13 dic, con Reuters), A News (13 dic), Arab News (13 dic, con Reuters), Ukrinform (12 dic), Anadolu (13 dic), Infobae (13 dic, con Europa Press), Diari de Tarragona (12–13 dic), Demócrata y RTVC (11 dic), SpaceNews (13 dic), Informburo (13 dic), AnewZ (12 dic), European Spaceflight (dic 2026) y KeepTrack (13 dic). Los impactos de minas en Ormuz son afirmaciones iraníes sin verificación independiente; el balance de Barič podía cambiar al cierre. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 13.12.2026."
+}

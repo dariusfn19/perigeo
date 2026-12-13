@@ -272,6 +272,13 @@
       "week": 50,
       "date": "2026-12-12",
       "dateLabel": "Sábado, 12 dic 2026"
+    },
+    {
+      "number": 40,
+      "file": "40.json",
+      "week": 50,
+      "date": "2026-12-13",
+      "dateLabel": "Domingo, 13 dic 2026"
     }
   ]
 }
