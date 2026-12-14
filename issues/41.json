@@ -1,0 +1,423 @@
+{
+  "number": 41,
+  "week": 51,
+  "date": "2026-12-14",
+  "dateLabel": "Lunes, 14 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Arranca hoy en Doral el G20 de Trump con Lavrov en la sala, Putin en pantalla y Ucrania fuera; los europeos avisan de que escuchar al Kremlin «no significa que todo siga igual». De madrugada, Irán atacó con drones la base kuwaití de Ali Al Salem, usada por EE.UU., y volvió a reivindicar petroleros alcanzados por minas en Ormuz.",
+      "Muere Pasqual Maragall a los 85 años: el alcalde de los Juegos de 1992 y primer president socialista de la Generalitat. Catalunya guarda cuatro días de luto, y hoy a las 10.00 Sánchez y Feijóo abren en la Moncloa el traspaso de poderes.",
+      "Mañana, en Roma, los ministros de la ESA votan si desvían 260 millones de euros hacia el primer paso de un transporte tripulado europeo. Al otro lado del Atlántico, la NASA encarga a Northrop Grumman una etapa extra para acercar Orión a la Luna."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "G20 · Doral (Florida), 14–15 dic · Ucrania · Rusia",
+        "title": "Empieza el G20 de Doral: Lavrov en la mesa, Putin por vídeo y los europeos dispuestos a no salir de la sala",
+        "dek": "Trump abre hoy la cumbre de las veinte grandes economías en su resort de golf. El Kremlin confirmó que Putin intervendrá a distancia; Zelenski, que se ofreció a verle en Florida, no ha sido invitado. Moscú ya ha enviado a Kiril Dmítriev a negociar negocios con el equipo de Trump.",
+        "body": [
+          "La agenda oficial es económica —crecimiento, desregulación, energía— y la Casa Blanca rebaja expectativas: «No esperamos ningún anuncio de este acontecimiento», dijo su portavoz adjunta, Anna Kelly. Pero la guerra se ha colado en el orden del día. Trump admitió el domingo que Ucrania generará «más debate» que Irán y pidió a los líderes ser «respetuosos» durante la intervención de Putin, que no pisa una cumbre del G20 desde 2019. Su ministro de Exteriores, Serguéi Lavrov, sí estará en Doral, después de que en la reunión de cancilleres de octubre en Atlanta los occidentales se negaran a posar con él y se suprimiera la foto de familia.",
+          "Dos altos funcionarios europeos dijeron a <em>Radio Free Europe</em> que la participación virtual de Putin no es una normalización: «Mientras los misiles rusos golpeen la red eléctrica ucraniana, Rusia sigue siendo un Estado agresor». El primer ministro británico, Andy Burnham, que asumirá la presidencia del G20 el año próximo en Mánchester, anunció que se quedará en la sala y descartó invitar a Putin. Mientras, el jefe del fondo soberano ruso, Kiril Dmítriev, propuso el domingo un fondo conjunto ruso-estadounidense para la reconstrucción de las zonas afectadas por la guerra y tiene previsto reunirse con Steve Witkoff y Jared Kushner en Miami. El martes, Trump cenará con Xi Jinping y presidirá una firma con Armenia, Azerbaiyán, Kazajistán y Uzbekistán."
+        ],
+        "quote": {
+          "text": "Me quedaré en la sala y denunciaré sin ambigüedades la invasión ilegal de Ucrania por parte de Rusia.",
+          "author": "Andy Burnham, primer ministro del Reino Unido · Declaraciones recogidas por RFE/RL, 13 de diciembre"
+        },
+        "link": {
+          "url": "https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html",
+          "source": "Radio Free Europe/Radio Liberty"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Ucrania, sin crédito propio: el agujero que deben tapar los donantes",
+          "note": "Necesidades de financiación exterior sin cubrir, en miles de millones de dólares",
+          "bars": [
+            {
+              "label": "2027",
+              "value": 32,
+              "display": "32.000 M$",
+              "highlight": true
+            },
+            {
+              "label": "2028",
+              "value": 17,
+              "display": "17.000 M$"
+            },
+            {
+              "label": "2029",
+              "value": 2,
+              "display": "2.000 M$"
+            }
+          ],
+          "footnote": "Fuente: Reuters (11 dic), según dos asistentes a una reunión del FMI con inversores, recogido por Kurs.com.ua. Un funcionario del Fondo describió a Ucrania como «de hecho insolvente» sin donantes; el FMI no comentó el contenido de la reunión."
+        },
+        {
+          "type": "analysis",
+          "title": "Una cumbre económica con la guerra como invitado de piedra",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Doral llega en el peor momento financiero de Kyiv: según Reuters, un funcionario del FMI dijo a inversores que Ucrania no puede emitir deuda internacional nueva sin romper las reglas de sostenibilidad del Fondo, y le faltan 32.000 millones de dólares para 2027. La UE aplazó a enero el préstamo de 45.000 millones, en parte porque el Gobierno español en funciones no puede comprometerse. Y Moscú llega ofreciendo justo lo contrario: dinero, reconstrucción y negocios conjuntos con Washington."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El tono de Putin en su intervención por vídeo y si algún europeo abandona la sala o la confronta; si la presidencia estadounidense cierra con una declaración propia sin mención a Ucrania; qué sale de la reunión Dmítriev–Witkoff–Kushner, y si la cena con Xi prorroga la tregua comercial que vence el 10 de enero. El jueves, Zelenski estará en Bruselas con Costa y Von der Leyen, en la víspera del Consejo Europeo."
+            }
+          ],
+          "key": "Para tu TFG, fíjate en la herramienta: Dmítriev ofrece a EE.UU. proyectos económicos a cambio de normalización, igual que en el espacio Rusia y China ofrecen la ILRS como paquete de cooperación. La diplomacia de los grandes contratos es también la que ordena los clubes lunares."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Irán · Kuwait · Ormuz, 14 dic",
+              "title": "Irán ataca con drones la base de Ali Al Salem, usada por EE.UU., y Kuwait denuncia una «peligrosa escalada»",
+              "text": "Las defensas aéreas kuwaitíes interceptaron drones de madrugada en el primer ataque iraní contra el país desde el golpe mortal de noviembre que Teherán negó. Según la agencia oficial IRNA, la Guardia Revolucionaria lanzó drones y misiles contra un centro de comunicaciones que guía drones estadounidenses en Ali Al Salem, en represalia por un supuesto bombardeo de EE.UU. el domingo por la noche contra una torre de telecomunicaciones en la isla de Hengam. Kuwait habla de «una peligrosa escalada que amenaza la seguridad regional». La marina iraní, según Tasnim, asegura además que hoy otros tres petroleros se han incendiado al tocar minas en el este del estrecho; el Mando Central estadounidense calificó de «FALSO» el balance del domingo y sostiene que ningún buque ha chocado con minas en las rutas reconocidas.",
+              "link": {
+                "url": "https://www.arabnews.com/middle-east/kuwait-military-says-intercepting-drone-attacks-3016381",
+                "source": "Arab News (con AFP y Reuters)"
+              }
+            },
+            {
+              "kicker": "Ucrania · Frente y retaguardia, 13 dic",
+              "title": "Rusia lanza 105 drones en una noche mientras Kyiv llega al invierno en su mejor posición en años",
+              "text": "La Fuerza Aérea ucraniana informó de 105 drones de ataque, 98 de ellos a reacción, de los que derribó 80; 18 alcanzaron sus objetivos. Los ataques del último día dejaron al menos dos muertos y 23 heridos en Jersón, Dnipropetrovsk, Sumy, Zaporiyia, Donetsk, Ivano-Frankivsk y Rivne. Pese a todo, según analistas y mandos citados por Reuters, Ucrania empieza el invierno en su posición más sólida en el campo de batalla desde hace años: el ISW calcula que en noviembre Rusia ganó unos 196 km² y Ucrania recuperó unos 214. Las treguas navideñas pactadas por Trump —del 31 de diciembre al 2 de enero y del 6 al 8 de enero— y el canje de 1.702 prisioneros por cada lado siguen pendientes.",
+              "link": {
+                "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "UE · Ampliación, 11 dic",
+              "title": "Seis países bloquean los dos últimos capítulos de Ucrania y Moldavia en la UE: agricultura y camiones",
+              "text": "Kyiv y Chisináu debían abrir mañana, 15 de diciembre, los clústeres cuatro y cinco de sus negociaciones de adhesión. Según dos diplomáticos citados por <em>The Kyiv Independent</em>, Hungría, Chequia, Francia, Croacia y Bulgaria vetaron el cuarto (que incluye el transporte por carretera) y Polonia, Hungría, Chequia, Francia, Bulgaria y Eslovaquia el quinto (agricultura). Pesa el miedo a la competencia ucraniana: un alto funcionario europeo describe su campo como «el único sector agrícola competitivo de Europa». Moldavia paga por ir en tándem con Ucrania, y Montenegro, la próxima candidata a entrar, sigue atascada por disputas bilaterales con Croacia.",
+              "link": {
+                "url": "https://kyivindependent.com/eu-membership-path-for-ukraine-moldova-montenegro-delayed-by-flurry-of-bilateral-complaints/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "Moldavia · Transnistria, 13 dic",
+              "title": "Transnistria elige a Vitali Neagu, el candidato de Moscú y del grupo Sheriff, con cerca del 73 %",
+              "text": "El viceprimer ministro de la región separatista se impuso con el 72,81 % según los resultados preliminares de su comisión electoral (con el 81,85 % escrutado), frente al 22,21 % de Vadim Kravchuk. La participación superó el 50 %, muy por encima del 35,3 % de 2021. Neagu sucede a Vadim Krasnoselski, que no podía optar a un tercer mandato, y promete mantener su rumbo. Ni Moldavia ni la UE reconocen la votación. El contexto juega a favor de Chisináu: desde que se cortó el gas ruso vía Ucrania en enero de 2025, la región vive una crisis económica y Moldavia ha impuesto aranceles a su comercio.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Tiraspol%2C_Transnistria_%2831437310490%29.jpg/1280px-Tiraspol%2C_Transnistria_%2831437310490%29.jpg",
+                "alt": "Vista de una avenida de Tiraspol, capital de la región separatista de Transnistria",
+                "credit": "Stefan Wisselink / Wikimedia Commons · CC BY 2.0",
+                "caption": "Tiraspol, capital de Transnistria, en 2016. En la región siguen estacionadas tropas rusas desde la guerra de 1992."
+              },
+              "link": {
+                "url": "https://tass.com/world/2234427",
+                "source": "TASS (resultados preliminares)"
+              }
+            },
+            {
+              "kicker": "UE · Israel · Consejo de Exteriores, 14 dic",
+              "title": "Bruselas tiende la mano a Eisenkot y los Veintisiete debaten hoy cómo tratar al nuevo Gobierno israelí",
+              "text": "Von der Leyen felicitó al nuevo primer ministro y quiere «relanzar las relaciones entre Europa e Israel», a cambio de «medidas positivas y concretas» por la paz regional; Costa se sumó y Kaja Kallas ya ha hablado con el nuevo ministro de Exteriores, Yair Lapid, a quien describe como representante de «una democracia vibrante». El Consejo de Asuntos Exteriores que preside Kallas hoy en Bruselas tiene sobre la mesa Ucrania, Venezuela, las amenazas híbridas y el enfoque hacia Israel. El giro contrasta con el terreno: el primer día del Gobierno Eisenkot hubo bombardeos con muertos en Gaza y Cisjordania, y la suspensión parcial del acuerdo de asociación propuesta en 2025 nunca llegó a aplicarse.",
+              "link": {
+                "url": "https://www.democrata.es/en/international/von-der-leyen-congratulates-eisenkot-and-proposes-relaunching-relations-between-the-eu-and-israel/",
+                "source": "Demócrata (con agencias)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "15 años",
+        "statLabel": "al frente del Ayuntamiento de Barcelona (1982–1997), antes de ser el primer president socialista de la Generalitat (2003–2006)",
+        "title": "Muere Pasqual Maragall, el alcalde que transformó Barcelona y llevó el cambio a la Generalitat",
+        "body": [
+          "El expresident murió el domingo a los 85 años, un día después de que su familia informara de que estaba en estado grave. Llevaba 19 años con alzhéimer, enfermedad que hizo pública en 2007, cuando aún estaba rodeada de estigma, y que convirtió en causa: la Fundació Pasqual Maragall, dedicada a investigar las enfermedades neurodegenerativas, es parte de su legado. Nieto del poeta Joan Maragall, antifranquista y cofundador del PSC, llegó a la alcaldía en diciembre de 1982 y usó los Juegos Olímpicos de 1992 para rehacer la ciudad. En 2003 rompió 23 años de pujolismo al frente de un Govern tripartito; de sus grandes proyectos, la España federal fue el único que no logró, según recuerda <em>elDiario.es</em>, principalmente por falta de aliados.",
+          "El president Salvador Illa ha decretado cuatro días de luto oficial, del 14 al 17 de diciembre, con banderas a media asta y suspensión de los actos públicos no ordinarios de la Generalitat. La capilla ardiente se instala en el Saló de Sant Jordi del Palau de la Generalitat hasta la despedida, el jueves a las 10.00. «Decretamos cuatro días de luto para rendir homenaje a su memoria y a los servicios prestados a Catalunya», escribió Illa. Pedro Sánchez y el Gobierno también le han rendido homenaje."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Mayor_Raymond_L._Flynn_and_Barcelona_Mayor_Pasqual_Maragall_%289519691360%29.jpg/1280px-Mayor_Raymond_L._Flynn_and_Barcelona_Mayor_Pasqual_Maragall_%289519691360%29.jpg",
+          "alt": "Pasqual Maragall, entonces alcalde de Barcelona, junto al alcalde de Boston, Raymond L. Flynn, hacia 1990",
+          "credit": "City of Boston Archives / Wikimedia Commons · CC BY 2.0",
+          "caption": "Maragall, como alcalde de Barcelona, con el alcalde de Boston, Raymond Flynn, hacia 1990–1991, en plena preparación de los Juegos de 1992."
+        },
+        "link": {
+          "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
+          "source": "elDiario.es"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Pasqual Maragall, de la Barcelona olímpica a la España federal",
+          "note": "Hitos de una vida política",
+          "items": [
+            {
+              "when": "1941",
+              "title": "Nace en Barcelona",
+              "text": "El 13 de enero, nieto del poeta Joan Maragall. Antifranquista en la universidad y cofundador del PSC."
+            },
+            {
+              "when": "1982",
+              "title": "Alcalde de Barcelona",
+              "text": "Sucede a Narcís Serra en diciembre y gobierna la ciudad durante 15 años."
+            },
+            {
+              "when": "1992",
+              "title": "Los Juegos Olímpicos",
+              "text": "La gran transformación urbana de Barcelona, su obra más recordada.",
+              "highlight": true
+            },
+            {
+              "when": "2003–2006",
+              "title": "President de la Generalitat",
+              "text": "Primer president del PSC, tras 23 años de gobiernos de Jordi Pujol."
+            },
+            {
+              "when": "2007",
+              "title": "Anuncia su alzhéimer",
+              "text": "Lo hace público en octubre y nace la Fundació Pasqual Maragall."
+            },
+            {
+              "when": "13 dic 2026",
+              "title": "Muere a los 85 años",
+              "text": "Cuatro días de luto oficial en Catalunya; despedida el jueves 17 en el Palau.",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuentes: elDiario.es (13 dic), Diari de Tarragona (14 dic) y decreto de luto publicado en el DOGC."
+        },
+        {
+          "type": "analysis",
+          "title": "Un traspaso que empieza hoy, con el calendario en contra",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Sánchez y Feijóo se ven hoy a las 10.00 en la Moncloa, 21 meses después de su último cara a cara. Feijóo pedirá un equipo negociador «con capacidad de decisión», intercambio de documentación entre ministerios y un calendario de trabajo; el Gobierno ya ha avisado de que no entregará hoy información del CNI ni el dosier de expedientes abiertos. Sánchez quiere hablar de la posición española en el Consejo Europeo del jueves, el mismo día de la despedida de Maragall."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si de la cita salen nombres y fechas o solo una foto; quién representa a España en Bruselas y con qué mandato sobre el presupuesto europeo 2028-2034 y el préstamo a Ucrania; y el ritmo del pacto PP–Vox, que ambos quieren cerrar antes del 23 de diciembre, cuando se constituyen las Cortes. Feijóo ve «muy difícil» ser investido antes de Reyes."
+            }
+          ],
+          "key": "Para ti, la coincidencia es reveladora: la parálisis española ya ha frenado decisiones europeas —el préstamo de 45.000 millones a Ucrania y los capítulos de adhesión— y frenará también la posición de España en la ministerial de la ESA de mañana. La política interna de un Estado miembro pesa en la autonomía estratégica europea."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "España · Moncloa, 14 dic",
+              "title": "Feijóo llega a la Moncloa con tres peticiones y un Gobierno que no le dará los papeles del CNI",
+              "text": "El presidente del PP trasladó el domingo al gabinete de Sánchez su petición formal, para que la Moncloa «no se entere por los medios»: que designe a las personas que conducirán el traspaso, que se intercambie documentación entre los ministerios salientes y los equipos del nuevo Ejecutivo y que se fije un calendario. Génova lo justifica por las urgencias europeas que hereda el próximo Gobierno, empezando por el Marco Financiero Plurianual. La reunión, en formato «café» y con fotógrafos, llega tras el choque por las 93 peticiones del PP, que la Moncloa calificó de «inauditas».",
+              "link": {
+                "url": "https://www.moncloa.com/2026/12/13/feijoo-sanchez-traspaso-de-poderes-3486227",
+                "source": "Moncloa.com"
+              }
+            },
+            {
+              "kicker": "España · PP–Vox, 13 dic",
+              "title": "Vox pide cerrar «lo antes posible» el pacto con el PP: primero el programa, después los nombres",
+              "text": "La negociadora de Vox, Ainhoa García, fijó el domingo el orden de prioridades, mientras ambos partidos hablan de «entendimiento total» tras sus primeras reuniones. El modelo son los cuatro pactos autonómicos de 2026, en los que Vox logró una vicepresidencia encargada de la desregulación, aunque sigue sin estar claro si entrará en el Gobierno o apoyará la investidura desde el Congreso. Fuentes de la negociación sitúan la investidura de Feijóo entre el 4 y el 11 de enero.",
+              "link": {
+                "url": "https://www.moncloa.com/2026/12/13/acuerdo-pp-vox-investidura-feijoo-3486518/",
+                "source": "Moncloa.com"
+              }
+            },
+            {
+              "kicker": "Reus · Patrimonio, 13 dic",
+              "title": "Desmantelado el interior modernista de la Casa Tarrats, una de las joyas de la Ruta Modernista de Reus",
+              "text": "El <em>Diari de Tarragona</em> ha reconstruido cómo desaparecieron los muebles del ebanista reusense Enric Oliva, las vidrieras emplomadas y los suelos hidráulicos del edificio que Pere Caselles proyectó en 1892 en la esquina de Sant Joan con Recs, una de las primeras construcciones modernistas de la ciudad. La periodista Tate Cabré, descendiente de la familia que lo habitó, lo descubrió en mayo: «Es un horror». La casa pasó por varios propietarios desde 2010; los actuales, que promueven viviendas, aseguran que en 2024 ya la encontraron vacía. No se sabe quién ordenó el desmantelamiento: la protección municipal solo alcanzaba la fachada y el acceso, y el web municipal todavía presume del interior.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Casa_Tarrats_-_Reus_-_1.JPG/1280px-Casa_Tarrats_-_Reus_-_1.JPG",
+                "alt": "Fachada de la Casa Tarrats, edificio modernista en la calle Sant Joan de Reus",
+                "credit": "Santi Gomà / Wikimedia Commons · CC BY-SA 3.0",
+                "caption": "La Casa Tarrats en 2011. La fachada sigue protegida; el interior ya no existe."
+              },
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/278024/desballestat-espoliat-ric-interior-modernista-casa-tarrats-reus-horror.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "ESA · Ministerial intermedia · Roma, 15 dic",
+        "title": "Europa decide mañana en Roma si da el primer paso hacia sus propios astronautas",
+        "dek": "Los ministros de los Estados de la ESA votan si reasignan 260 millones de euros —liberados por las decisiones de EE.UU. sobre Gateway y Mars Sample Return— hacia un vehículo tripulado europeo, una misión robótica a la Luna y más módulos de servicio para Orión.",
+        "body": [
+          "La reunión intermedia (IMM26) se celebra en La Nuvola, el centro de congresos de Roma, a medio camino entre la ministerial de Bremen de 2025 y la de 2028. No hay dinero nuevo: la ESA pide redirigir fondos ya comprometidos, también los ahorros del rover Rosalind Franklin. El reparto propuesto es de 100 millones para estudios de transporte tripulado, 100 millones para una misión robótica rápida que aterrice en la Luna hacia 2030 —se estudia usar un aterrizador de la japonesa ispace— y 60 millones para acelerar los módulos de servicio europeos de Orión. «No se trata de financiación», insiste el director de Exploración Humana y Robótica, Daniel Neuenschwander: se trata de fijar una dirección política.",
+          "El argumento es de soberanía. «Hoy volamos con capacidades extranjeras, así que no sabemos el precio ni, peor aún, la disponibilidad para llevar a nuestros astronautas al espacio», dijo Neuenschwander. El objetivo es lanzar astronautas europeos desde Europa a partir de 2036, con el Ariane 6 como lanzador de referencia y tres equipos industriales haciendo estudios de arquitectura desde 2027. El director general, Josef Aschbacher, estima el coste total en unos 10.000 millones de euros en diez años y prefiere gastarlos en la industria europea antes que pagar asientos fuera; ofrece incluso plazas a socios como Japón o Australia. Según SpaceWatch.Global, el programa podría ser la excusa para la segunda plataforma de lanzamiento de Ariane 6 en Kurú que Europa necesita desde hace tiempo."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ariane_6_with_P160C_Boosters.jpg/1280px-Ariane_6_with_P160C_Boosters.jpg",
+          "alt": "Un cohete Ariane 6 con cuatro aceleradores laterales P160C",
+          "credit": "ESA – S. Corvaja · CC BY-SA 3.0 IGO",
+          "caption": "Ariane 6 con aceleradores P160C. Es el lanzador de referencia para estudiar el transporte tripulado europeo."
+        },
+        "link": {
+          "url": "https://spacewatch.global/2026/12/spacewatchgl-analysis-the-e260-million-decision-facing-europe-in-rome/",
+          "source": "SpaceWatch.Global"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "260 M€",
+              "label": "que la ESA pide reasignar en Roma: 100 para transporte tripulado, 100 para una misión lunar robótica y 60 para módulos de Orión"
+            },
+            {
+              "value": "≈ 10.000 M€",
+              "label": "coste estimado por Aschbacher de una capacidad tripulada europea completa, en diez años"
+            },
+            {
+              "value": "2036",
+              "label": "año objetivo para lanzar astronautas europeos desde Europa"
+            },
+            {
+              "value": "79",
+              "label": "firmantes de los Acuerdos Artemis tras Kazajistán; 20 se sumaron en 2026, récord anual"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "La hoja de ruta de un transporte tripulado europeo",
+          "note": "Lo previsto si los ministros dan luz verde en Roma",
+          "items": [
+            {
+              "when": "Sep 2026",
+              "title": "Cumbre espacial de París",
+              "text": "Jefes de Estado y ministros respaldan la «Call to Boost European Space Exploration»."
+            },
+            {
+              "when": "15 dic 2026",
+              "title": "Ministerial intermedia en Roma",
+              "text": "Voto sobre la reasignación de 260 millones y la dirección política.",
+              "highlight": true
+            },
+            {
+              "when": "2027",
+              "title": "Estudios de arquitectura",
+              "text": "Tres equipos industriales, con el Ariane 6 como lanzador de referencia."
+            },
+            {
+              "when": "2028",
+              "title": "Ministerial completa",
+              "text": "Las grandes decisiones de financiación del programa."
+            },
+            {
+              "when": "2036",
+              "title": "Capacidad operativa",
+              "text": "Primeros astronautas europeos lanzados desde Europa, según el objetivo de la ESA.",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuentes: SpaceWatch.Global (dic 2026), Archyde con European Spaceflight y Euronews (dic 2026), La Tribune vía Hype (13 dic) y New Space Economy (29 nov). Algunas cifras varían entre medios: <em>The Guardian</em> habló de 280 millones para trabajos preparatorios."
+        },
+        {
+          "type": "analysis",
+          "title": "Pagar asientos o tener la llave",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Europa no ha intentado una nave tripulada propia desde que canceló Hermes en 1992. Lo que ha cambiado es el socio: EE.UU. ha recortado unilateralmente Gateway y Mars Sample Return, dejando fondos europeos varados, y la propia NASA reordena Artemis a su conveniencia. Una encuesta del ESPI publicada antes de la reunión mostró que una mayoría de europeos quiere astronautas lanzados desde Europa."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Roma no aprueba un programa, sino una señal. Si sale adelante, Europa pasa de comprar plazas a negociar desde la capacidad: quien controla el transporte influye en manifiestos, estándares y reglas de uso. El riesgo es el de siempre, que la señal se diluya hasta 2028 entre los intereses industriales de Francia, Alemania e Italia y los recortes nacionales."
+            }
+          ],
+          "key": "Esto es el núcleo de tu TFG: autonomía estratégica medida en capacidades, no en declaraciones. Cita a Neuenschwander —«una dependencia estratégica puede convertirse en una vulnerabilidad estratégica»— y conecta el voto de Roma con la dependencia de Starlink/Starshield y con IRIS²: es la misma lógica aplicada al transporte de personas."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "NASA · Artemis, 12 dic",
+              "title": "La NASA encarga a Northrop Grumman una etapa extra para llevar Orión a órbita lunar baja",
+              "text": "La agencia trabajará con la empresa en una etapa de impulso derivada del motor sólido CASTOR 30B que se acoplaría al Módulo de Servicio Europeo de Orión para situar la nave en una órbita lunar baja, optimizada para encontrarse con el aterrizador comercial. «La NASA debe aprovechar cada oportunidad viable para reforzar la arquitectura y mejorar nuestras opciones de llevar estadounidenses a la superficie lunar antes que China», dijo el administrador Jared Isaacman. El plan prevé reabrir la línea de producción de CASTOR en Promontory (Utah) y entregar hasta 10 motores en 2028, con pruebas estáticas en condiciones ambiente y de vacío. Según la NASA, reduciría las complejas maniobras de transferencia orbital para el encuentro con el aterrizador y mejoraría los márgenes de propulsante del primer aterrizaje tripulado, previsto para 2028.",
+              "link": {
+                "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+                "source": "NASA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "1992",
+            "text": "El año de los Juegos de la Barcelona de Maragall fue también el año en que Europa canceló Hermes, su último intento de nave tripulada propia. Mañana, en Roma, la ESA vuelve a abrir esa puerta."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "14 dic",
+                "what": "Sánchez y Feijóo en la Moncloa (10.00) · Arranca el G20 en Doral · Consejo de Asuntos Exteriores de la UE en Bruselas"
+              },
+              {
+                "when": "15 dic",
+                "what": "Ministerial intermedia de la ESA en Roma · Cierre del G20, cena Trump–Xi y firma con Armenia, Azerbaiyán, Kazajistán y Uzbekistán"
+              },
+              {
+                "when": "17–18 dic",
+                "what": "Despedida de Maragall en el Palau (17, 10.00) · Zelenski en Bruselas y Consejo Europeo · Ariane 6 con Metop-SG B1 (18)"
+              },
+              {
+                "when": "23 y 28 dic",
+                "what": "Constitución de las Cortes (23) · Fecha objetivo del traslado de Artemis III a la plataforma 39B para su prueba de combustible (28)"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Mañana tienes un caso de estudio en directo: compara el comunicado de la ESA tras Roma con la «Call to Boost» de París y mide cuánto se concreta (cifras, plazos, lanzador) y cuánto queda en declaración. La reasignación de los fondos de Gateway prueba que la dependencia de EE.UU. ya tiene costes medibles."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Si Roma da luz verde, en 2027 arrancan tres estudios industriales de arquitectura tripulada y una misión lunar robótica rápida. Soporte vital, control térmico o aviónica certificable serán contratos de segundo nivel bajo los grandes integradores: toca identificar con quién formarán equipo Airbus, Thales Alenia u OHB."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Radio Free Europe/Radio Liberty (14 dic), UPI (13 dic), Arab News (14 dic, con AFP y Reuters), gCaptain y The Jerusalem Post (13–14 dic, con Reuters), The Kyiv Independent (11 y 13 dic), Kurs.com.ua (dic, con Reuters), TASS y Kyiv Post (13–14 dic), Demócrata (dic), elDiario.es (13 dic), Diari de Tarragona (13–14 dic), Infobae (10 y 14 dic), Moncloa.com (13 dic), SpaceWatch.Global (dic), Archyde (dic, con European Spaceflight y Euronews), Hype/La Tribune (13 dic), New Space Economy (29 nov), NASA (12 dic), Eurasia Review (13 dic) y SpaceNexus (14 dic); datos del frente, del ISW (dic). Los ataques con minas en Ormuz son afirmaciones iraníes que EE.UU. niega; los resultados de Transnistria son preliminares. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 14.12.2026."
+}
