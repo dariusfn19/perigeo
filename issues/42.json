@@ -1,0 +1,389 @@
+{
+  "number": 42,
+  "week": 51,
+  "date": "2026-12-16",
+  "dateLabel": "Miércoles, 16 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "El G20 de Doral cierra con una declaración que no firma Brasil, no menciona el clima y, según la prensa ucraniana, tampoco la guerra. El momento europeo fue otro: Von der Leyen, Macron, Merz y Meloni respondieron a Putin en pleno. «Puede terminarla cualquier día. ¿Por qué no hoy?», le dijo la presidenta de la Comisión.",
+      "La ESA da en Roma el primer paso hacia sus propios astronautas: los ministros reasignan 260 millones de euros, 100 de ellos para preparar un transporte tripulado europeo con el Ariane 6 como lanzador de referencia. El programa completo se decidirá en 2028.",
+      "La Audiencia Nacional condena a 12 años y 3 meses de cárcel al exministro Jorge Fernández Díaz por la operación Kitchen, el mismo día en que Rusia y Ucrania iniciaron el mayor canje de prisioneros de la guerra y Kyiv sufrió un ataque con misiles balísticos."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "G20 · Doral (Florida), 14–15 dic · Ucrania · Rusia",
+        "title": "Europa planta cara a Putin en el G20 de Trump, pero sale de Miami sin acuerdos propios",
+        "dek": "Los líderes europeos no salieron de la sala cuando Putin habló por vídeo: le contestaron. Pero los acuerdos comerciales fueron para Vietnam, la India y Turquía, Ucrania no tuvo asiento y la declaración final esquiva la guerra.",
+        "body": [
+          "Putin intervino el lunes en el primer pleno desde su residencia de Valdái, en quinto lugar. Negó haber invadido Ucrania, presentó la guerra como una defensa del «derecho a la autodeterminación», cuestionó la legitimidad de los dirigentes ucranianos y añadió una condición nueva para la paz: que se demuestre primero la legitimidad del Tribunal Constitucional de Ucrania. La respuesta europea fue frontal. Macron le recordó que levantar las sanciones es «muy sencillo»: basta con acabar la guerra. Meloni, la aliada más cercana de Trump en la UE, zanjó: «Fue una invasión». Merz preguntó a Lavrov cuántos soldados más está dispuesto a sacrificar Moscú; según el canciller, Putin se desconectó en cuanto terminó de hablar. El Kremlin admitió que siguió el pleno «una media hora» y calificó las críticas de «esperables». Trump restó importancia al choque: «El canciller de Alemania no es un gran fan de Putin, pero a otros les cae bien».",
+          "Fuera del pleno, el saldo europeo fue escaso. Xi Jinping reconoció por primera vez ante Von der Leyen y Costa el «desequilibrio comercial» con la UE, que el comisario Maroš Šefčovič llamó «una señal política muy significativa»; el superávit chino con la Unión batió récord en noviembre, 34.800 millones de dólares, un 39 % más que un año antes. Pero ninguna línea arancelaria cambió. Trump firmó acuerdos con Vietnam y con la India y anunció uno con Turquía, y su vicepresidente, JD Vance, proclamó que «la era del globalismo ha terminado». Zelenski, al que la Casa Blanca negó la invitación, verá mañana en Bruselas a Costa y Von der Leyen, en la antesala del Consejo Europeo."
+        ],
+        "quote": {
+          "text": "Usted eligió empezar esta guerra. Le hemos escuchado explicar por qué. Así que puede terminarla cualquier día. ¿Por qué no hoy?",
+          "author": "Ursula von der Leyen, presidenta de la Comisión Europea · Pleno del G20 en Doral, 14 de diciembre, según EU Insider"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/DoralGolfResortNovember2010.jpg/1280px-DoralGolfResortNovember2010.jpg",
+          "alt": "Hoyo 18 del campo de golf Blue Monster en el complejo de Doral, en Miami, con el lago y el hotel al fondo",
+          "credit": "Cfmyers / Wikimedia Commons · CC0",
+          "caption": "El hoyo 18 del campo Blue Monster de Doral en 2010, años antes de que el complejo pasara a ser Trump National Doral, sede de la cumbre del G20."
+        },
+        "link": {
+          "url": "https://www.euinsider.eu/news/g20-miami-von-der-leyen-putin-europe-xi-trade-2026",
+          "source": "EU Insider"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "19",
+              "label": "miembros del G20, entre ellos la UE y la Unión Africana, respaldaron la Declaración de Doral; Brasil no la firmó y Sudáfrica no fue invitada"
+            },
+            {
+              "value": "3.404",
+              "label": "prisioneros, 1.702 por cada lado, en el mayor canje de la guerra; el martes volvieron los primeros 500"
+            },
+            {
+              "value": "170",
+              "label": "buques comerciales desviados por EE.UU. desde julio en su bloqueo naval a los puertos iraníes, según el Mando Central"
+            },
+            {
+              "value": "34.800 M$",
+              "label": "superávit comercial récord de China con la UE en noviembre, un 39 % más que un año antes"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Ganar el relato, perder la agenda",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Todas las cumbres de líderes del G20 desde 2008 habían terminado con una declaración conjunta, y la de Doral salió adelante a medias: sin Brasil, que rechazó el lenguaje comercial y energético estadounidense y la ausencia del clima, y sin Sudáfrica, a la que Washington ni invitó. Tampoco estuvieron el FMI ni el Banco Mundial. El texto se centra en desregulación, «abundancia energética» y tecnología. Europa usó la cumbre para lo único que podía controlar: que la versión de Putin no quedara sin respuesta."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El Consejo Europeo de esta semana es la prueba de que las palabras de Miami valen algo: el préstamo de 45.000 millones a Ucrania y el presupuesto 2028–2034 siguen atascados. Atentos también a la tregua comercial entre EE.UU. y China, que vence el 10 de enero y que la cena Trump–Xi del martes no prorrogó formalmente, según las primeras crónicas, y al relevo británico: el Reino Unido preside el G20 en 2027, con cumbre en Mánchester."
+            }
+          ],
+          "key": "Para tu TFG, Doral es una lección de método: la UE marca los términos morales del debate, pero quien convoca fija la agenda y reparte los acuerdos. En el espacio ocurre lo mismo: denunciar en la COPUOS pesa menos que tener capacidades propias, y por eso importa tanto lo que Europa decidió ayer en Roma."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "G20 · Declaración final, 15 dic",
+              "title": "La Declaración de Doral sale sin Brasil, sin el clima y sin nombrar la guerra de Ucrania",
+              "text": "El texto, respaldado por 19 miembros —entre ellos la UE y la Unión Africana— y 17 países invitados, se centra en desregulación, seguridad energética, soberanía nacional y gobernanza tecnológica. Hubo terreno común en cadenas de suministro energético, minerales críticos y tratamiento de la deuda, según el centro de análisis E3G. Brasil se negó a firmarlo por el lenguaje comercial y energético y por la omisión del cambio climático; al margen de la cumbre, Brasil, Canadá y México anunciaron un marco trilateral sobre comercio, minerales críticos y clima. Medios ucranianos subrayan que la declaración no menciona ni a Ucrania ni la agresión rusa. Xi Jinping cenó el martes con Trump en su cuarta reunión del año; las primeras crónicas no recogen ninguna prórroga formal de la tregua comercial, que expira el 10 de enero.",
+              "link": {
+                "url": "https://www.e3g.org/news/g20-summit-concludes-in-miami/",
+                "source": "E3G"
+              }
+            },
+            {
+              "kicker": "Ucrania · Canje y ataques, 15 dic",
+              "title": "Empieza el mayor canje de prisioneros de la guerra mientras misiles balísticos golpean Kyiv",
+              "text": "Rusia y Ucrania intercambiaron el martes 500 prisioneros de guerra por cada lado en la región bielorrusa de Gómel, primera fase de un canje de 3.404 personas acordado en las conversaciones de Abu Dabi con mediación estadounidense. Algunos llevaban en cautiverio desde 2022. «Es muy importante que nuestra gente esté por fin en casa», escribió Zelenski, que dio las gracias a EE.UU.; la segunda fase está prevista para hoy. Esa misma noche, Rusia lanzó misiles balísticos contra Kyiv: el alcalde, Vitali Klitschko, informó primero de cuatro muertos en el distrito de Obolón, y balances posteriores recogidos por medios ucranianos elevan la cifra a siete. El impacto en una infraestructura crítica puede cortar la calefacción en Obolón y Podil.",
+              "link": {
+                "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+                "source": "ABC News (Australia), con agencias"
+              }
+            },
+            {
+              "kicker": "Rusia · Treguas navideñas, 14 dic",
+              "title": "Moscú confirma tres pausas de 48 horas por Navidad, Año Nuevo y la Navidad ortodoxa, y avisa a Kyiv",
+              "text": "El Ministerio de Defensa ruso anunció que detendrá los ataques de artillería, misiles, aviación y drones en todo el frente del 24 al 26 de diciembre, del 31 de diciembre al 2 de enero y del 6 al 8 de enero, hora de Moscú. La primera pausa, la de la Navidad occidental, se añadió a petición de Trump a las dos pactadas en su llamada con Putin del 11 de diciembre. Moscú advierte de que responderá si Ucrania sigue combatiendo. Kyiv dice apoyar las treguas, y Macron propuso en Miami convertirlas en un armisticio, sin señales de que el Kremlin esté dispuesto. No son un alto el fuego permanente: Rusia ha violado treguas anteriores en el frente.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Irán · EE.UU. · Bloqueo naval, 14–15 dic",
+              "title": "Teherán ordena atacar a los buques estadounidenses que se acerquen para «romper el bloqueo»",
+              "text": "«La primera orden para romper el bloqueo ha sido dada a las fuerzas armadas», dijo en la televisión estatal Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional: si los barcos de EE.UU. se acercan a menos de una distancia que no precisó, «atacaremos sus buques sin duda», y habrá «fases posteriores». Washington reimpuso el bloqueo en julio, cuando se estancó el acuerdo provisional para acabar la guerra; desde entonces ha desviado 170 buques. La amenaza llega tras el ataque iraní con drones contra la base kuwaití de Ali Al Salem, que EE.UU. asegura haber interceptado por completo, y mientras un metanero catarí fue alcanzado por un «objeto no identificado» en Ormuz. El ministro de Exteriores, Abbas Araghchi, buscaba a la vez aliados en Níger con los países de la Alianza de Estados del Sahel.",
+              "link": {
+                "url": "https://www.newsnationnow.com/world/us-iran-war-kuwait-air-base-strike-strait-of-hormuz/",
+                "source": "NewsNation (con Reuters y AP)"
+              }
+            },
+            {
+              "kicker": "Turquía · EE.UU. · OTAN, 14 dic",
+              "title": "Trump da por hecho un acuerdo para que Turquía cambie sus S-400 rusos por cazas F-35; Ankara habla solo de «avances»",
+              "text": "«Sí, creo que podemos decir que lo hemos logrado», respondió Trump tras reunirse con Erdogan en Doral, aunque admitió que las negociaciones siguen abiertas. Aseguró que Turquía se desprenderá de los sistemas antiaéreos rusos y que sabe adónde irán, sin decir a quién; distintos informes apuntan a Indonesia. La Dirección de Comunicación turca solo dijo que Erdogan celebró que el diálogo sobre su regreso al programa F-35 «avanza positivamente». EE.UU. expulsó a Turquía del programa en 2019 por comprar los S-400, y una ley de ese año exige que el presidente certifique ante el Congreso que Ankara ya no los posee antes de cualquier entrega.",
+              "link": {
+                "url": "https://thedefensepost.com/2026/12/15/trump-turkey-f-35-agreement/",
+                "source": "The Defense Post"
+              }
+            },
+            {
+              "kicker": "UE · Ampliación, 15 dic",
+              "title": "Hungría deja de vetar los dos últimos capítulos de Ucrania y la UE se acerca a abrir toda la negociación",
+              "text": "Según <em>Evropeiska Pravda</em>, Budapest comunicó a sus socios que no bloqueará la apertura de los clústeres cuatro (agenda verde y conectividad) y cinco (agricultura y cohesión), una decisión política del primer ministro Péter Magyar. Polonia ha suavizado sus exigencias agrícolas y Francia está dispuesta a retirar sus objeciones; la decisión iría en paralelo con la de Moldavia. El grupo de trabajo del Consejo sobre ampliación se reunía el martes por la tarde, sin resultado confirmado al cierre de esta edición; si no hubo acuerdo, quedan reuniones el 17 y el 18. Con luz verde, una conferencia intergubernamental abriría formalmente los capítulos esta misma semana y Ucrania tendría en negociación los seis.",
+              "link": {
+                "url": "https://www.kyivpost.com/post/92995",
+                "source": "Kyiv Post"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "12 años y 3 meses",
+        "statLabel": "de prisión para el exministro del Interior Jorge Fernández Díaz y su número dos, Francisco Martínez, por la operación Kitchen",
+        "title": "La Audiencia Nacional condena a la cúpula de Interior de Rajoy por espiar a Bárcenas con medios del Estado",
+        "body": [
+          "El tribunal considera probado que el Ministerio del Interior, en la primera legislatura de Mariano Rajoy, montó entre 2013 y 2015 una operación parapolicial contra el extesorero del PP Luis Bárcenas para hacerse con la información comprometedora que pudiera tener contra el partido y evitar que llegara a la investigación de Gürtel, usando medios policiales «en beneficio del Partido Popular». Condena a Fernández Díaz y a Martínez por dos delitos de descubrimiento y revelación de secretos, uno de encubrimiento y otro de malversación, y los absuelve de organización criminal. El ex director adjunto operativo de la Policía Eugenio Pino y los comisarios José Manuel Villarejo y Andrés Gómez Gordo reciben 11 años y 11 meses; Sergio Ríos, el exchófer de la familia Bárcenas, 9 años y 3 meses. La principal prueba de cargo son los mensajes que el exministro envió a Martínez y que este protocolizó ante notario.",
+          "La sentencia aún puede recurrirse ante la Sala de Apelaciones de la Audiencia y después ante el Supremo. Todas las penas superan con holgura el umbral de ingreso obligatorio en prisión, pero los jueces pueden decidir que los condenados esperen en libertad a una sentencia firme, algo que puede tardar años; la decisión depende ahora de lo que pidan la Fiscalía Anticorrupción y las acusaciones de Bárcenas, el PSOE y Podemos. El PP respondió con dos frases de respeto a la decisión judicial; el PSOE exige a Feijóo que pida perdón. El fallo llega en plena negociación del PP con Vox para la investidura y al día siguiente de que Feijóo pidiera a Sánchez no aprobar indultos «en el tiempo de descuento»."
+        ],
+        "link": {
+          "url": "https://www.infolibre.es/politica/audiencia-nacional-condena-fernandez-diaz-12-anos-carcel-kitchen_1_2242813.html",
+          "source": "infoLibre"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Un traspaso con comisión, pero sin confianza",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Sánchez y Feijóo pactaron el lunes en la Moncloa una comisión reducida para el relevo: por el Gobierno, su jefe de gabinete, Diego Rubio, y el ministro Félix Bolaños; por el PP, Marta Varela y Alma Ezcurra. Feijóo la definió como una reunión de «normalidad institucional» y «cordial», pero la Kitchen le recuerda el pasado del PP en Interior justo cuando se prepara para gobernar con Vox."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si el Gobierno en funciones entrega la información sobre el Consejo Europeo que pide el PP y con qué mandato acude Sánchez a Bruselas; si se aprueba el indulto que la Moncloa deja abierto pese a la petición de Feijóo; y el ritmo del pacto PP–Vox antes de que se constituyan las Cortes el 23 de diciembre."
+            }
+          ],
+          "key": "Para ti: de las seis peticiones de Feijóo, tres son europeas o exteriores (Consejo Europeo y presupuesto plurianual, Consejo de Asuntos Exteriores, Marruecos y Gibraltar). Un traspaso lento también retrasa la posición española en Bruselas y en la ESA, que ayer cerró en Roma su hoja de ruta hasta 2028."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "España · Traspaso de poderes, 14 dic",
+              "title": "Feijóo pide a Sánchez información sobre seis asuntos, del Consejo Europeo a Marruecos y Gibraltar",
+              "text": "En rueda de prensa en Génova tras dos horas en la Moncloa, el presidente del PP subrayó la «trascendencia» del traspaso porque no ha habido Presupuestos, se «desconoce» el estado de las cuentas públicas y se avecina una «intensa agenda internacional» que obligará a tomar decisiones. Reclamó información «concreta, detallada y actualizada» sobre el Consejo Europeo que debatirá el presupuesto plurianual, sobre la propuesta o el acuerdo de Gibraltar, la situación con Marruecos, el Consejo de Asuntos Exteriores sobre la «transición democrática en Venezuela», la elaboración de los Presupuestos Generales y el seguimiento de los próximos Consejos de Ministros. No habló con Sánchez de su negociación con Vox, salvo para decirle que había ofrecido al partido participar en el traspaso.",
+              "link": {
+                "url": "https://www.lanzadigital.com/nacional/feijoo-define-como-cordial-la-reunion-de-sanchez-y-reclama-informacion-de-cuentas-publicas-y-marruecos/",
+                "source": "Lanza (con agencias)"
+              }
+            },
+            {
+              "kicker": "Catalunya · Despedida de Maragall, 15–17 dic",
+              "title": "Funeral de país para Maragall: una senyera con el número 127 y la capilla ardiente abierta hoy en el Palau",
+              "text": "La Generalitat activa por primera vez el protocolo Canonges, pensado para despedir a un president y nunca usado porque Maragall es el primer president elegido tras el franquismo que fallece. El martes por la tarde, el féretro llegó al Parlament, donde Josep Rull entregó a los Mossos una senyera con el número 127 —el de su presidencia— bordado a mano, que lo cubre junto a la medalla de la Generalitat. La capilla ardiente está abierta hoy en el Saló de Sant Jordi, de 9.00 a 21.00, con acceso por la plaça de Sant Jaume, y mañana a las 10.00 se celebra el acto oficial de despedida. Illa pidió preservar «una Catalunya abierta, de todos, con todos y para todos».",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/078_Palau_de_la_Generalitat_de_Catalunya%2C_pl._Sant_Jaume%2C_il%C2%B7luminaci%C3%B3_nadalenca.jpg/1280px-078_Palau_de_la_Generalitat_de_Catalunya%2C_pl._Sant_Jaume%2C_il%C2%B7luminaci%C3%B3_nadalenca.jpg",
+                "alt": "Fachada del Palau de la Generalitat en la plaça de Sant Jaume de Barcelona, de noche y con iluminación navideña",
+                "credit": "Enric / Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "El Palau de la Generalitat con la iluminación de Navidad, en 2021. Su Saló de Sant Jordi acoge hoy la capilla ardiente de Maragall."
+              },
+              "link": {
+                "url": "https://www.3cat.cat/3catinfo/aixi-sera-el-comiat-a-pasqual-maragall-capella-ardent-a-palau-oberta-a-tothom-i-tres-dies-de-dol/noticia/3445097/",
+                "source": "3Cat"
+              }
+            },
+            {
+              "kicker": "Tarragona · Vivienda, 14 dic",
+              "title": "Tarragona, la capital catalana donde más sube la vivienda y la de más demanda relativa de España",
+              "text": "El barómetro residencial de Gloval del tercer trimestre sitúa el precio medio en la ciudad en 1.983 euros por metro cuadrado, un 10,84 % más que un año antes, la mayor subida de las cuatro capitales catalanas. Tarragona encabeza además la demanda relativa entre las 52 capitales de provincia, con 11,32 contactos por cada 1.000 visitas a anuncios, por delante de Lleida (11,18); la media estatal es de 5,15. Pero las compraventas caen un 13,57 % interanual, y en el conjunto de España comprar una vivienda ya equivale a 8,36 años de renta bruta familiar, frente a 7,53 hace un año.",
+              "link": {
+                "url": "https://diarimes.com/es/camp-tarragona/261214/tarragona-lidera-demanda-vivienda-registra-subida-precios-alta-cataluna_246940.html",
+                "source": "Diari Més"
+              }
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "title": "Vivienda en las capitales catalanas",
+          "note": "Precio medio en euros por metro cuadrado, tercer trimestre de 2026",
+          "bars": [
+            {
+              "label": "Barcelona",
+              "value": 4753,
+              "display": "4.753 €/m²"
+            },
+            {
+              "label": "Girona",
+              "value": 2555,
+              "display": "2.555 €/m²"
+            },
+            {
+              "label": "Tarragona",
+              "value": 1983,
+              "display": "1.983 €/m² (+10,84 %)",
+              "highlight": true
+            },
+            {
+              "label": "Lleida",
+              "value": 1452,
+              "display": "1.452 €/m²"
+            }
+          ],
+          "footnote": "Fuente: Barómetro del Mercado Residencial de Gloval, tercer trimestre de 2026, recogido por Diari Més (14 dic). Tarragona registra la mayor subida interanual de las cuatro."
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "ESA · Ministerial intermedia IMM26 · Roma, 15 dic",
+        "title": "Europa aprueba en Roma el primer paso hacia sus propios astronautas, pero deja la gran decisión para 2028",
+        "dek": "Los Estados de la ESA adoptaron la resolución «Boosting European Space Exploration»: 260 millones reasignados para preparar un transporte tripulado europeo, acelerar la exploración lunar robótica y reforzar la contribución a Artemis. La resolución no aprueba todavía el programa completo.",
+        "body": [
+          "No hay dinero nuevo. Los ministros mueven 260 millones de euros, a condiciones económicas de 2025, dentro de lo ya suscrito al programa europeo de exploración (E3P). Cien millones irán a estudios preparatorios y tecnología para un transporte tripulado a órbita baja, con el Ariane 6 como lanzador de referencia «preservando la competencia» con otros lanzadores europeos cuando maduren. Otros cien, a actividades lunares robóticas: Luna Bridge, que desembocará en misiones gemelas con Japón, y la reorientación de un módulo habitable ya desarrollado para Gateway hacia una infraestructura en órbita baja o en la superficie lunar. Los últimos 60 pagan trabajo industrial adicional para los Módulos de Servicio Europeos 7 y 8 de Orión, «en el contexto de un acuerdo global con la NASA» sobre Artemis.",
+          "«Los ministros han dado a la ESA el mandato de desarrollar capacidades europeas autónomas en exploración espacial», resumió el director general, Josef Aschbacher. Según Space & Sky, la agencia lanzará de inmediato la licitación de la primera fase industrial y estudiará varias fórmulas de compra, desde un programa institucional clásico hasta adquirir la capacidad como servicio, con la competencia abierta como principio. La resolución también encarga estudiar la presencia europea en órbita baja tras la Estación Espacial Internacional —en estaciones comerciales o de socios y con un posible puesto avanzado europeo—, acelerar los aterrizadores Argonaut con apoyo de Moonlight y priorizar el lanzamiento del rover Rosalind Franklin en 2028. Las grandes decisiones de programa y financiación llegarán en la ministerial de 2028."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Artemis_I_Flight_Day_5-_Orion_Continues_Toward_The_Moon_%28art001e000255%29.jpg/1280px-Artemis_I_Flight_Day_5-_Orion_Continues_Toward_The_Moon_%28art001e000255%29.jpg",
+          "alt": "La nave Orión, con su módulo de servicio europeo, vista desde la punta de uno de sus paneles solares, con la Luna al fondo",
+          "credit": "NASA · Dominio público",
+          "caption": "Orión y la Luna el quinto día de Artemis I, en noviembre de 2022, desde una cámara en uno de los paneles solares del Módulo de Servicio Europeo. Roma suma 60 millones para los módulos 7 y 8."
+        },
+        "link": {
+          "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+          "source": "ESA"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Cómo reparte Roma los 260 millones",
+          "note": "Reasignación dentro del programa europeo de exploración (E3P), en millones de euros a condiciones de 2025",
+          "bars": [
+            {
+              "label": "Transporte tripulado europeo",
+              "value": 100,
+              "display": "100 M€",
+              "highlight": true
+            },
+            {
+              "label": "Luna robótica (Luna Bridge, misiones con Japón)",
+              "value": 100,
+              "display": "100 M€"
+            },
+            {
+              "label": "Módulos de Servicio Europeos 7 y 8 de Orión",
+              "value": 60,
+              "display": "60 M€"
+            }
+          ],
+          "footnote": "Fuente: resolución adoptada en la IMM26, según la ESA (15 dic). El total equivale a cerca del 1,2 % de los 22.300 millones aprobados en la ministerial de noviembre de 2025, según Space & Sky."
+        },
+        {
+          "type": "analysis",
+          "title": "Autonomía por fases, y sin soltar a Artemis",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Lo que en París, en septiembre, fue una «Call to Boost» de jefes de Estado se convierte en Roma en partidas y plazos. Pero la propia ESA define el enfoque como «escalable, por etapas y sostenible»: los compromisos avanzarán según la financiación, la madurez técnica y la aprobación política. Europa no ha intentado una nave tripulada propia desde que canceló Hermes en 1992, y una capacidad completa costaría, según Aschbacher, unos 10.000 millones en diez años."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La resolución avanza en dos carriles a la vez: autonomía en el transporte tripulado y más contribución a Artemis, con 60 millones para Orión ligados a un acuerdo con la NASA. Europa no rompe con Washington, se cubre. El punto débil es el calendario: hasta 2028 no habrá dinero de desarrollo, y la ESA debe llegar a esa ministerial con costes, plazos y riesgos creíbles."
+            }
+          ],
+          "key": "Esto entra directo en tu TFG: la resolución habla de «libertad de acción» y de «capacidades autónomas», pero también de «asociaciones internacionales más fuertes». Es la autonomía estratégica en su versión europea real, la de cubrirse sin romper, y puedes contrastarla con IRIS², donde la Comisión contrata solo con Arianespace."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "UE · IRIS² · Lanzadores, 10–14 dic",
+              "title": "La Comisión reserva 22 lanzamientos de Ariane 6 para desplegar IRIS², su alternativa soberana a Starlink",
+              "text": "Bruselas firmó a principios de octubre una carta de acuerdo con Arianespace para 22 lanzamientos de Ariane 6, según reveló el 10 de diciembre en un seminario web Helmut Spitzl, responsable de interfaces críticas de IRIS² en la Comisión. La intención es recurrir en exclusiva a Arianespace, aunque «los acuerdos definitivos de servicios de lanzamiento aún se están negociando». Spitzl reconoció la preocupación por la escasez de capacidad de lanzamiento europea a finales de la década, pero aseguró que el acuerdo preliminar se negoció sobre el calendario de despliegue y que «para IRIS² no vemos ningún efecto», según European Spaceflight. La constelación de 348 satélites se desplegará en tres fases entre 2029 y 2032.",
+              "link": {
+                "url": "https://keeptrack.space/space-brief/space-brief-2026-12-14",
+                "source": "KeepTrack (con European Spaceflight)"
+              }
+            },
+            {
+              "kicker": "Ariane 6 · Kurú, 17–18 dic",
+              "title": "El Ariane 6 lanza el jueves Metop-SG B1, el undécimo vuelo del lanzador europeo",
+              "text": "La misión VA272 despegará el 17 de diciembre a las 21.36 hora de Kurú, la 1.36 del viernes 18 en la España peninsular, desde el Centro Espacial Guayanés. El Ariane 6, en su versión de dos aceleradores, colocará el satélite meteorológico europeo Metop-SG B1 en una órbita polar heliosíncrona a unos 800 km de altitud, en un vuelo de una hora y cinco minutos hasta la separación. Será el undécimo vuelo del nuevo lanzador y el décimo comercial: un ritmo que importa ahora que el Ariane 6 es la referencia tanto para IRIS² como para el futuro transporte tripulado europeo.",
+              "link": {
+                "url": "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1",
+                "source": "CNES"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "1,2 %",
+            "text": "Es lo que suponen los 260 millones reasignados en Roma frente a los 22.300 millones aprobados por la ESA en su ministerial de 2025. Un primer cheque pequeño para una decisión de unos 10.000 millones."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "16 dic",
+                "what": "Capilla ardiente de Maragall en el Palau (9.00–21.00) · Segunda fase del canje de prisioneros · Debate sobre el bus metropolitano en la Escola d’Art de Reus (18.00)"
+              },
+              {
+                "when": "17 dic",
+                "what": "Despedida oficial de Maragall (10.00) · Zelenski con Costa y Von der Leyen en Bruselas · Reunión del grupo de ampliación de la UE"
+              },
+              {
+                "when": "17–18 dic",
+                "what": "Consejo Europeo: préstamo a Ucrania y presupuesto 2028–2034 · Ariane 6 VA272 con Metop-SG B1 (1.36 del 18, hora peninsular)"
+              },
+              {
+                "when": "23–26 dic",
+                "what": "Constitución de las Cortes (23) · Primera tregua rusa de 48 horas, del 24 al 26"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Guarda el texto de la resolución de Roma junto a la «Call to Boost» de París: el paso de una a otra muestra cómo una declaración política se convierte en partidas, y cuánto queda aplazado a 2028. Fíjate en la doble fórmula, «capacidades autónomas» y «asociaciones internacionales más fuertes»: es el equilibrio europeo entre Artemis y la autonomía."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "La ESA licitará de inmediato la primera fase del transporte tripulado y estudiará comprarlo «como servicio», con la competencia abierta como principio. Eso abre la puerta a empresas NewSpace europeas de cápsulas y carga, no solo a los grandes integradores. Merece la pena seguir quién se presenta y con qué socios en subsistemas como soporte vital, control térmico o aviónica."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: EU Insider (15 dic), Euronews (15 dic), E3G (16 dic), Seoul Economic Daily (16 dic), SCMP y medios ucranianos sobre la declaración final (15–16 dic), Reuters vía Investing.com (dic), ABC News de Australia (16 dic, con agencias), Wikipedia Current Events con AP (15 dic), LB.ua (15 dic), Al Jazeera (14 dic), Meduza (14 dic), NewsNation (15 dic, con Reuters y AP), The Defense Post (15 dic), Kyiv Post y Evropeiska Pravda (15 dic), infoLibre (15 dic), elDiario.es (15 dic), Lanza (14 dic), La Moncloa (14 dic), 3Cat (14 dic), Diari Més (14 dic), ESA (15 dic), Space & Sky (15 dic), KeepTrack con European Spaceflight (14 dic) y CNES (dic). El balance de muertos en Kyiv es provisional; el resultado de la reunión del grupo de ampliación de la UE y la prórroga de la tregua comercial EE.UU.–China no estaban confirmados al cierre. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 16.12.2026."
+}
