@@ -1,0 +1,441 @@
+{
+  "number": 43,
+  "week": 51,
+  "date": "2026-12-17",
+  "dateLabel": "Jueves, 17 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Los Veintisiete despachan en una hora la cumbre que debía durar dos días: piden a Rusia un alto el fuego «total e incondicional», pero aplazan al 21 de enero el préstamo de 45.000 millones para Ucrania y a 2027 el presupuesto plurianual. La foto del día fue otra: la firma del tratado de libre comercio con la India.",
+      "La UDEF entra en la sede de Vox por orden de la Fiscalía Europea, que investiga a los asistentes de Jorge Buxadé en la Eurocámara, el mismo día en que el partido de Abascal se sienta por primera vez en la comisión del traspaso de poderes en la Moncloa.",
+      "El consejero delegado de Eutelsat promete que IRIS² será una alternativa «de grado militar» a Starshield, aunque sus primeros satélites no volarán hasta 2029. Esta noche, el Ariane 6 lanza su undécimo vuelo."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Consejo Europeo · Bruselas, 16 dic · Ucrania · UE",
+        "title": "Una cumbre de una hora: la UE pide a Putin un alto el fuego, pero deja el dinero de Ucrania para enero",
+        "dek": "Con Zelenski en la sala y Modi a la mesa, los líderes europeos encogieron a una sola sesión el Consejo Europeo de diciembre. Hubo mensaje político, sanciones y un tratado comercial histórico; no hubo préstamo ni presupuesto.",
+        "body": [
+          "La cita, que en principio iba a ocupar jueves y viernes para negociar el próximo marco financiero plurianual, se celebró el miércoles y duró en torno a una hora. Las conclusiones piden a Moscú, como «primer paso», un alto el fuego energético y, después, un alto el fuego «total e incondicional»; repiten que no habrá negociaciones que afecten a la seguridad europea «sin Europa» y ofrecen contribuir a garantías de seguridad «sólidas y creíbles» para Kyiv. Los líderes celebraron el acuerdo sobre el <b style=\"font-weight: 600;\">vigésimo segundo paquete de sanciones</b> contra Rusia y reclamaron más medidas contra su flota en la sombra. En adhesión, aspiran a abrir antes de que acabe el año los dos últimos bloques de negociación con Ucrania y Moldavia: agenda verde y recursos, agricultura y cohesión.",
+          "El dinero se queda para después. La decisión sobre el nuevo préstamo de 45.000 millones de euros que propuso la Comisión —31.700 millones para la industria de defensa y hasta 13.300 millones de apoyo presupuestario en 2027, según h.ua— pasa a la próxima reunión, el 21 de enero; Hungría, Chequia y Eslovaquia ya han anunciado que no participarán en él. El presupuesto 2028–2034 también se aplaza a 2027. Zelenski, que llegó a Bruselas tras quedarse fuera del G20 de Miami, pidió acelerar la entrega de interceptores de misiles, aviones de combate y material para la Fuerza Aérea, y hoy a las 9.00 se reúne con Costa y Von der Leyen. Preguntado por qué la UE aceptó en Doral una declaración que no nombra la guerra, Costa respondió que «la voz de Ucrania estuvo presente»."
+        ],
+        "quote": {
+          "text": "La UE apoya a Ucrania política, militar y financieramente, y seguirá haciéndolo tanto tiempo como sea necesario.",
+          "author": "António Costa, presidente del Consejo Europeo · Bruselas, 16 de diciembre, según h.ua"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Europa_building_2024.jpg/1280px-Europa_building_2024.jpg",
+          "alt": "Fachada del edificio Europa, sede del Consejo Europeo en Bruselas, con su estructura acristalada y el farol interior",
+          "credit": "Cbliu / Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "El edificio Europa, sede del Consejo Europeo en Bruselas, en 2024. La cumbre de diciembre, prevista para dos días, se cerró ayer en una sola sesión."
+        },
+        "link": {
+          "url": "https://herqles.com/2026/12/17/cumbre-ue-alto-fuego-prestamo-ucrania/",
+          "source": "HerQles"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "1 hora",
+              "label": "duró la cumbre de Bruselas, que estaba convocada para el jueves y el viernes"
+            },
+            {
+              "value": "45.000 M€",
+              "label": "préstamo para Ucrania en 2027 cuya decisión se aplaza al 21 de enero; Hungría, Chequia y Eslovaquia no participarán"
+            },
+            {
+              "value": "502",
+              "label": "prisioneros por cada lado liberados el miércoles; más de 2.000 en dos días, el mayor canje de la guerra"
+            },
+            {
+              "value": "2.000 M",
+              "label": "de personas en el mercado común que crea el tratado de libre comercio UE–India, firmado ayer en Bruselas"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Mucho mensaje, poca caja",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Tras el G20 de Doral, donde Trump repartió la culpa de la guerra entre Putin y Zelenski, Europa necesitaba enseñar unidad. La consiguió en el texto —alto el fuego, garantías, sanciones, ampliación— y en la imagen de Zelenski en Bruselas. Pero las dos decisiones que cuestan dinero, el préstamo de 2027 y el presupuesto de siete años, siguen bloqueadas, y el préstamo nace ya sin tres Estados miembros. La firma con la India fue el único resultado tangible del día."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El 21 de enero es la nueva fecha clave para la financiación de Ucrania, en un invierno en que Kyiv depende de ella para pagar defensa y servicios. Antes, atentos a las pausas rusas de Navidad (24–26 de diciembre), a la tercera fase del canje, que Arajamia cifra en unas 700 personas antes de fin de año, y a si la apertura de los dos últimos bloques de adhesión llega de verdad antes del 31 de diciembre."
+            }
+          ],
+          "key": "Para tu TFG, fíjate en la fórmula «nada sobre la seguridad europea sin Europa»: es la misma lógica que la UE aplica al espacio con IRIS² y con el transporte tripulado aprobado en Roma. La diferencia la marca la financiación: sin presupuesto plurianual, la autonomía estratégica se queda en declaración."
+        },
+        {
+          "type": "chart",
+          "title": "Irán, asfixiado por el bloqueo: exportaciones de petróleo por mar",
+          "note": "Millones de barriles diarios",
+          "bars": [
+            {
+              "label": "Antes de la guerra",
+              "value": 1.8,
+              "display": "1,8 M b/d"
+            },
+            {
+              "label": "Media de mayo a agosto de 2026",
+              "value": 0.3,
+              "display": "≈0,3 M b/d (−83 %)",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuente: FMI, citado por Al Jazeera (16 dic). La inflación iraní supera el 80 % desde hace siete meses y el rial ha perdido cerca del 60 % frente al dólar en un año."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Irán · EE.UU. · Golfo, 15–16 dic",
+              "title": "Teherán dice que ya ha empezado a «romper» el bloqueo naval de EE.UU., pero los analistas dudan de que pueda",
+              "text": "Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional, afirmó el martes que las Fuerzas Armadas tienen órdenes de romper el bloqueo de los puertos del sur de Irán, con pasos que seguirán un «calendario predeterminado» que no detalló, y advirtió a cualquier buque estadounidense que se acerque: «Atacaremos sus barcos sin ninguna duda». Washington impuso el bloqueo en abril, lo levantó en junio por un entendimiento provisional y lo restableció el 14 de julio; el Mando Central asegura haber desviado 170 buques comerciales desde entonces. Para Mehran Kamrava, de Georgetown en Catar, «es obvio» que Irán no tiene la potencia de fuego para romperlo; Rob Geist Pinfold, del King’s College, espera una guerra «por debajo del umbral» que encarezca el bloqueo, como el ataque con drones contra la base kuwaití de Ali Al Salem. Catar intensifica su mediación.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Ucrania · Canje y ataques, 16 dic",
+              "title": "Segunda fase del mayor canje de la guerra, con siete muertos en Kyiv y nuevos ataques contra la red eléctrica",
+              "text": "Rusia y Ucrania intercambiaron el miércoles 502 prisioneros por cada lado en el paso fronterizo de Novaya Guta, entre Bielorrusia y Ucrania: más de 2.000 personas en dos días, dentro de un acuerdo de unos 3.400 cerrado en Abu Dabi con mediación estadounidense. «Hoy es un gran avance», dijo Jared Kushner en el aeropuerto de Gómel. El delegado ucraniano Davyd Arajamia anunció un preacuerdo para otro canje de unas 700 personas antes de fin de año. Mientras, al menos siete personas murieron en los ataques con misiles contra Kyiv, y otras cuatro en Dnipropetrovsk, Zaporiyia y Kirovohrad. El Ministerio de Defensa ruso dijo haber atacado una subestación eléctrica en Kyiv y una refinería en Sumy.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+                "source": "Al Jazeera, con AP y Reuters"
+              }
+            },
+            {
+              "kicker": "Ucrania · Entrevista con Reuters, 16 dic",
+              "title": "Zelenski: Rusia no ha logrado «ni una ofensiva con éxito» en 2026 y él «nunca» irá a Moscú",
+              "text": "El presidente ucraniano sostiene que las bajas rusas superan las 50.000 al mes entre muertos y heridos graves —quizá entre 52.000 y 54.000— y que Moscú sigue teniendo como objetivo principal el resto del Donbás, cuya defensa será la tarea prioritaria del comandante en jefe, Mijailo Drapati, en 2027. Desmintió que las tropas rusas estén a 2 kilómetros de Zaporiyia: la distancia, dijo, es de 22 o 23. Aceptaría un alto el fuego en la línea actual solo con garantías de seguridad fiables, porque Putin podría volver a atacar «en uno o dos años». Rechazó retirarse del Donbás y viajar a Moscú, como le pidió Trump la semana pasada: «Es como decir que él debería venir a Kyiv».",
+              "link": {
+                "url": "https://www.kyivpost.com/post/93081",
+                "source": "Kyiv Post"
+              }
+            },
+            {
+              "kicker": "UE · India · Comercio, 16 dic",
+              "title": "La UE y la India firman en Bruselas su tratado de libre comercio, diecinueve años después de empezar a negociarlo",
+              "text": "Es el mayor acuerdo comercial que han firmado nunca las dos partes. Según el Gobierno indio, el 99,5 % de sus exportaciones a Europa tendrá acceso preferente; Bruselas calcula que más del 90 % de sus envíos a la India verán rebajados o suprimidos los aranceles, con un ahorro de unos 4.000 millones de euros al año. La India protege lácteos, cereales, aves y soja. «En tiempos como estos, los socios tienen que estar juntos», dijo Von der Leyen. Modi llegó a Bruselas tras cerrar en Miami un acuerdo provisional con EE.UU. y otro de libre comercio con Canadá. El texto debe pasar aún por el Parlamento Europeo.",
+              "link": {
+                "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+                "source": "The Wire"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Ucrania · G20, 15 dic",
+              "title": "Trump señaló a Zelenski, y no a Putin, como el principal obstáculo para la paz en un almuerzo con los europeos",
+              "text": "Según The Washington Post, recogido por Evropeiska Pravda, el presidente estadounidense describió en privado las exigencias de Zelenski como «demasiado radicales». En público fue en la misma línea: «Hacen falta dos para bailar el tango […], Zelenski también tiene que trabajar en ello». Trump anunció además que Rusia y Ucrania habían aceptado la pausa adicional del 24 al 26 de diciembre. Zelenski respondió desde Bruselas que solo la presión sobre Rusia puede acabar con la guerra.",
+              "link": {
+                "url": "https://www.eurointegration.com.ua/eng/news/2026/12/15/7252151/",
+                "source": "Evropeiska Pravda"
+              }
+            },
+            {
+              "kicker": "Israel · Gobierno Eisenkot, 16 dic",
+              "title": "El nuevo Gobierno israelí aprueba sus primeros asentamientos mientras Lapid y Kallas prometen recomponer la relación con la UE",
+              "text": "Una semana después de su investidura, el Ejecutivo de Gadi Eisenkot dio luz verde por primera vez a nueva construcción en asentamientos de Cisjordania, lo que le valió críticas de Erdogan. El mismo día, el ministro de Exteriores, Yair Lapid, y la alta representante de la UE, Kaja Kallas, se comprometieron a reparar las relaciones. Eisenkot prometió mano dura contra las protestas violentas en Jerusalén, donde manifestantes atacaron a conductores árabes, y su Gobierno investiga un disparo de artillería que alcanzó una posición de cascos azules de la ONU en el sur de Siria; las cifras de víctimas difieren según las fuentes.",
+              "link": {
+                "url": "https://www.timesofisrael.com/liveblog-december-16-2026/",
+                "source": "The Times of Israel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "6 días",
+        "statLabel": "faltan para que se constituyan las nuevas Cortes, el 23 de diciembre, la fecha que PP y Vox se han dado para cerrar su pacto",
+        "title": "La UDEF entra en la sede de Vox el mismo día en que el partido se estrena en el traspaso de poderes",
+        "body": [
+          "Agentes de la Unidad de Delincuencia Económica y Fiscal de la Policía Nacional acudieron a primera hora de este jueves a la sede de Vox por orden de la Fiscalía Europea, que investiga un presunto fraude con fondos comunitarios en la contratación de los asistentes del eurodiputado Jorge Buxadé, jefe de la delegación del partido en Bruselas. Según el comunicado de la Fiscalía Europea, los hechos podrían constituir delitos de fraude contra el presupuesto de la UE, malversación y falsedad documental; fuentes de la investigación citadas por The Objective añaden que se ha pedido autorización judicial para volcar dispositivos electrónicos. Un día antes, la Fiscalía Europea había pedido al Parlamento Europeo que levante la inmunidad de Buxadé.",
+          "La coincidencia es incómoda para Feijóo. Hoy se reúne por primera vez la comisión del traspaso de poderes: por el Gobierno en funciones, Félix Bolaños y el jefe de Gabinete de Sánchez, Diego Rubio; por el PP, Marta Varela y Alma Ezcurra, y por Vox, Montse Lluís, en el asiento que Feijóo ofreció a Abascal antes de cerrar el pacto. Ferraz habla de una imagen «desoladora» y vincula el registro con la sentencia de la Kitchen. La aritmética no está en duda —132 diputados del PP y 52 de Vox—, pero el contenido sí: el PP quiere un compromiso por escrito para los cuatro presupuestos de la legislatura, Vox plantea recortes de 112.000 millones y aún no decide si entrará en el Gobierno. Feijóo ha prometido publicar el programa «de la A a la Z» en cuanto se firme, y ve «muy difícil» una investidura antes de Reyes: el PP la sitúa en la segunda o la tercera semana de enero."
+        ],
+        "link": {
+          "url": "https://theobjective.com/espana/politica/2026-12-17/psoe-feijoo-vox-moncloa-policia-sede",
+          "source": "The Objective"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Dos causas judiciales en la mesa de la negociación",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "En tres días, los dos socios del próximo Gobierno han quedado señalados por los tribunales: el PP por la condena de la cúpula de Interior de Rajoy en la Kitchen, y Vox por una investigación europea que, de momento, no tiene acusados formales. El PNV pide a Feijóo «asumir responsabilidades» y el PSOE ya habla de «la coalición de la corrupción». Ninguno de los dos casos altera la mayoría absoluta, pero sí el relato con el que el PP quería llegar a la investidura."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si el Parlamento Europeo tramita con rapidez el suplicatorio de Buxadé; si el pacto PP–Vox se firma antes del 23 y cuánto «regeneración» incluye; el último Consejo de Ministros de Sánchez, el lunes 21, y la Diputación Permanente del 22, que debe convalidar el decreto de pensiones y otros cuatro."
+            }
+          ],
+          "key": "Vox llega al Gobierno con su delegación en Bruselas bajo investigación de la Fiscalía Europea, el mismo órgano que la UE creó para proteger su presupuesto. Si te interesa cómo se ejerce la soberanía compartida en la práctica, este caso es un ejemplo de manual."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Catalunya · Despedida, 17 dic",
+              "title": "Catalunya despide hoy a Pasqual Maragall en el Palau de la Generalitat",
+              "text": "A las 10.00 está previsto el acto de despedida oficial del féretro del expresident, que pone fin a tres días de actos: la recepción en el Parlament el martes, donde la Guàrdia d’Honors de los Mossos cubrió el ataúd con la senyera, y la capilla ardiente abierta a la ciudadanía el miércoles. Al Palau acudieron el martes todos los expresidentes de la Generalitat, exalcaldes de Barcelona desde Narcís Serra hasta Ada Colau y buena parte del Govern Maragall; más de 150 periodistas se acreditaron para cubrir los actos.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/catalunya/278182/funeral-pasqual-maragall-horarios-actos-despedida-barcelona.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "España · Pensiones, 15 dic",
+              "title": "El Gobierno en funciones sube un 3,5 % las pensiones de 2027 y deja cinco decretos para el último pleno de la legislatura",
+              "text": "El real decreto-ley, aprobado tras conocerse el IPC definitivo de noviembre, afecta a 10,6 millones de pensiones que cobran casi 9,6 millones de personas. Las mínimas y las no contributivas suben entre el 8,8 % y el 14,2 %, y el Ingreso Mínimo Vital, un 14,1 %. Para la pensión media de jubilación, de 1.580,6 euros, supone unos 774,5 euros más al año. La subida la fija la ley que liga las pensiones al IPC, y el PP la apoya, aunque pide que no haya indultos ni más gasto comprometido. La Diputación Permanente la convalidará el 22 de diciembre, un día antes de que se constituyan las Cortes.",
+              "link": {
+                "url": "https://www.estrelladigital.es/espana/sanchez-consejo-ministros-funciones-pensiones-decretos-diputacion-permanente-22-diciembre/20261215063000455155.html",
+                "source": "Estrella Digital"
+              }
+            },
+            {
+              "kicker": "Camp de Tarragona · Infraestructuras, 17 dic",
+              "title": "La estación del AVE del Camp cumple 20 años con más viajeros que nunca y las mismas carencias de acceso",
+              "text": "El sábado se cumplen dos décadas de la estación entre La Secuita y Perafort. Ha superado el millón de pasajeros anuales y ha entrado en el top 10 de las más usadas de España, impulsada por quienes trabajan o estudian en Barcelona y por la bajada de precios tras la liberalización de 2022. Pero sigue lejos de los núcleos urbanos y dependiente de autobuses, a la espera de mejoras de aparcamiento, alumbrado y seguridad. «Ahora es el momento de transformar los compromisos en realidades», reclama Laura Roigé, presidenta de la Cámara de Tarragona. La plataforma Dignitat a les Vies lo resume de otro modo: la estación llena «es el fracaso de Rodalies».",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Camp_de_Tarragona_%2836282954550%29.jpg/1280px-Camp_de_Tarragona_%2836282954550%29.jpg",
+                "alt": "Andenes y vías de la estación de alta velocidad del Camp de Tarragona al atardecer, con la catenaria a contraluz",
+                "credit": "Nicolas Vigier / Wikimedia Commons · CC0",
+                "caption": "Andenes de la estación del Camp de Tarragona al atardecer. Abrió en diciembre de 2006."
+              },
+              "link": {
+                "url": "https://www.diarimes.com/es/tarragona/261217/20-anos-ave-camp-usuarios-nunca-servicios-inadecuados-siempre_247282.html",
+                "source": "Diari Més"
+              }
+            },
+            {
+              "kicker": "Reus · Vivienda, 17 dic",
+              "title": "La bolsa municipal de alquiler de Reus quiere duplicar su parque hasta las 600 viviendas",
+              "text": "El servicio gestiona hoy algo más de 300 pisos, unos 120 de ellos de propietarios particulares. Para llegar a 600, el Ajuntament combinará bonificaciones del IBI a quien saque al alquiler asequible pisos vacíos —que ya soportan recargos si llevan mucho tiempo desocupados—, inmuebles municipales, convenios con otras entidades y nuevas promociones públicas que mantendrán la protección oficial de forma permanente. La concejala de Vivienda, Anabel Martínez, subraya que la bolsa ofrece gestión y acompañamiento a ambas partes. En paralelo, en la carretera de Alcolea ya se construyen 136 pisos libres, con entrega prevista a finales de 2028.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/278298/bolsa-municipal-alquiler-reus-quiere-duplicar-oferta-pisos-blindar-asequibilidad.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Tarragona · Turismo, 17 dic",
+              "title": "El Parador en el antiguo Banco de España depende de Junts en el pleno del martes",
+              "text": "La votación para ceder al Estado el edificio de la Rambla Nova 101, donde se invertirían 20 millones de euros, se aplaza al pleno extraordinario del martes por la ausencia del concejal de Junts Enric Batista tras la muerte de su hermano. El gobierno del PSC suma 12 de los 14 votos necesarios con los tres no adscritos; Vox se abstendrá y ERC, PP y ECP votarán en contra. Los hosteleros piden «perspectiva de ciudad»: «Esto no va de partidos políticos, va de Tarragona», dice Francesc Pintado, presidente de la AEHT.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278408/llamamiento-empresarial-aprobar-plan-parador-banco-espana.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "title": "Bolsa municipal de alquiler de Reus: de dónde parte y adónde quiere llegar",
+          "note": "Viviendas gestionadas",
+          "bars": [
+            {
+              "label": "De propietarios particulares (hoy)",
+              "value": 120,
+              "display": "≈120"
+            },
+            {
+              "label": "Total gestionado (hoy)",
+              "value": 300,
+              "display": "+300"
+            },
+            {
+              "label": "Objetivo del Ajuntament",
+              "value": 600,
+              "display": "600",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuente: Diari de Tarragona (17 dic), con datos de la Regidoria d’Habitatge de Reus. El Ajuntament no fija una fecha para alcanzar el objetivo."
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "Eutelsat · IRIS² · Starshield · 15–16 dic",
+        "title": "Eutelsat promete que IRIS² será la alternativa europea a Starshield, pero no antes de 2029",
+        "dek": "El consejero delegado del operador franco-británico, Jean-François Fallacher, admite que OneWeb no tiene hoy las capacidades militares de la red de SpaceX. Llegarán, dice, con la constelación soberana de la UE.",
+        "body": [
+          "En una entrevista con Reuters recogida por la prensa especializada, Fallacher describió la parte militar de IRIS² —de la que Eutelsat operará el segmento en órbita baja— como «una alternativa a Starshield», la versión gubernamental de Starlink. Esa seguridad «de grado militar» irá en la carga útil gubernamental de la constelación, valorada en 15.600 millones de euros y cuyos primeros satélites no se esperan hasta 2029. Mientras, Eutelsat ha lanzado los 32 primeros de los 669 satélites adicionales encargados para llevar OneWeb de 650 a más de 1.300 en 2030, ha vendido toda su capacidad de OneWeb a Ucrania y desarrolla terminales más pequeños y baratos: los voluminosos de OneWeb son «cosa del pasado».",
+          "El contexto es Ucrania. En octubre y noviembre, Kyiv denunció límites de velocidad en los terminales Starshield de sus fuerzas que, según sus responsables, impedían a los drones interceptores alcanzar a los Shahed; SpaceX no ha comentado. «Nosotros no somos Starshield», insistió Fallacher, que reconoció las críticas por la lentitud del proyecto: «Algunos decían que tardaba demasiado, que no se materializaba». El mensaje encaja con la decisión de la Comisión de reservar 22 lanzamientos de Ariane 6 para desplegar IRIS², pero deja abierta la pregunta que importa en Bruselas: qué usa Europa de aquí a 2029."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ariane_6_ESA-CC.jpg",
+          "alt": "Un cohete Ariane 6 en la plataforma de lanzamiento de Kurú, en la Guayana Francesa, tras la retirada de la torre móvil de servicio",
+          "credit": "ESA / M. Pedoussaut · CC BY-SA 3.0 IGO",
+          "caption": "Un Ariane 6 en Kurú durante una prueba de retirada de la torre móvil, en abril de 2024. Bruselas quiere usarlo para los 22 lanzamientos de IRIS²; esta noche despega su undécimo vuelo."
+        },
+        "link": {
+          "url": "https://political.org/2026/12/15/eutelsat-ceo-says-eus-iris%C2%B2-constellation-will-offer-a-military-grade-alternative-to-spacexs-starshield/",
+          "source": "Political.org, con Reuters"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Dos semanas intensas en la plataforma de lanzamiento",
+          "note": "Hitos espaciales previstos hasta final de año",
+          "items": [
+            {
+              "when": "17–18 dic",
+              "title": "Ariane 6 · VA272",
+              "text": "Lanza Metop-SG B1 desde Kurú a las 21.36 locales (1.36 del 18, hora peninsular).",
+              "highlight": true
+            },
+            {
+              "when": "20 dic",
+              "title": "Starship · Vuelo 16",
+              "text": "Fecha objetivo, pendiente de autorización: intento de recuperar en la torre la etapa y la nave."
+            },
+            {
+              "when": "23 dic",
+              "title": "Vega-C · VV31",
+              "text": "Seis satélites radar del programa italiano IRIDE, según el calendario del CNES."
+            },
+            {
+              "when": "NET 28 dic",
+              "title": "Artemis III",
+              "text": "La etapa central del SLS y sus aceleradores salen a la plataforma 39B para una prueba de carga de combustible."
+            },
+            {
+              "when": "2029",
+              "title": "IRIS²",
+              "text": "Primeros satélites de la constelación soberana de la UE.",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuentes: CNES (dic), Fox Weather (10 dic) y prensa especializada sobre Starship, SpaceNexus (13 dic) y Reuters vía Political.org (15 dic). Las fechas de Starship y Artemis III son objetivos, no compromisos."
+        },
+        {
+          "type": "analysis",
+          "title": "El hueco de 2029",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Europa tiene ya los tres ingredientes de su respuesta a Starlink: un programa público (IRIS²), un operador con red propia (Eutelsat-OneWeb) y un lanzador (Ariane 6). Lo que no tiene es tiempo: entre hoy y 2029, la conectividad militar segura de Ucrania —y de buena parte de los ejércitos europeos— seguirá dependiendo de decisiones tomadas en EE.UU., como demostraron los límites de velocidad de octubre y noviembre."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si la UE acelera capacidades intermedias (GovSatcom, OneWeb con cifrado europeo) para cubrir el hueco; el ritmo del Ariane 6, que necesita volar mucho más para asumir 22 lanzamientos de IRIS² sin retrasar otras misiones, y el vuelo 16 de Starship, que marca la escala de la competencia."
+            }
+          ],
+          "key": "Esta es la frase de tu TFG en una entrevista: el operador europeo reconoce que hoy no puede ofrecer lo que ofrece Starshield. Cítala junto a los límites de velocidad en Ucrania para medir la dependencia, y junto a la fecha de 2029 para medir el plazo de la autonomía."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Arianespace · Kurú, 17–18 dic",
+              "title": "El Ariane 6 lanza esta noche Metop-SG B1, el segundo satélite meteorológico europeo de nueva generación",
+              "text": "El vuelo VA272 despegará a las 21.36 hora de Kurú (1.36 del viernes en la península) en la versión de dos aceleradores, la Ariane 62. Será el undécimo vuelo del lanzador y el décimo comercial. Situará el satélite, construido por Airbus Defence and Space para la ESA y operado por EUMETSAT, en una órbita polar heliosíncrona a unos 800 kilómetros, unos 65 minutos después del despegue. Metop-SG B1 lleva cinco instrumentos y forma pareja con Metop-SG A1, que el Ariane 6 lanzó en agosto de 2025.",
+              "link": {
+                "url": "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1",
+                "source": "CNES"
+              }
+            },
+            {
+              "kicker": "NASA · Artemis, 10–13 dic",
+              "title": "La NASA prepara la prueba de carga de Artemis III y el Congreso le deja reutilizar el hardware de Gateway",
+              "text": "La etapa central del SLS y sus dos aceleradores sólidos —el «short stack», sin Orión— saldrán no antes del 28 de diciembre hacia la plataforma 39B de Kennedy para cargar hidrógeno y oxígeno líquidos y comprobar las nuevas conexiones diseñadas contra las fugas. Artemis III, ahora un ensayo de acoplamiento en órbita terrestre, está prevista para 2027. Según SpaceNexus, el Congreso aprobó una ley de financiación que permite destinar fondos de exploración a sistemas de superficie y cislunares, incluido hardware de Gateway reutilizado, y la NASA firmó el 8 de diciembre con la Agencia Espacial Italiana el acuerdo del módulo habitable multiuso.",
+              "link": {
+                "url": "https://spacenexus.us/moon/weekly/week-of-2026-12-14",
+                "source": "SpaceNexus"
+              }
+            },
+            {
+              "kicker": "SpaceX · Starbase, 10–17 dic",
+              "title": "SpaceX apunta al domingo para el vuelo 16 de Starship, con un doble intento de captura en la torre",
+              "text": "La compañía prepara el Booster 23 y la Ship 43, que ya completaron sus encendidos estáticos, para el que sería el cambio más rápido entre dos vuelos de Starship: el 15, en noviembre, devolvió por primera vez la nave a los brazos de la torre. La prensa especializada sitúa el lanzamiento el 20 de diciembre, pendiente de autorización regulatoria, con nuevos satélites Starlink V3 a bordo y el objetivo de recuperar en la torre tanto el propulsor Super Heavy como la nave.",
+              "link": {
+                "url": "https://www.foxweather.com/earth-space/starship-flight-16-countdown-spacex-rapid-turnaround-texas-kalshi",
+                "source": "Fox Weather"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "19 años",
+            "text": "Es lo que han tardado la UE y la India en firmar su tratado de libre comercio: las negociaciones empezaron en 2007, se rompieron en 2012 y se reanudaron en 2021. Lo cerraron 11 meses antes de firmarlo."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "17 dic",
+                "what": "Despedida oficial de Maragall en el Palau (10.00) · Zelenski con Costa y Von der Leyen (9.00) · Primera reunión del traspaso con Vox · Ariane 6 VA272 (1.36 del 18)"
+              },
+              {
+                "when": "19–20 dic",
+                "what": "20 años de la estación del AVE del Camp de Tarragona (19) · Fecha objetivo del vuelo 16 de Starship (20)"
+              },
+              {
+                "when": "21–23 dic",
+                "what": "Último Consejo de Ministros de Sánchez (21) · Diputación Permanente y pleno del Parador en Tarragona (22) · Constitución de las Cortes y Vega-C VV31 (23)"
+              },
+              {
+                "when": "24–26 dic",
+                "what": "Primera pausa rusa de 48 horas · Tercera fase del canje prevista antes de fin de año"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Guarda la entrevista de Fallacher como fuente primaria de la brecha de capacidades: un actor industrial europeo admite que hoy no iguala a Starshield y fija 2029 como horizonte. Cruza la cita con las conclusiones del Consejo Europeo («nada sin Europa») para mostrar la distancia entre el discurso de autonomía y los plazos reales."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Eutelsat desarrolla terminales más pequeños y baratos y necesita cubrir el hueco hasta 2029 con servicios cifrados para gobiernos. Hay espacio para empresas europeas de antenas planas, cifrado y gestión de red que se ofrezcan como capa intermedia; seguir a los proveedores del segmento de usuario de IRIS² es un buen punto de partida para prospectar."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: HerQles (17 dic), h.ua (16–17 dic), Al Jazeera con AP y Reuters (16 dic), Kyiv Post con Reuters (16 dic), The Wire (16 dic), The National (16 dic), Evropeiska Pravda con The Washington Post (15 dic), The Times of Israel (16 dic), Just Security (16 dic), The Objective (17 dic), El Confidencial Digital (15 dic), Diario de León (15 dic), Estrella Digital (15 dic), Diari de Tarragona (15–17 dic), Nació Digital (15 dic), Diari Més (17 dic), Political.org con Reuters (15 dic), CNES (dic), SpaceNexus (13 dic) y Fox Weather (10 dic). Las conclusiones oficiales del Consejo Europeo no estaban disponibles en texto legible al cierre; las cifras de víctimas del ataque israelí contra los cascos azules en Siria difieren según las fuentes, y las fechas de Starship y Artemis III son objetivos. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 17.12.2026."
+}
