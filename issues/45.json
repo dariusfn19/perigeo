@@ -1,0 +1,436 @@
+{
+  "number": 45,
+  "week": 52,
+  "date": "2026-12-24",
+  "dateLabel": "Jueves, 24 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Rusia y Ucrania estrenan 48 horas de tregua navideña, vigilada por EE.UU., tras un ataque ruso que dejó al menos 15 muertos. Finlandia derriba un objeto llegado del este, y Washington y Pekín alargan seis meses su tregua comercial.",
+      "Las nuevas Cortes echan a andar con mayoría de PP y Vox: Cayetana Álvarez de Toledo preside el Congreso y Feijóo apunta a la semana del 11 de enero para su investidura, sin saber aún si Vox entrará en el Gobierno.",
+      "SpaceX recupera por primera vez un Starship entero y, un día después, admite que frenó Starlink en Ucrania: la misma empresa que abarata la órbita decide quién la usa y para qué."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Rusia · Tregua de Navidad, 24 dic",
+        "title": "Ucrania amanece en silencio: empieza la tregua de Navidad tras una jornada de bombardeos masivos",
+        "dek": "La pausa de 48 horas mediada por Washington arrancó anoche y, según las primeras crónicas, parecía mantenerse. Zelenski pide que dure dos semanas; Moscú no ha movido sus condiciones para acabar la guerra.",
+        "body": [
+          "La tregua entró en vigor el miércoles a las 22.01, hora peninsular, y debe durar <b style=\"font-weight: 600;\">hasta el final del 25 de diciembre</b>. Es la primera de las tres pausas pactadas tras las llamadas de Trump a Putin y a Zelenski del 11 de diciembre; las otras dos coincidirán con Año Nuevo y con la Navidad ortodoxa. En las horas previas, Rusia lanzó unos 80 misiles y más de 200 drones, sobre todo contra Kyiv y Zaporiyia. El balance varía según el recuento: al menos 15 muertos y 66 heridos según las autoridades locales citadas por <em>The Kyiv Independent</em>, al menos 20 muertos según Al Jazeera. En Zaporiyia murieron una madre y sus dos hijas, de 11 y 13 años. En Kyiv ardió la sede del Comité Internacional de la Cruz Roja y quedó dañado un edificio con personal diplomático canadiense. Moscú dice haber derribado más de 850 drones ucranianos.",
+          "La novedad respecto a treguas anteriores es que esta vez hay un árbitro. El Mando Europeo de EE.UU. coordina un mecanismo de vigilancia en el que participan la inteligencia militar ucraniana (HUR) y la rusa (GRU), y que emitirá informes varias veces al día, según el negociador David Arajamia. Las dos partes han avisado de que responderán a cualquier violación. Y el fondo no cambia: Rusia sigue rechazando un alto el fuego completo y exige que Ucrania entregue las zonas de Donetsk y Lugansk que no ha logrado conquistar."
+        ],
+        "quote": {
+          "text": "Sería mejor no volver a la guerra después de estas treguas. Ucrania está dispuesta a acabar la guerra, y Rusia también debe estarlo.",
+          "author": "Volodímir Zelenski · Presidente de Ucrania"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Shopping_center_in_Zaporizhzhia_after_Russian_attack%2C_2026-09-21_%2801%29.jpg/1280px-Shopping_center_in_Zaporizhzhia_after_Russian_attack%2C_2026-09-21_%2801%29.jpg",
+          "alt": "Dos bomberos apagan de noche el incendio de un centro comercial en Zaporiyia",
+          "credit": "Servicio Estatal de Emergencias de Ucrania / Wikimedia Commons · CC BY 4.0",
+          "caption": "Un centro comercial de Zaporiyia arde tras un ataque ruso anterior, el 21 de septiembre de 2026. La ciudad fue una de las más castigadas en las horas previas a la tregua."
+        },
+        "link": {
+          "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+          "source": "The Kyiv Independent"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "48 h",
+              "label": "dura cada una de las tres treguas: Navidad, Año Nuevo y Navidad ortodoxa (del 5 al 7 de enero)"
+            },
+            {
+              "value": "+10.000",
+              "label": "violaciones rusas denunció Ucrania en la tregua de Pascua de abril, que duró 32 horas y no tuvo vigilancia eficaz"
+            },
+            {
+              "value": "11",
+              "label": "buques han ardido en dos días al chocar con minas junto a Ormuz, según el ejército iraní; sin confirmación independiente"
+            },
+            {
+              "value": "6 meses",
+              "label": "se alarga la tregua comercial entre EE.UU. y China, que ahora vence el 10 de julio de 2027"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Una tregua con árbitro, pero sin proceso de paz",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Las negociaciones de Abu Dabi han dado resultados concretos —el mayor canje de prisioneros de la guerra y ahora tres pausas con fecha—, pero ninguno toca el territorio ni las garantías de seguridad. Trump necesita enseñar avances y ha llamado a la tregua «un paso hacia la paz»; Putin evitó decir en su rueda de prensa anual cuándo podría acabar la guerra. El papel de Europa sigue siendo de espectadora: Kallas avisa de que «el mundo estará mirando», pero el mecanismo de control es estadounidense."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Primero, si los informes del Mando Europeo se hacen públicos y a quién señalan: serán la primera medida compartida de quién incumple. Segundo, qué pasa entre el 26 y el 31 de diciembre, cuando se puede volver a disparar. Tercero, la propuesta de Zelenski de enlazar las tres pausas hasta el 7 de enero. Y el 21 de enero, la cumbre europea que debe decidir el préstamo a Ucrania."
+            }
+          ],
+          "key": "Para tu TFG, fíjate en quién vigila: verificar una tregua exige satélites, sensores e inteligencia, y quien los pone fija el relato. Europa no tiene hoy un papel propio en ese mecanismo; es la autonomía estratégica vista desde el lado de la verificación."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Finlandia · Flanco oriental, 23 dic",
+              "title": "Finlandia derriba un objeto llegado del este, en el que sería su primer disparo contra un blanco hostil en casa desde la Segunda Guerra Mundial",
+              "text": "Cazas finlandeses siguieron durante más de 30 minutos un aparato no tripulado que había cruzado la frontera oriental y lo abatieron poco antes del mediodía sobre Havukkamäki, una zona casi deshabitada del centro del país. No hubo heridos. El comandante de la Fuerza Aérea, Timo Herranen, dijo que no puede confirmar «si era un dron o un misil», y Helsinki tampoco ha dicho quién lo lanzó: en marzo cayeron en el sureste drones ucranianos desviados por interferencias rusas. La Guardia de Fronteras investiga una posible violación del espacio aéreo y está en contacto con su homóloga rusa. Un día antes, el ministro de Defensa, Antti Häkkänen, había anunciado que Finlandia se suma a la defensa aérea y antimisiles integrada de la OTAN.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Irán · EE.UU. · Golfo, 23–24 dic",
+              "title": "Más petroleros en llamas junto a Ormuz mientras Trump descarta un ataque inmediato contra Irán",
+              "text": "El ejército iraní afirma que cuatro petroleros más se incendiaron esta madrugada al chocar con minas y eleva a 11 los buques afectados en dos días; los acusa de ocultar su posición y saltarse las normas de paso. Son cifras de parte, sin confirmar. EE.UU. inutilizó con munición de precisión el mercante «Ken G», de bandera panameña, por intentar burlar el bloqueo, y tres petroleros fueron atacados con drones al sur de Basora: una fuente de seguridad iraquí dijo que se habían parado las exportaciones, pero el Gobierno lo niega. Tras reunirse el martes con el primer ministro israelí, Gadi Eisenkot, Trump aseguró que «no hay ningún plan inmediato» contra Teherán, y el Brent cayó más de un 3 %, hasta rondar los 90 dólares.",
+              "link": {
+                "url": "https://middleeastmonitor.com/20261224-iran-says-4-more-oil-tankers-caught-fire-after-striking-sea-mines-near-strait-of-hormuz",
+                "source": "Middle East Monitor, con Anadolu"
+              }
+            },
+            {
+              "kicker": "EE.UU. · China · Comercio, 23–24 dic",
+              "title": "Washington y Pekín prorrogan seis meses su tregua comercial, a dos semanas de que venciera",
+              "text": "El acuerdo expiraba el 10 de enero y Trump y Xi se habían marchado del G20 de Doral sin renovarlo. Ahora durará hasta el 10 de julio de 2027. El secretario del Tesoro, Scott Bessent, y el representante comercial, Jamieson Greer, dicen que así se evita una «perturbación innecesaria» mientras EE.UU. recupera industrias críticas; el Ministerio de Comercio chino habla de «certidumbre y estabilidad». La tregua congela la escalada que en 2025 llevó los aranceles al 145 % y al 125 %, pero no resuelve la pelea por los chips avanzados. Para Europa es un respiro a medias: evita otro choque global, aunque la deja fuera de la mesa.",
+              "link": {
+                "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "UE · Israel · Bruselas, 23 dic",
+              "title": "Bruselas pacta con Eisenkot una hoja de ruta para rehacer la relación, sin plazos ni exigencias sobre Gaza",
+              "text": "La Comisión justifica el giro por la decisión israelí de volver a aplicar la detención sin juicio a colonos violentos en Cisjordania, que el Gobierno de Netanyahu había dejado de usar con ellos en 2024 pero mantenía para los palestinos. La UE invitará al ministro de Exteriores, Yair Lapid, reactivará los subcomités del acuerdo de asociación y revisará los fondos congelados en 2025. Israel se declara «dispuesto» a avanzar en el plan de 20 puntos para Gaza y a dejar entrar material para agua y saneamiento. Según el diario <em>Ara</em>, el texto no fija plazos, no prevé consecuencias si se incumple y no pide el fin de los ataques en la Franja.",
+              "link": {
+                "url": "https://en.ara.cat/international/the-eu-agrees-roadmap-with-the-new-government-of-israel-without-demanding-it-the-end-of-the-attacks-in-gaza_1_5952649.html",
+                "source": "Ara"
+              }
+            },
+            {
+              "kicker": "Naciones Unidas · Nueva York, 23 dic",
+              "title": "Catherine Pollard jura el cargo y será la primera mujer al frente de la ONU, aunque solo por dos meses",
+              "text": "La Asamblea General aprobó por aclamación la propuesta unánime del Consejo de Seguridad: la guyanesa dirigirá la organización del 1 de enero al 28 de febrero. Su presidente, Khalilur Rahman, subrayó que es «una medida única» que «no sienta precedente» y dijo que tendrá toda la autoridad del cargo, algo que la resolución del Consejo no aclara: la nombra encargada, no secretaria general en funciones. El texto señala además que no será considerada para el puesto definitivo. «No puede ser un periodo de interrupción en nuestro trabajo», dijo Pollard. Guterres se marcha el día 31 sin que los cinco permanentes se hayan puesto de acuerdo tras once votaciones.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Serbia · Cambio de Gobierno, 23–24 dic",
+              "title": "El movimiento estudiantil serbio elige a un exgobernador del banco central para gobernar tras Vučić",
+              "text": "Dejan Šoškić, economista de 59 años, ha recibido el encargo de formar Gobierno dos meses después de la victoria de la Lista Estudiantil, que tiene 140 de los 250 escaños. Aún no ha presentado programa, pero el movimiento quiere centrarse en la corrupción y el Estado de derecho, y falta el voto del Parlamento. Hereda una crisis inmediata: la explosión del 12 de diciembre en la fábrica de TNT de Barič, cerca de Belgrado, que ha causado 20 muertos. <em>The New York Times</em> publicó que la inteligencia estadounidense la atribuye al GRU ruso; el Kremlin lo niega «categóricamente», y Serbia, que no descarta el sabotaje, ha pedido ayuda a Eurojust. La causa sigue sin establecerse.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "China · Taiwán · Indo-Pacífico, 23–24 dic",
+              "title": "Pekín lanza una segunda operación «policial» al este de Taiwán en respuesta a Japón y Filipinas",
+              "text": "El Ministerio de Transporte chino inició el miércoles una operación de control marítimo y ejercicios de rescate en aguas al este de la isla, según la televisión estatal CCTV. Pekín la presenta como respuesta «necesaria» al anuncio de Tokio y Manila de negociar sus límites marítimos en esa zona. La primera, del 6 al 10 de junio, terminó con 198 buques inspeccionados. La clave está en quién la ejecuta: autoridades civiles de seguridad marítima, no la Armada. Es una forma de ejercer jurisdicción paso a paso, sin cruzar un umbral militar que pudiera provocar la respuesta de EE.UU. o Japón.",
+              "link": {
+                "url": "https://www.koreatimes.co.kr/world/20261224/china-launches-maritime-enforcement-east-of-taiwan",
+                "source": "The Korea Times"
+              }
+            },
+            {
+              "kicker": "Yemen · Arabia Saudí, 23–24 dic",
+              "title": "Los hutíes atacan refinerías saudíes y estrechan el cerco sobre Taiz",
+              "text": "El grupo aliado de Irán reivindicó ataques contra la refinería de Yanbu, en el mar Rojo, y contra instalaciones energéticas en Riad; Arabia Saudí dice haber interceptado un misil balístico y cuatro drones. En Saná, los bombardeos del miércoles alcanzaron fábricas, mercados y viviendas, con decenas de víctimas. Según la ONU, un millón de personas están atrapadas en Taiz sin suministros básicos. La guerra civil, reactivada en julio al calor del conflicto con Irán, ha matado este año al menos a 13.000 personas, frente a 3.000 en 2025, según el observatorio ACLED.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+                "source": "Al Jazeera"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "186",
+        "statLabel": "votos para Cayetana Álvarez de Toledo, nueva presidenta del Congreso, con el apoyo de PP, Vox y UPN",
+        "title": "PP y Vox estrenan su mayoría: Álvarez de Toledo preside el Congreso y Vox se queda la vicepresidencia primera",
+        "body": [
+          "Las Cortes de la XVI legislatura quedaron constituidas ayer con el primer acuerdo en votos de la nueva mayoría. En la Mesa del Congreso, Pepa Millán (Vox) será vicepresidenta primera, seguida de Francina Armengol y Rafael Simancas (PSOE) y Jaime de Olano (PP). ERC entra por primera vez en el órgano que gobierna la Cámara, con Inés Granollers en una secretaría cedida por los socialistas. En el Senado repite Pedro Rollán (PP), con Enrique García-Máiquez (Vox) y María Jesús Montero (PSOE) como vicepresidentes.",
+          "Álvarez de Toledo prometió «regeneración» y una reforma «vigorosa» del Reglamento: más control al Gobierno, menos decretos y debate obligatorio de Presupuestos cada año. Su defensa del español como «lengua común» abrió el primer choque: Armengol considera un «error enorme» eliminar los derechos lingüísticos de los diputados, y Gabriel Rufián avisó de que ERC «desobedecerá» si se retiran los pinganillos de traducción."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Madrid_-_Hemiciclo_del_Congreso_-_141203_100858.jpg/1280px-Madrid_-_Hemiciclo_del_Congreso_-_141203_100858.jpg",
+          "alt": "Tribuna presidencial del hemiciclo del Congreso de los Diputados, con el tapiz del escudo de España bajo un dosel rojo",
+          "credit": "Barcex / Wikimedia Commons · CC BY-SA 3.0",
+          "caption": "La tribuna de la Presidencia en el hemiciclo del Congreso, en una imagen de archivo de 2014."
+        },
+        "link": {
+          "url": "https://theobjective.com/espana/politica/2026-12-23/constitucion-nuevas-cortes-pp-vox/directo/",
+          "source": "The Objective"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Lo que falta para que haya Gobierno",
+          "note": "Fechas confirmadas y previstas",
+          "items": [
+            {
+              "when": "28 dic",
+              "title": "Consultas del Rey, primer día",
+              "text": "UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio pasan por la Zarzuela."
+            },
+            {
+              "when": "29 dic",
+              "title": "Consultas, segundo día",
+              "text": "Abascal (10.00), Armengol (11.00) y Feijóo (12.00). Después, el Rey propondrá candidato."
+            },
+            {
+              "when": "1–15 ene",
+              "title": "Pacto PP–Vox",
+              "text": "Vox prevé anunciar entonces el programa y si entra o no en el Gobierno."
+            },
+            {
+              "when": "11–17 ene",
+              "title": "Investidura de Feijóo",
+              "text": "Semana que maneja el líder del PP. Aún sin fecha oficial.",
+              "highlight": true
+            },
+            {
+              "when": "21–22 ene",
+              "title": "Consejo Europeo",
+              "text": "Presupuesto de la UE 2028–2034 y préstamo a Ucrania, con el nuevo presidente recién llegado."
+            }
+          ],
+          "footnote": "Fuentes: Europa Press y Última Hora (23 dic)."
+        },
+        {
+          "type": "analysis",
+          "title": "El reparto de la Mesa adelanta el del Gobierno",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La Mesa decide qué se tramita, a qué ritmo y con qué reglas, así que ayer se repartió poder real. PP y Vox han copiado el método que usaron este año en Extremadura, Aragón, Castilla y León y Andalucía: primero las políticas, después los cargos. Vox ya se comporta como fuerza de gobierno —se ha sentado en el centro del hemiciclo, separado del PP, y estrena portavoz, Carlos Hernández Quero— sin haberse comprometido a serlo."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si Abascal da el paso: «Donde esté Vox estaré yo», dijo ayer, sin aclarar si será en el Consejo de Ministros. La duda pesa fuera: Feijóo llegaría a su primera cumbre europea apenas una semana después de tomar posesión, con el presupuesto de la UE y Ucrania sobre la mesa y un socio con posiciones propias en ambos asuntos."
+            }
+          ],
+          "key": "Para tu zona, el dato que cuenta es quién ocupará Transportes, Industria y Turismo: de esos ministerios dependen Bellissens, la intermodal y el Parador. Y para tu TFG, qué ministerio se queda con la Agencia Espacial Española y la contribución a la ESA."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Catalunya · Balance de año, 22 dic",
+              "title": "Illa renuncia a presentar nuevos presupuestos y promete ser «radical» en la defensa del autogobierno",
+              "text": "El president estirará las cuentas de 2026, en principio hasta mediados de 2028, porque le dan «un marco de estabilidad»; el Govern ya ha aprobado la prórroga técnica. Solo volvería a negociar si el nuevo Ejecutivo central mejora la financiación, algo que él mismo ve difícil. ERC tampoco tiene prisa: Oriol Junqueras no ve sentido a unos presupuestos sin los 4.700 millones adicionales que preveía el modelo pactado, y apuesta por suplementos de crédito. Illa advirtió a Feijóo de que recentralizar sería «un error grave», pero le ofreció diálogo. También anunció que irá a la Conferencia de Seguridad de Múnich, en febrero.",
+              "link": {
+                "url": "https://www.elnacional.cat/ca/politica/salvador-illa-serem-radicals-en-defensa-autogovern-catalunya-ho-aviso_1743942_102.html",
+                "source": "ElNacional.cat"
+              }
+            },
+            {
+              "kicker": "Camp de Tarragona · Inversiones, 22–24 dic",
+              "title": "Reus y Tarragona piden a Feijóo que no frene Bellissens, la playa de vías ni el Parador",
+              "text": "Sandra Guaita y Rubén Viñuales, ambos del PSC, reclaman que el cambio de Gobierno no obligue a empezar de cero. Guaita quiere viajar a Madrid en cuanto haya Ejecutivo para defender la estación de Reus-Bellissens, la intermodal y los 46.000 m² de la playa de vías, donde el Ajuntament plantea zonas verdes, equipamientos y vivienda protegida. En Tarragona, el pleno aprobó el martes ceder al Estado el antiguo Banco de España para el Parador gracias a Junts, pero el PP votó en contra, y son 20 millones de inversión estatal. En sentido contrario, Feijóo se comprometió en campaña a tramitar la prolongación de Ascó y Vandellòs si el Consejo de Seguridad Nuclear lo avala.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278930/pp-vox-arrancan-legislatura-retos-parador-bellissens-nucleares.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Tarragona · Riesgo de inundación, 24 dic",
+              "title": "Los nuevos mapas de la ACA colocan a Tarragona entre los municipios con más zona inundable añadida",
+              "text": "La Agència Catalana de l’Aigua ha identificado 11 tramos más de ríos y rieras con riesgo: 165,3 kilómetros y 1.330 hectáreas, de las que 338 son suelo urbanizado. Solo Barcelona y l’Hospitalet suman más superficie nueva que Tarragona. En el Camp entra también el Francolí a su paso por l’Espluga, junto al río Sec. El cambio se debe en parte a modelos que simulan cómo se extiende el agua por el terreno. Protecció Civil calcula que cerca de un millón de personas viven en zonas inundables en Catalunya. Los mapas servirán de base a los planes de gestión de 2028 a 2033.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278953/tarragona-municipios-suman-zonas-inundables-nuevos-mapas-aca.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · Sant Josep Obrer, 22–24 dic",
+              "title": "Apagones casi diarios en un barrio de Reus donde más de la mitad de los contadores revisados estaban pinchados",
+              "text": "Vecinos al corriente de pago denuncian cortes de luz desde principios de noviembre, sobre todo al anochecer, por segundo invierno seguido. En un operativo de los Mossos y la Guàrdia Urbana el martes, los técnicos de Endesa hallaron fraude en 19 de los 37 suministros inspeccionados, con 239.257 kWh sustraídos, el consumo anual de 68 viviendas. Hay 16 personas identificadas. La compañía admite que el problema es «endémico» en la zona. Los vecinos, algunos con familiares enfermos y calefacción eléctrica, recuerdan que también hay muchas familias vulnerables y piden una solución.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/278919/veins-reus-denuncien-frau-electric-els-deixa-sense-llum-gairebe-dia-fred-horrible.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "SpaceX · Starbase, Texas · 21–22 dic",
+        "title": "Starship vuelve entero: SpaceX recupera por primera vez un cohete orbital completo",
+        "dek": "La torre atrapó el propulsor a los seis minutos y medio del despegue y la nave, casi un día después. Falta lo más difícil: volver a lanzarlos.",
+        "body": [
+          "El vuelo 16 despegó el lunes con un día de retraso por una fuga en la plataforma. El propulsor Super Heavy regresó a los brazos de la torre pese a que uno de sus tres motores centrales no encendió en el frenado. La nave alcanzó la órbita, desplegó 24 satélites Starlink V3 —tres de ellos con cámaras para inspeccionar el escudo térmico— y fue capturada el martes, 22 horas y 32 minutos después del lanzamiento. SpaceX ya había atrapado las dos partes, pero nunca en la misma misión. Elon Musk lo llamó «el avance fundamental» para hacer la vida multiplanetaria.",
+          "Recuperar no es reutilizar: <b style=\"font-weight: 600;\">ninguna nave Starship ha volado dos veces</b>, aunque Musk asegura que ambas etapas están en buen estado y volverán a volar. La prueba decisiva para la Luna es otra, el trasvase de combustible criogénico entre dos naves en órbita, previsto para los próximos meses. Sin él, el Starship lunar no puede salir de la órbita terrestre, y nadie lo ha hecho a esa escala. SpaceX prepara además su primer lanzamiento desde Florida, que podría llegar en enero."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/SpaceX_Starbase_launch_facility_%2851438071556%29.jpg/1280px-SpaceX_Starbase_launch_facility_%2851438071556%29.jpg",
+          "alt": "Instalaciones de lanzamiento de Starbase vistas a distancia, con un prototipo de Starship, depósitos, grúas y la torre de lanzamiento",
+          "credit": "Lars Plougmann / Wikimedia Commons · CC BY-SA 2.0",
+          "caption": "Starbase, en Texas, en septiembre de 2021, con la torre de lanzamiento a la derecha, todavía en construcción."
+        },
+        "link": {
+          "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+          "source": "Scientific American"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Lo que promete la reutilización total",
+          "note": "Coste de poner un kilo en órbita baja, en dólares",
+          "bars": [
+            {
+              "label": "Falcon 9 (hoy)",
+              "value": 3000,
+              "display": "≈ 3.000 $"
+            },
+            {
+              "label": "Starship reutilizable (estimación académica)",
+              "value": 1000,
+              "display": "≈ 1.000 $",
+              "highlight": true
+            },
+            {
+              "label": "Starship según Musk (objetivo, tramo alto)",
+              "value": 200,
+              "display": "100–200 $"
+            }
+          ],
+          "footnote": "Fuente: Scientific American (22 dic 2026); la estimación académica es de un estudio publicado este año en PNAS Nexus. Las cifras de Starship son proyecciones, no precios."
+        },
+        {
+          "type": "analysis",
+          "title": "El mismo proveedor lanza, conecta y pone las reglas",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "En dos días, SpaceX ha enseñado las dos caras de su poder. El martes, una ventaja técnica que ningún competidor tiene: Falcon 9 y New Glenn todavía pierden su etapa superior. El miércoles, un comunicado en el que explica por qué limitó Starlink en Ucrania en plena guerra. En Europa, mientras, el Ariane 6 ha vuelto a aplazar Metop-SG B1, ahora a principios de enero, por un problema en los medios de tierra, y ha arrastrado al Vega-C."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Si el coste por kilo baja de verdad, la distancia con Europa dejará de ser solo de cadencia y pasará a ser de precio. El argumento europeo no podrá ser que Ariane es más barato, sino que es propio. Para Artemis, el éxito acerca el aterrizador de SpaceX, pero el calendario sigue colgado del repostaje en órbita: el alunizaje no tripulado se espera para 2028 y el tripulado, en Artemis IV, para más tarde ese año."
+            }
+          ],
+          "key": "Aquí tienes el dilema central de tu TFG en 48 horas: cuanto mejor y más barato es el proveedor estadounidense, más cuesta justificar la autonomía por precio, y más fácil resulta justificarla por control. La cita de SpaceX sobre Ucrania vale como prueba documental."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Starlink · Ucrania · Dependencia orbital, 23 dic",
+              "title": "SpaceX reconoce que ralentizó Starlink en Ucrania y alega que Kyiv lo usaba para drones sin permiso",
+              "text": "Es su primera explicación formal del recorte de octubre. La empresa dice que su contrato con la Fuerza Aérea de EE.UU. cubre unas 3.500 líneas Starshield solo para tierra y mar, y que por eso fijó un límite de 129 km/h en todo el servicio ucraniano. Sostiene que después halló un uso «extenso» en drones y que ya ha levantado el tope en las líneas contratadas dentro del territorio controlado por Kyiv, no en el ocupado. Ucrania lo rechaza: afirma que los drones figuraban en los contratos y que nunca fue advertida. El senador demócrata Richard Blumenthal pide que ni EE.UU. ni sus aliados dependan de «decisiones unilaterales de una empresa privada».",
+              "link": {
+                "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "ISS · NASA · 24 dic",
+              "title": "Paseo espacial de Nochebuena para reparar la refrigeración de la Estación Espacial",
+              "text": "Anil Menon y el canadiense Joshua Kutryk salen hoy, hacia las 13.00 hora peninsular, a preparar el relevo de la bomba del circuito externo B, que se paró de golpe a principios de semana. La tripulación está a salvo y el circuito A funciona, pero la NASA ha apagado equipos no esenciales. El sábado, dos astronautas instalarán la bomba de repuesto que ya está a bordo; si no da tiempo, habrá una tercera salida el martes 29. El recambio equivalente del circuito A se hizo en 2013. La avería llega días después de que el Congreso aprobara prolongar la estación hasta 2032.",
+              "image": {
+                "src": "https://images-assets.nasa.gov/image/s135e007515/s135e007515~medium.jpg",
+                "alt": "Un astronauta sujeto al brazo robótico Canadarm2 traslada un módulo de bomba sobre la Tierra, junto a la cola de un transbordador",
+                "credit": "NASA · Dominio público",
+                "caption": "Ron Garan traslada un módulo de bomba averiado de la ISS en julio de 2011, durante la misión STS-135."
+              },
+              "link": {
+                "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/",
+                "source": "SpacePolicyOnline"
+              }
+            },
+            {
+              "kicker": "IRIS² · Reino Unido, 18–24 dic",
+              "title": "Londres descarta entrar en IRIS², la constelación segura de la UE",
+              "text": "El ministro de Ciencia, Chris McDonald, respondió por escrito al Parlamento que el Gobierno «no busca participar» en el programa, de 15.600 millones de euros, aunque anima a las empresas británicas a colaborar en él. La ESA había insistido en la ventaja industrial de entrar desde el principio. Noruega e Islandia ya han firmado: tendrán acceso a los servicios gubernamentales y asiento sin voto en los comités. Ucrania, Canadá y Corea del Sur estudian fórmulas. La decisión deja a uno de los principales socios militares de la UE fuera de la gran apuesta de soberanía orbital.",
+              "link": {
+                "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+                "source": "European Spaceflight"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "129 km/h",
+            "text": "Es el tope que SpaceX puso a Starlink en Ucrania: el límite de velocidad en carretera del país. Bastó para dejar los drones interceptores demasiado lentos frente a los rusos a reacción."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "25 dic",
+                "what": "Fin de la primera tregua en Ucrania (22.01, hora peninsular)"
+              },
+              {
+                "when": "28 dic",
+                "what": "El cohete de Artemis III sale a la plataforma para su prueba de carga · Vega-C VV31 (10.44) · Consultas del Rey, hasta el 29"
+              },
+              {
+                "when": "31 dic – 1 ene",
+                "what": "Segunda tregua en Ucrania · Guterres cede el paso a Pollard en la ONU"
+              },
+              {
+                "when": "11–17 ene",
+                "what": "Semana prevista para la investidura de Feijóo"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Guarda el comunicado de SpaceX del 23 de diciembre: es una fuente primaria en la que una empresa privada explica cómo interpretó un contrato militar y cambió el servicio de un país en guerra. Contrástalo con el acuerdo de Noruega e Islandia en IRIS², que fija por escrito derechos de acceso y participación. Son dos modelos de gobernanza de la misma capacidad."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "La ESA abrirá en febrero un concurso para tres estudios de cápsula tripulada, con 100 millones reasignados en Roma. PLD Space, que tiene la LINCE en cartera y acaba de encender 120 segundos el motor del MIURA 5, es candidata posible. Oportunidad concreta: ofrecer subsistemas —aborto, soporte vital, análisis térmico— a los consorcios antes de que se cierren."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: Al Jazeera (22–24 dic), The Kyiv Independent (23–24 dic), RTÉ (24 dic), The Defense Post (23 dic), Middle East Monitor con Anadolu (24 dic), Bloomberg vía Energy Connects (24 dic), Ara (23 dic), The Korea Times y APA con CCTV (24 dic), The Moscow Times (22 dic), The Objective (23 dic), Infobae (23 dic), Europa Press (23 dic), Última Hora (23 dic), ElNacional.cat (22 dic), Crónica Global (24 dic), Diari de Tarragona (22–24 dic), Scientific American (22 dic), SpacePolicyOnline (21–22 dic), European Spaceflight (dic), ESA (dic) y AvioNews (dic). El balance de víctimas en Ucrania varía según la fuente; las cifras de buques en Ormuz proceden del ejército iraní y no están verificadas. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 24.12.2026."
+}
