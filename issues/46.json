@@ -1,0 +1,446 @@
+{
+  "number": 46,
+  "week": 52,
+  "date": "2026-12-25",
+  "dateLabel": "Viernes, 25 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "La primera tregua de Navidad en Ucrania acaba esta noche: ha callado los misiles, pero no el frente. Europa pide alargarla y Moscú no se compromete. Trump, mientras, se da un par de semanas para decidir si actúa contra Cuba.",
+      "El Rey pide concordia en pleno cambio de Gobierno y cinco partidos, entre ellos Junts y ERC, anuncian que no irán a sus consultas. El PP sigue sin saber si Vox quiere ministerios.",
+      "China fija para 2027 su ensayo general en la Luna: quiere posar y hacer despegar, sin astronautas, el módulo que debe llevar a los suyos como tarde en 2030."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Rusia · Fin de la primera tregua, 25 dic",
+        "title": "La tregua de Navidad acaba esta noche: aguanta en el cielo, no en el frente, y Moscú no quiere alargarla",
+        "dek": "Rusia no ha lanzado misiles ni drones de largo alcance contra Ucrania, pero los dos ejércitos se acusan de cientos de violaciones. Europa pide un alto el fuego continuo hasta el 8 de enero y ofrece sentarse a negociar.",
+        "body": [
+          "Si nada cambia, los dos ejércitos podrán volver a disparar a las <b style=\"font-weight: 600;\">22.01, hora peninsular</b>. El balance de la pausa es doble. Lejos del frente ha habido calma: Zelenski confirma que Rusia no ha usado misiles, drones de largo alcance ni bombas planeadoras. En la línea de contacto, no. El Estado Mayor ucraniano cuenta 101 asaltos rusos y más de 4.000 drones kamikaze en un día, y Zelenski habla de muertos y heridos. Moscú atribuye a Kyiv 346 violaciones. La agencia AP no ha podido verificar ninguna de las dos versiones. Kramatorsk se quedó sin luz tras un ataque a una infraestructura crítica, según las autoridades locales.",
+          "Putin quitó importancia a los incidentes y dijo que ambas partes están cumpliendo. Pero su portavoz, Dmitri Peskov, enfrió las dos novedades que presentábamos ayer: afirmó que el Kremlin no tiene conocimiento del mecanismo de vigilancia estadounidense y que, más allá de las tres pausas pactadas, no se ha decidido nada. Los líderes de Francia, Alemania, Italia, Polonia y Reino Unido, junto a António Costa y Ursula von der Leyen, reclaman lo contrario: una tregua sin interrupciones «por tierra, mar y aire» que pueda prorrogarse. También se declaran listos para sumarse a las conversaciones con EE.UU., Ucrania y Rusia."
+        ],
+        "quote": {
+          "text": "Esta es una oportunidad única para avanzar hacia una paz más permanente.",
+          "author": "Declaración conjunta de cinco líderes europeos y los presidentes del Consejo Europeo y la Comisión"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Saint_Sophia_Cathedral_in_Kiev_20190505-1.jpg/1280px-Saint_Sophia_Cathedral_in_Kiev_20190505-1.jpg",
+          "alt": "Campanario blanco y turquesa con cúpula dorada de la catedral de Santa Sofía de Kyiv, ante una plaza vacía",
+          "credit": "Suicasmo / Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "La catedral de Santa Sofía de Kyiv, en una imagen de archivo de mayo de 2019. En su plaza está el árbol de Navidad que muchos vecinos visitaron ayer, aprovechando la calma."
+        },
+        "link": {
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "source": "NPR, con AP"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "101",
+              "label": "asaltos rusos en un día de tregua, según el Estado Mayor de Ucrania"
+            },
+            {
+              "value": "346",
+              "label": "violaciones ucranianas denuncia el Ministerio de Defensa ruso"
+            },
+            {
+              "value": "17",
+              "label": "muertos dejó el bombardeo ruso de las horas previas, según AP"
+            },
+            {
+              "value": "5 días",
+              "label": "pasarán entre el final de esta pausa y el comienzo de la segunda, la de Año Nuevo"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "El árbitro existe, pero una de las partes dice que no lo conoce",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Kyiv sostiene que el Mando Europeo de EE.UU. dirige la vigilancia y que en ella participa la inteligencia militar rusa. El Kremlin responde que no sabe nada. No es un matiz: si Moscú no reconoce al árbitro, tampoco tendrá que aceptar sus informes, y cada parte seguirá publicando su propia cuenta. Los europeos han firmado una posición común, pero reaccionan a un calendario que han pactado otros. Su principal palanca es el dinero, y esa decisión está aplazada a la cumbre del 21 de enero."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Esta noche, si Rusia reanuda enseguida los ataques contra la red eléctrica o deja pasar unos días. Después, si Washington publica algún informe: sería la primera prueba de que el mecanismo funciona. Y, por último, la segunda pausa, que empieza la noche del 30 de diciembre. Zelenski dice que se prepara además un nuevo canje de prisioneros «en un futuro próximo»."
+            }
+          ],
+          "key": "Es un caso útil para tu TFG: una norma sin verificación aceptada por todos depende de la buena fe. El mismo problema tendrán las «zonas de seguridad» lunares de los Acuerdos Artemis si China y Rusia no reconocen ni la regla ni a quien la vigila."
+        },
+        {
+          "type": "analysis",
+          "title": "Cuba, el siguiente frente de Trump",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La captura de Nicolás Maduro en enero dejó a La Habana sin su principal proveedor de petróleo, y las restricciones de EE.UU. han llevado la economía cubana al borde del colapso. Ahora se suman maniobras anfibias cerca de Guantánamo y una cascada de filtraciones a la prensa estadounidense sobre planes militares. Ninguna confirma que haya una decisión, y varios asesores piden prudencia a Trump. También Marco Rubio tendría reservas sobre usar la fuerza sin un objetivo claro, según <em>The Wall Street Journal</em>."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El 3 de enero. Ese día los demócratas toman el control de las dos cámaras del Congreso y podrán intentar limitar el uso de la fuerza. Algunas informaciones apuntan a que una eventual autorización llegaría antes; otras la sitúan en 2027. La incógnita de fondo es qué vendría después: Rubio admite que en Cuba el cambio sería «un proceso, no un acontecimiento único»."
+            }
+          ],
+          "key": "Para España no es un conflicto lejano: hay lazos familiares, empresas y migración de por medio. Sería, además, una de las primeras crisis exteriores en la mesa de Feijóo, con un socio como Vox y una UE que tendría que fijar posición ante su principal aliado."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Cuba · EE.UU. · 24–25 dic",
+              "title": "Trump decidirá en «un par de semanas» si hace falta una operación militar contra Cuba",
+              "text": "Lo dijo a la cadena NBC en Nochebuena. Horas después, en Mar-a-Lago, llamó a la isla «nación fallida» en estado «muy debilitado» y, preguntado por si busca un cambio de régimen, respondió: «Ya veremos». Asegura que Rubio habla «mucho» con Cuba. A la vez, rebajó el interés de una intervención en <em>The Wall Street Journal</em>: la isla «no tiene petróleo». La encargada de negocios cubana en Washington, Lianys Torres Rivera, insiste en que su país «no es una amenaza» y sigue abierto al diálogo. Trinidad y Tobago rebajó ayer sus relaciones diplomáticas con La Habana, que lo acusa de «sumisión total» a EE.UU. La ONU habla de emergencia de combustible, con apagones en todo el país y una presión creciente sobre los hospitales.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Irán · EE.UU. · Ormuz, 24–25 dic",
+              "title": "Dos marineros indios desaparecidos tras el ataque a un petrolero, mientras Irán condiciona la reapertura de Ormuz al fin de la guerra",
+              "text": "El «Al Tarf», con bandera de Nicaragua y 13 tripulantes indios, fue atacado cerca de Omán: ocho fueron rescatados ilesos, tres están heridos y dos siguen desaparecidos. La agencia marítima británica UKMTO informó ayer de dos ataques en la zona, uno de ellos con un «proyectil desconocido». Irán, en cambio, sostiene que los petroleros chocan con minas por usar rutas «no autorizadas», y hoy ha sumado otros dos. Washington lo acusa de mentir. El ministro de Exteriores, Abás Araqchi, dijo en Uzbekistán que el estrecho solo se reabrirá si EE.UU. detiene su «agresión».",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "China · EE.UU. · Chips, 24–25 dic",
+              "title": "Un día después de la tregua comercial, Trump anuncia que firmará el veto a los chips de IA y Pekín promete represalias",
+              "text": "El presidente confirmó que no vetará la ley que prohíbe durante al menos 18 meses vender a China los procesadores Blackwell de Nvidia y otros de potencia similar, y que obliga a rastrear dónde acaban los exportados. El Congreso la aprobó sin un solo voto en contra: 331 a 0 en la Cámara de Representantes y por unanimidad en el Senado. La embajada china en Washington avisa de «contramedidas contundentes», y el yuan cayó hoy frente al dólar. La norma llega justo después de que ambos países prorrogaran su tregua arancelaria hasta el 10 de julio, que también garantiza el suministro chino de minerales críticos. Ahí podría estar la respuesta de Pekín, y ahí Europa es vulnerable.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Ucrania · Corrupción, 23–24 dic",
+              "title": "Un caso de sobornos salpica las obras que protegen la red eléctrica ucraniana",
+              "text": "La agencia anticorrupción NABU y la fiscalía especializada investigan a un ex alto cargo por aceptar, presuntamente, un coche de unos 49.000 dólares y otros 50.000 en sobornos a cambio de favorecer a contratistas que blindaban subestaciones en la región de Kyiv. Según el diputado Yaroslav Zhelezniak, la investigación más amplia abarca unos 8,9 millones de dólares presuntamente desviados. Tres diputados piden la destitución del ministro de Recuperación, Mykola Kalashnyk, que no está acusado formalmente. El momento es delicado: Kyiv pide a la UE que desbloquee su financiación en enero.",
+              "link": {
+                "url": "https://kyivindependent.com/ukraine-uncovers-bribery-scheme-involving-energy-infrastructure-protection-lawmakers-seek-ministers-dismissal/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "Francia · Irán · Amenazas híbridas, 24 dic",
+              "title": "Macron exige a Irán que cese sus «acciones hostiles» tras el sabotaje informático a supermercados",
+              "text": "En una llamada con el presidente iraní, Masud Pezeshkian, Macron le trasladó su «más firme condena». París atribuye a la Guardia Revolucionaria los ciberataques de octubre que alteraron la temperatura de neveras y congeladores en cientos de tiendas y obligaron a tirar alimentos por decenas de millones de dólares. Hubo incidentes parecidos en al menos otros 11 países europeos, y la UE ya ha sancionado este mes a tres iraníes y una entidad. Teherán lo niega todo. Es un buen ejemplo de guerra híbrida: daño físico y cotidiano, sin un solo disparo.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Israel · EE.UU. · 24–25 dic",
+              "title": "Eisenkot corteja a los demócratas antes de que tomen el Congreso",
+              "text": "El primer ministro israelí habló por separado con Hakeem Jeffries, próximo presidente de la Cámara de Representantes, y Chuck Schumer, próximo líder de la mayoría en el Senado, dos días después de reunirse con Trump. Quiere recuperar el apoyo de los dos partidos, que Netanyahu desgastó con la guerra de Gaza y la de Irán. Hay mucho en juego: el acuerdo de ayuda militar, de 38.000 millones de dólares en diez años, caduca en 2028, y el que lo sustituya necesitará votos demócratas. Eisenkot reiteró su compromiso con el plan de 20 puntos para Gaza y con el desarme de Hamás.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Sudán · Etiopía · 24 dic",
+              "title": "Drones desde Etiopía: la guerra de Sudán amenaza con cruzar la frontera",
+              "text": "Jartum denuncia que aparatos lanzados desde suelo etíope atacaron esta semana dos aldeas del estado de Gadarif y reivindica su derecho a defenderse. El primer ministro etíope, Abiy Ahmed, avisó a los paramilitares de las RSF de que se alejen de su frontera y prometió que no permitirá ataques desde su territorio, pero Sudán le exige que expulse a los combatientes que, según dice, ya están allí. El Centre for Information Resilience ha detectado con imágenes de satélite una acumulación de vehículos en el lado etíope.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "RD Congo · Kinshasa, 25 dic",
+              "title": "Al menos 115 muertos por las inundaciones en la capital congoleña",
+              "text": "Llueve con fuerza desde el lunes y 81 de las muertes se produjeron entre el miércoles y el jueves, según el Ministerio de Sanidad. Hay 12 desaparecidos, 5.600 hogares afectados y al menos diez centros sanitarios dañados, en un país que ya lucha contra un brote de ébola. La ciudad, de casi 17 millones de habitantes, ha crecido sin drenaje suficiente y con barrios enteros junto a los ríos. El servicio meteorológico prevé lluvias intensas al menos hasta febrero.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+                "source": "Al Jazeera"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "5",
+        "statLabel": "partidos no irán a la ronda de consultas del Rey: Junts, ERC, EH Bildu, BNG y Adelante Andalucía",
+        "title": "El Rey pide respeto y concordia en el cambio de ciclo, y cinco partidos anuncian que no irán a verlo",
+        "body": [
+          "Felipe VI dedicó su mensaje de Nochebuena a la convivencia. «No merecéis heredar un país enfadado y dividido», dijo a los jóvenes, y advirtió de que si damos por normal el enfrentamiento, «en algo estamos fallando como sociedad». Fue concreto en tres asuntos: la vivienda, cuya crisis «hace casi imposible emprender planes de vida»; la pérdida de poder adquisitivo pese al crecimiento; y la inmigración, que pidió debatir con «sosiego», cumpliendo la ley y respetando la dignidad y los derechos básicos de los inmigrantes. Recordó también a las víctimas de Adamuz y Urda.",
+          "Las reacciones siguieron la línea divisoria que el discurso quería borrar. Feijóo lo vio «lúcido y reconfortante». Rufián, Colau y Maíllo lo criticaron, y la ministra de Igualdad en funciones, Ana Redondo, echó en falta a las mujeres asesinadas por la violencia machista. Vox y la dirección del PSOE no se pronunciaron en las primeras horas. Las consultas empiezan el lunes 28 a las 10.30 y acaban el martes con Feijóo. Los cinco ausentes alegan motivos republicanos; cuatro de ellos ya hicieron lo mismo en 2023."
+        ],
+        "link": {
+          "url": "https://www.diaridetarragona.com/espana/279004/felipe-vi-frente-posiciones-contrapuestas-ruido-alza-voluntad-dialogar.html",
+          "source": "Diari de Tarragona"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Investidura segura, Gobierno por definir",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La aritmética está resuelta: Abascal asegura que la investidura «está hecha». Lo que falta es el Gobierno. El PP ha preguntado varias veces a Vox si quiere entrar y, según fuentes populares citadas por <em>Artículo 14</em>, sigue sin respuesta. El acuerdo programático tampoco está cerrado, y la inmigración es uno de los puntos que se resisten, justo el que el Rey pidió tratar con calma. Los dos partidos querían pactar antes de Navidad y han acabado cerrando solo las Mesas de las Cámaras."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "El PP ve factible anunciar el pacto después de Reyes y celebrar el pleno la semana del 11 de enero. El margen es mínimo: Feijóo quiere llegar como presidente a la cumbre europea del 21, que negocia el presupuesto de la UE. Si la negociación se alarga, España podría estar representada por un presidente en funciones en la reunión que condiciona los fondos hasta 2034."
+            }
+          ],
+          "key": "Ese presupuesto europeo te toca por dos lados: de él salen la política de cohesión y agrícola que llega al Camp, y también la partida espacial y de defensa que sostiene IRIS². Quién se siente por España el día 21 importa para tu TFG."
+        },
+        {
+          "type": "chart",
+          "title": "La criminalidad en Reus, en contexto",
+          "note": "Delitos convencionales por cada 1.000 habitantes, enero–septiembre de 2026",
+          "bars": [
+            {
+              "label": "Terrassa",
+              "value": 22.12,
+              "display": "22,12"
+            },
+            {
+              "label": "Santa Coloma de Gramenet",
+              "value": 24.01,
+              "display": "24,01"
+            },
+            {
+              "label": "Sabadell",
+              "value": 27.58,
+              "display": "27,58"
+            },
+            {
+              "label": "Reus",
+              "value": 32.58,
+              "display": "32,58",
+              "highlight": true
+            }
+          ],
+          "footnote": "Las cuatro tasas más bajas entre las ciudades catalanas de más de 100.000 habitantes. Fuente: Ministerio del Interior, vía Diari de Tarragona (25 dic 2026)."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Catalunya · Independentismo, 25 dic",
+              "title": "Puigdemont vuelve a la tumba de Macià y pide «plantar cara» al nuevo Gobierno de PP y Vox",
+              "text": "El expresident ha participado esta mañana en la ofrenda de Montjuïc por primera vez tras nueve años en el extranjero. Reivindicó el espíritu «combativo» de Macià frente a «los herederos de los duques de Alba», en alusión a la presidenta del Congreso, Cayetana Álvarez de Toledo. Oriol Junqueras la acusó de tener una «obsesión» con el catalán. Salvador Illa, recibido con gritos de «botifler» por algunos asistentes, evitó el choque y elogió el legado de «apertura» de Macià a Europa y a España. El reparto de papeles queda claro: Junts y ERC compiten por encabezar la oposición a Madrid e Illa intenta conservar la interlocución.",
+              "link": {
+                "url": "https://www.ara.cat/politica/l-homenatge-francesc-macia-esdeve-clam-alvarez-toledo_1_5953710.html",
+                "source": "Ara"
+              }
+            },
+            {
+              "kicker": "Congreso · Lenguas cooficiales, 24 dic",
+              "title": "El PSOE no descarta ir al Constitucional si se prohíbe el catalán en el Congreso",
+              "text": "Lo avanzó el exvicepresidente primero de la Cámara Alfonso Rodríguez Gómez de Celis, que lo considera «un derecho fundamental». Quitar los pinganillos no depende solo de la presidenta: el artículo 6.3 del Reglamento reconoce el derecho a usar las lenguas oficiales en toda la actividad parlamentaria, y cambiarlo exige mayoría absoluta. PP y Vox la tienen. El PP no da fechas; Pepa Millán, de Vox, ya promete acabar «con este sainete». En paralelo, la líder de los Comuns, Jéssica Albiach, propone desobedecer las sentencias contra la inmersión lingüística, a la espera de que el Constitucional se pronuncie sobre el catalán en la escuela.",
+              "link": {
+                "url": "https://www.elnacional.cat/ca/politica/psoe-planteja-anar-constitucional-si-alvarez-toledo-prohibeix-catala-congres_1744881_102.html",
+                "source": "ElNacional.cat"
+              }
+            },
+            {
+              "kicker": "Reus · Seguridad, 25 dic",
+              "title": "Los delitos crecen un 7,23 % en Reus, con más hurtos y agresiones sexuales",
+              "text": "Entre enero y septiembre se registraron 4.436 infracciones penales, según Interior. Los hurtos suben un 27 %, las lesiones un 11,4 % y las agresiones sexuales con penetración pasan de 21 a 30. Bajan los robos con fuerza (−11,4 %) y con violencia (−2,1 %). El Ajuntament destaca la comparación: Reus es la segunda ciudad catalana de más de 100.000 habitantes con menos delitos convencionales y la cuarta con la tasa más baja. Las dos cosas son ciertas: la posición es buena, pero la tendencia no.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/278964/els-delictes-creixen-7-23-ciutat-mante-les-taxes-mes-baixes-catalunya.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Baix Camp · Industria y territorio, 23 dic",
+              "title": "Protesta contra la fábrica de Lotte durante la visita de la consellera Paneque a Mont-roig",
+              "text": "La titular de Territori inauguraba en Miami Platja la Ecoteca, una planta de más de 4.500 m² para reparar y reutilizar residuos. La plataforma Salvem Mont-roig aprovechó para pedir una moratoria de «todos los megaproyectos» y rechazar la planta de componentes para baterías de la multinacional surcoreana, que el Govern considera estratégica. Es el dilema del Camp en una sola imagen: la transición ecológica necesita industria, y la industria necesita suelo y aceptación vecinal.",
+              "link": {
+                "url": "https://www.elnacional.cat/ca/politica/paneque-topa-oposicio-veinal-projecte-sud-coreana-lotte-durant-seva-visita-mont-roig_1744704_102.html",
+                "source": "ElNacional.cat"
+              }
+            },
+            {
+              "kicker": "Tarragonès · Vivienda, 24 dic",
+              "title": "Perafort abre la puerta a 114 viviendas, un tercio protegidas",
+              "text": "El pleno ha aprobado la propuesta de ordenación del solar de la Senyoreta: 38 pisos serían de protección pública, nueve de ellos municipales, y el Ajuntament quiere llegar a 30. El municipio obtendría 4.200 m² de suelo público para un pabellón, una zona verde y equipamientos. Perafort comparte con La Secuita la estación del AVE.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/279003/perafort-preve-construir-114-viviendas-38-proteccion-oficial-solar-senyoreta.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "China · Programa tripulado · 24 dic",
+        "title": "China quiere ensayar en 2027 el alunizaje de su módulo tripulado",
+        "dek": "Pekín anuncia ocho misiones para el año que viene. Tres apuntan a la Luna: la sonda Chang’e-7, el cohete Larga Marcha 10 y el módulo Lanyue-1, que probará sin astronautas a posarse y despegar.",
+        "body": [
+          "La agencia china de vuelos tripulados (CMSA) publicó ayer su calendario, sin fechas concretas. <b style=\"font-weight: 600;\">Lanyue-1</b> es la pieza clave: volará en un Larga Marcha 10 para comprobar el alunizaje, el despegue y el funcionamiento conjunto de cohete y módulo. La versión definitiva llevará a dos astronautas entre la órbita lunar y la superficie. Según el blog especializado <em>Behind the Black</em>, esta prueba estaba prevista para 2028 y se ha adelantado un año. China mantiene el objetivo de pisar la Luna como tarde en 2030.",
+          "Antes o en paralelo, el Larga Marcha 10 hará un vuelo de verificación en el que intentará recuperar la primera etapa. La nave Mengzhou-1, sucesora de la Shenzhou, debutará sin tripulación y se acoplará a la estación Tiangong. Y Chang’e-7, aplazada el pasado agosto, buscará por fin su sitio en el polo sur, con un orbitador, un módulo de aterrizaje, un vehículo y un aparato que saltará al interior de cráteres en sombra."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Long_March_rocket_mockups_at_ZHAL.jpg/1280px-Long_March_rocket_mockups_at_ZHAL.jpg",
+          "alt": "Siete maquetas de cohetes chinos Larga Marcha alineadas en un pabellón de exposiciones",
+          "credit": "Shujianyang / Wikimedia Commons · CC0",
+          "caption": "Maquetas de la familia Larga Marcha en Zhuhai, en febrero de 2024. La primera por la derecha es la del Larga Marcha 10, el cohete lunar tripulado."
+        },
+        "link": {
+          "url": "https://en.people.cn/n3/2026/1225/c90000-20532833.html",
+          "source": "People’s Daily, con Xinhua"
+        }
+      },
+      "blocks": [
+        {
+          "type": "orbitmap",
+          "title": "Las misiones chinas de 2027 sobre el mapa",
+          "note": "Esquema · no a escala",
+          "distance": "≈ 384.400 km",
+          "transit": "Tránsito a la Luna · varios días",
+          "legend": [
+            {
+              "label": "Órbita baja terrestre",
+              "text": "<b style=\"font-weight: 600;\">Mengzhou-1</b> · Primer vuelo, sin tripulación, hasta la estación Tiangong. También van allí Shenzhou-25 y 26, Tianzhou-11 y el carguero Qingzhou-1."
+            },
+            {
+              "label": "Superficie lunar",
+              "text": "<b style=\"font-weight: 600;\">Lanyue-1</b> · Ensayo de alunizaje y despegue sin astronautas, lanzado por un Larga Marcha 10."
+            },
+            {
+              "label": "Polo sur lunar",
+              "text": "<b style=\"font-weight: 600;\">Chang’e-7</b> · Exploración desde la órbita, en tierra y a saltos dentro de cráteres en sombra."
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Un calendario estatal frente a dos contratos privados",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "China enseña un plan en cadena: cohete, nave, módulo y sonda, todo en el mismo año y bajo un solo mando. EE.UU. va por delante en experiencia, pero su alunizaje depende de los aterrizadores de SpaceX y Blue Origin, y el ensayo no tripulado del Starship lunar se espera para 2028. Si ambos calendarios se cumplieran, Pekín probaría su módulo tripulado en la Luna antes que Washington. Es un «si» grande: Chang’e-7 ya se cayó del calendario una vez y el Larga Marcha 10 aún tiene pendiente su vuelo de verificación."
+            },
+            {
+              "label": "Qué implica",
+              "text": "El Congreso de EE.UU. acaba de respaldar una base lunar permanente con el argumento de llegar antes que China, así que este anuncio reforzará la urgencia. También cambia la discusión normativa: quien opere primero en el polo sur creará los precedentes sobre distancias, avisos y uso del hielo, con o sin acuerdo en la ONU. Europa participa con piezas de Artemis, no con un alunizador tripulado propio."
+            }
+          ],
+          "key": "Actualiza la cronología de tu TFG: el año crítico para la práctica en el polo sur ya no es 2028 o 2030, sino 2027. La ventana europea para influir en las normas antes de que haya hechos consumados se estrecha."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "ISS · NASA · 24–25 dic",
+              "title": "Una abrazadera atascada deja a medias la reparación de la Estación Espacial",
+              "text": "Anil Menon y Joshua Kutryk pasaron 6 horas y 20 minutos fuera, pero solo soltaron dos de los cuatro conductos de amoníaco de la bomba averiada: dos partes de la abrazadera del tercero parecían «soldadas», según Kutryk. La segunda salida, que ayer anunciábamos para el sábado, pasa al <b style=\"font-weight: 600;\">domingo 27, como pronto</b>, hacia las 13.30 hora peninsular, con los mismos astronautas. Los siete tripulantes están a salvo, pero hasta que se cambie la pieza, de unos 354 kilos, la estación no tiene refrigeración de reserva si falla el otro circuito.",
+              "image": {
+                "src": "https://images-assets.nasa.gov/image/iss075e0068385/iss075e0068385~large.jpg",
+                "alt": "Un astronauta con traje de franjas rojas, sujeto por los pies al brazo robótico, trabaja junto a una estructura de la Estación Espacial",
+                "credit": "NASA · Dominio público",
+                "caption": "Anil Menon, sujeto al brazo robótico Canadarm2 en un paseo espacial anterior, el 25 de agosto de 2026."
+              },
+              "link": {
+                "url": "https://spaceq.ca/iss-pump-repair-kutryk-spacewalk-stuck-clamp/",
+                "source": "SpaceQ"
+              }
+            },
+            {
+              "kicker": "MaiaSpace · ArianeGroup · 15–24 dic",
+              "title": "París avisa a ArianeGroup de que no ahogue a MaiaSpace tras destituir a su director",
+              "text": "ArianeGroup sustituyó por sorpresa a Yohann Leroy, al frente de su filial de minilanzadores desde 2022, por David Cavaillolès, hasta ahora jefe de Arianespace. La empresa lo justifica por el paso del desarrollo a la industrialización. El ministro francés del Espacio, Philippe Baptiste, se declaró sorprendido: la idea era unir la técnica de ArianeGroup con la agilidad de una <em>startup</em>, «dejando a los abogados en ArianeGroup». Es la tensión de todo el NewSpace europeo: cómo crecer sin volverse lento.",
+              "link": {
+                "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo",
+                "source": "European Spaceflight"
+              }
+            },
+            {
+              "kicker": "Telesat · SpaceX · Canadá, 21–24 dic",
+              "title": "SpaceX levanta su objeción a la constelación con la que Canadá quiere depender menos de Starlink",
+              "text": "La empresa de Musk había pedido en octubre al regulador estadounidense, la FCC, que aplazara el permiso de Telesat Lightspeed, porque sus satélites retirados caerían sin control por debajo de 400 kilómetros, donde vuelan algunos Starlink. La retira después de que Telesat aceptara coordinar con ella el lanzamiento, la operación y la retirada. La autorización sigue pendiente. La paradoja es completa: Ottawa anunció en 2024 un préstamo de 2.140 millones de dólares canadienses para la red, que se lanzará en 14 cohetes de SpaceX.",
+              "link": {
+                "url": "https://www.iphoneincanada.ca/2026/12/24/spacex-drops-telesat-lightspeed-fcc-objection/",
+                "source": "iPhone in Canada"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "47 años",
+            "text": "Los que cumplió ayer el primer vuelo de un Ariane, el 24 de diciembre de 1979. Nació para que Europa no dependiera de cohetes ajenos: el mismo debate que hoy, con otra constelación de fondo."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "25 dic",
+                "what": "Fin de la primera tregua en Ucrania (22.01, hora peninsular)"
+              },
+              {
+                "when": "27 dic",
+                "what": "Segundo paseo espacial para reparar la ISS, como pronto (13.30)"
+              },
+              {
+                "when": "28–29 dic",
+                "what": "Consultas del Rey para la investidura · El cohete de Artemis III sale a la plataforma y vuela el Vega-C, según lo previsto (día 28)"
+              },
+              {
+                "when": "3 ene",
+                "what": "Los demócratas asumen el control del Congreso de EE.UU."
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Compara dos formas de fijar reglas en órbita. El pacto entre Telesat y SpaceX resuelve por carta, entre dos empresas y ante un regulador nacional, un problema de seguridad que afecta a todos. Las directrices de COPUOS sobre desechos espaciales son multilaterales, pero voluntarias. Pregunta útil: ¿quién representa ahí a los terceros, Europa incluida?"
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "MaiaSpace entra en fase de industrialización con director nuevo, y ese es el momento en que se revisan proveedores y procesos. Oportunidad concreta: preparar en enero una propuesta corta de ensayos, simulación o control de calidad que ahorre plazos, y presentarla antes de que se fijen los contratos de serie."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: NPR con AP (24 dic), CBS News (24 dic), The Kyiv Independent (24–25 dic), ElNacional.cat (23–25 dic), Al Jazeera (23–25 dic), CiberCuba (24 dic), Diari de Tarragona (24–25 dic), Orain (25 dic), Demócrata (25 dic), Artículo 14 (24 dic), Ara (24–25 dic), Infobae (24 dic), People’s Daily con Xinhua (24–25 dic), FlightGlobal (24 dic), Behind the Black (24 dic), SpaceQ (25 dic), NASA (24 dic), European Spaceflight (24 dic) e iPhone in Canada (24 dic). Las cifras de violaciones de la tregua y de buques en Ormuz proceden de las partes en conflicto y no están verificadas. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 25.12.2026."
+}
