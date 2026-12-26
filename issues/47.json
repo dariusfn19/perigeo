@@ -1,0 +1,491 @@
+{
+  "number": 47,
+  "week": 52,
+  "date": "2026-12-26",
+  "dateLabel": "Sábado, 26 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Rusia volvió a bombardear Kyiv una hora después de acabar la tregua de Navidad. Finlandia cree que el objeto que derribó el miércoles era un misil de crucero ruso, y anoche denunció otra violación de su espacio aéreo.",
+      "PP y Vox han dejado para enero lo más difícil: inmigración legal, clima y Europa. La investidura de Feijóo está asegurada; que Vox entre en el Gobierno, no.",
+      "La NASA ya tiene en órbita un satélite para ensayar el repostaje en el espacio, la pieza que falta para volver a la Luna, mientras discute quién dará allí las órdenes."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · Rusia · Fin de la tregua, 26 dic",
+        "title": "La tregua duró lo pactado: una hora después, los misiles volvían a caer sobre Kyiv",
+        "dek": "Al menos un muerto y 13 heridos en la capital, con cortes de luz y de agua. Moscú no quiso prorrogar la pausa y la siguiente no empieza hasta el día 30.",
+        "body": [
+          "El alto el fuego expiró a las 22.01, hora peninsular. <b style=\"font-weight: 600;\">Una hora después</b> sonaron las primeras explosiones en Kyiv, y a las 1.15 llegó una segunda oleada. Rusia lanzó misiles balísticos Iskander-M, S-400 y KN-23, y 73 drones de tipo Shahed. La Fuerza Aérea ucraniana dice haber derribado 56 drones, pero no informa de ningún misil interceptado. El ataque buscaba la red energética, según la compañía eléctrica DTEK, y dejó sin agua toda la orilla oriental del Dniéper y parte de la occidental. En la oriental vive casi el 40 % de los habitantes de la ciudad. También hubo ataques en Zaporiyia, con cinco heridos en un bloque de nueve plantas, en Vinnytsia y en Odesa, donde fue alcanzado un carguero. Rusia afirma que interceptó 87 drones ucranianos.",
+          "Kyiv y los principales líderes europeos habían pedido enlazar las treguas hasta el 8 de enero. El Kremlin respondió ayer que Putin no había recibido «ninguna propuesta concreta». El problema inmediato es la munición. Trump reconoció que Ucrania necesita «desesperadamente» misiles Patriot y prometió enviar «algunos», a través de Europa y la OTAN y pagados por los aliados, sin decir cuántos ni cuándo. Durante 2026 Kyiv ha recibido una media de 12 interceptores al mes de EE.UU., según Zelenski, que en octubre contó más de cien misiles balísticos rusos solo contra la capital y su región."
+        ],
+        "quote": {
+          "text": "Las cosas podrían ponerse de repente aún peor que antes del alto el fuego, y es perfectamente posible.",
+          "author": "Viktor Kliechetov, obrero de la construcción de Zaporiyia, 35 años · A la agencia AFP, antes de que acabara la tregua"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Shelter_in_a_metro_station_during_Russian_invasion%2C_Kyiv%2C_15_March_2022.jpg/1280px-Shelter_in_a_metro_station_during_Russian_invasion%2C_Kyiv%2C_15_March_2022.jpg",
+          "alt": "Mantas, bolsas y botellas de agua en el suelo de la estación de metro Lukianivska de Kyiv, usada como refugio",
+          "credit": "Administración Estatal de la Ciudad de Kyiv / Wikimedia Commons · CC BY 4.0",
+          "caption": "La estación de Lukianivska, en Kyiv, convertida en refugio en marzo de 2022. Esta noche muchos vecinos han vuelto a dormir en el metro."
+        },
+        "link": {
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "source": "The Kyiv Independent"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "1 hora",
+              "label": "pasó entre el final de la tregua y las primeras explosiones en Kyiv"
+            },
+            {
+              "value": "56 de 73",
+              "label": "drones derribados esta noche, según Ucrania; de los misiles balísticos no consta ninguno"
+            },
+            {
+              "value": "12 al mes",
+              "label": "interceptores Patriot recibidos de EE.UU. de media en 2026, según Zelenski"
+            },
+            {
+              "value": "286.000",
+              "label": "reclutas llamará Rusia al servicio militar en 2027, un 10 % más que este año"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Una pausa útil para Washington, no para la paz",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La tregua demostró que Moscú puede parar los ataques de largo alcance cuando quiere: el mando estadounidense confirmó que ambos bandos los suspendieron durante 48 horas. También demostró que no tiene prisa por renunciar a ellos. En el frente nunca hubo calma, y Rusia acusa a Kyiv de más de 3.000 violaciones. El mecanismo de vigilancia que dirige EE.UU. no evitó ni las muertes que denuncia Kyiv ni la guerra de cifras, y no consta que haya publicado un informe que diga quién incumplió."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Los cuatro días que quedan hasta la segunda pausa, que empieza el 30 de diciembre a las 22.01, hora peninsular. Si Rusia concentra en ellos los golpes contra la red eléctrica, la tregua habrá servido para acumular misiles. Y conviene mirar si la promesa de los Patriot se convierte en un calendario: la escasez es mundial y la guerra con Irán la ha agravado."
+            }
+          ],
+          "key": "Para tu TFG, separa dos dependencias que suelen mezclarse. Europa puede pagar los Patriot, pero es Washington quien decide cuántos salen y cuándo. Con la conectividad y la alerta por satélite pasa lo mismo: comprar una capacidad no equivale a controlarla."
+        },
+        {
+          "type": "analysis",
+          "title": "Un misil de crucero en el corazón de Finlandia",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Lo que el jueves era «un objeto» ya tiene nombre probable: un Kh-101 ruso cargado de explosivos, según el presidente Alexander Stubb. Voló unos 35 minutos dentro de un país de la OTAN y fue derribado a más de 40 kilómetros de un depósito de munición, hacia el que se dirigía. Helsinki ha elegido las palabras con cuidado: habla de un hecho «extremadamente grave», pero no ve motivos para creer que fuera un ataque deliberado."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Un error también plantea un dilema a la Alianza. Si se minimiza, el siguiente misil perdido parecerá normal; si se dramatiza, se alimenta la escalada. Finlandia ha optado por una vía intermedia: derribar, investigar, convocar al embajador y buscar respaldo colectivo. Lo ha obtenido de la UE y de los ocho países nórdicos y bálticos. Falta saber si la OTAN reforzará la defensa aérea en el norte."
+            }
+          ],
+          "key": "Fíjate en los 35 minutos. Detectar pronto un misil que vuela bajo exige sensores en tierra, aire y órbita, y ahí Europa aún se apoya mucho en EE.UU. Es un ejemplo concreto para explicar por qué la autonomía espacial forma parte de la defensa."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Finlandia · OTAN · 25–26 dic",
+              "title": "Finlandia denuncia una segunda violación de su espacio aéreo horas después de identificar el misil ruso",
+              "text": "El Ministerio de Defensa detectó anoche un avión militar supuestamente ruso sobre el golfo de Finlandia, frente a Porvoo, cerca de Helsinki. La Guardia de Fronteras investiga y el presidente de la comisión parlamentaria de Defensa, Heikki Autto, dice que no hay pruebas de que fuera deliberado. La ministra de Exteriores, Elina Valtonen, ya había convocado al embajador ruso por el misil del día 23. Los ocho países nórdicos y bálticos sostienen que Rusia es la «única responsable» del aumento del riesgo en la región, y António Costa expresó la solidaridad de la UE.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Finnish_Air_Force_McDonnell_Douglas_FA-18C_Hornet_HN-442_Royal_International_Air_Tattoo_2025_03.jpg/1280px-Finnish_Air_Force_McDonnell_Douglas_FA-18C_Hornet_HN-442_Royal_International_Air_Tattoo_2025_03.jpg",
+                "alt": "Un caza F/A-18 Hornet gris de la Fuerza Aérea finlandesa despega con el tren de aterrizaje desplegado",
+                "credit": "Julian Herzog / Wikimedia Commons · CC BY 4.0",
+                "caption": "Un F/A-18 finlandés en una exhibición en julio de 2025. Aviones de este modelo derribaron el misil."
+              },
+              "link": {
+                "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+                "source": "Euronews"
+              }
+            },
+            {
+              "kicker": "Rusia · Fuerzas Armadas · 25 dic",
+              "title": "Putin llamará a filas a 286.000 jóvenes en 2027, 25.000 más que este año",
+              "text": "El decreto afecta a ciudadanos de entre 18 y 30 años que no estén en la reserva y cubre todo el año, del 1 de enero al 31 de diciembre. Es el servicio militar obligatorio ordinario, no una nueva movilización para el frente. Pero la cifra sube después de que este mes se ampliara también la plantilla del Ejército, y el presupuesto de 2027 reserva a defensa un récord de 17,1 billones de rublos, más de 200.000 millones de dólares. Putin pidió ayer «equilibrio» entre gasto civil y militar. Su ministro de Defensa, Andréi Beloúsov, admite que la defensa consumió el 8 % del PIB.",
+              "link": {
+                "url": "https://www.infobae.com/america/mundo/2026/12/25/putin-firmo-el-decreto-de-servicio-militar-obligatorio-para-280000-ciudadanos-rusos-en-2027/",
+                "source": "Infobae"
+              }
+            },
+            {
+              "kicker": "Cuba · EE.UU. · 24–26 dic",
+              "title": "Un buque de EE.UU. para operaciones especiales, a 12 kilómetros de la costa cubana",
+              "text": "Los pasajeros de un crucero grabaron el «USS Hershel Woody Williams» frente a Playa Covarrubias; Reuters ha verificado el vídeo. Es una base flotante para helicópteros, fuerzas especiales y mando. Además, la autoridad aérea estadounidense ha desviado los vuelos internacionales con destino al sur de Florida hasta la madrugada del domingo por unas «operaciones especiales» que no detalla. Nada de esto prueba que el ataque esté decidido: Trump se dio el jueves un par de semanas. Si la distancia es correcta, el barco estaba dentro de las 12 millas náuticas, unos 22 kilómetros, de mar territorial, donde un buque extranjero solo tiene derecho de paso inocente.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/USS_Hershel_%22Woody%22_Williams_in_Malaga_%282024%29_01.jpg/1280px-USS_Hershel_%22Woody%22_Williams_in_Malaga_%282024%29_01.jpg",
+                "alt": "El gran buque gris USS Hershel Woody Williams atracado junto a un muelle",
+                "credit": "Daniel Capilla / Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "El «USS Hershel Woody Williams» en el puerto de Málaga, en junio de 2024."
+              },
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+                "source": "Al Jazeera, con Reuters"
+              }
+            },
+            {
+              "kicker": "China · EE.UU. · Chips, 25 dic",
+              "title": "Pekín avisa de «caos» en las cadenas de suministro si Trump firma la ley de los chips",
+              "text": "El Ministerio de Comercio chino elevó ayer el tono: la norma «interfiere gravemente en la soberanía de otros países» y habrá «contramedidas firmes». El propio Trump admitió a <em>The Wall Street Journal</em> que podría causar «una guerra comercial a gran escala, y algo peor», aunque mantiene que la firmará. También dejó una salida al recordar que muchos detalles dependen del presidente. La palanca china es conocida: controla en torno al 90 % del refinado mundial de tierras raras. Para la industria europea, espacial incluida, el riesgo es quedar atrapada entre dos vetos que no ha votado.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+                "source": "BBC"
+              }
+            },
+            {
+              "kicker": "Irán · Yemen · 25–26 dic",
+              "title": "Teherán no ve «pasos serios» de Washington y la guerra se extiende a los puertos del mar Rojo",
+              "text": "El ministro de Exteriores, Abás Araqchi, asegura que no hay negociaciones serias de alto el fuego y que EE.UU. no se ha movido desde las elecciones de noviembre. La marina iraní informó esta mañana de otro petrolero en llamas al este de Ormuz, el tercero desde anoche; lo atribuye a una mina. En Yemen, un ataque aéreo alcanzó un buque que descargaba combustible en Ras Isa. Los hutíes hablan de dos muertos y diez heridos y culpan a Arabia Saudí; la coalición niega haber atacado a civiles. Dentro de Irán, los precios de noviembre estaban un 91 % por encima de los de un año antes, y los de los alimentos, más de un 113 %.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Israel · Gaza · 25–26 dic",
+              "title": "Eisenkot volverá a informar a la oposición, mientras Netanyahu llama a seguir en la calle",
+              "text": "El primer ministro recupera las reuniones periódicas con el jefe de la oposición, que la ley exige al menos una vez al mes y que Netanyahu no siempre cumplió. Es un gesto institucional en un clima muy tenso: la derecha se manifiesta casi a diario contra un Gobierno en minoría que depende de diputados árabes, y en la protesta del día 19 hubo 43 policías heridos. Fuera espera otra prueba. La fuerza internacional para Gaza debería empezar a desplegarse en febrero, según un asesor de la Junta de Paz que preside Trump, pero la fecha está ligada al desarme de Hamás.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Chipre · UE · Turquía, 25 dic",
+              "title": "El norte de Chipre tendrá un Gobierno favorable a la reunificación",
+              "text": "Sila Usar Incirli, del centroizquierdista CTP, será primera ministra con 28 de los 50 escaños, tres de ellos de un partido aliado. Por primera vez desde 2019, la jefatura del Estado y la del Gobierno defienden a la vez una solución federal, no la de dos Estados. Solo Turquía reconoce a la República Turca del Norte de Chipre, pero su vicepresidente promete trabajar con ella. Las últimas negociaciones formales fracasaron en 2017; este mes, la ONU anunció nuevos pasos entre las dos partes de la isla. Para la UE, que tiene ahí su único Estado miembro dividido, es una buena noticia poco frecuente.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Chad · Sahel · 24–26 dic",
+              "title": "Boko Haram mata a 56 soldados chadianos junto a la frontera de Níger",
+              "text": "El combate del jueves en la región del lago Chad duró cinco horas y dejó además 145 heridos, según el Ejército, que asegura haber matado a más de 200 yihadistas. Es una cifra de parte. El ataque llega con la cooperación regional debilitada: Níger dejó en 2025 la fuerza multinacional que combate a estos grupos, y Chad rompió en 2024 su pacto militar con Francia, aunque la relación ha mejorado y este mes hubo maniobras francesas en el país. La Unión Africana pide una respuesta regional más fuerte.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+                "source": "BBC"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "50 %",
+        "statLabel": "es la probabilidad que Vox da a entrar en el Gobierno de Feijóo, según «El Español»",
+        "title": "PP y Vox llegan a las curvas: coinciden en menores y burka, chocan en inmigración legal, Europa y clima",
+        "body": [
+          "La negociación está en pausa por Navidad justo cuando había alcanzado los «puntos de fricción». Según <em>El Español</em>, los equipos de Miguel Tellado e Ignacio Garriga coinciden en prohibir el burka en espacios públicos, en devolver a los menores no acompañados con sus familias y en usar el arraigo como criterio para repartir ayudas. Les separan tres asuntos. En inmigración, el PP la quiere «legal y ordenada» y rechaza la palabra «remigración»; Vox reclama retornos que alcanzarían a residentes legales. En clima, el PP busca plazos más flexibles y Vox, derogar el paquete europeo. El tercero es la relación con la propia UE.",
+          "Hay un aviso jurídico: el Constitucional ha suspendido la primera ley autonómica, la valenciana, que llevaba a la práctica la «prioridad nacional». Nadie espera un pacto antes de Reyes. La investidura no corre peligro, porque Abascal garantiza sus votos, y se mantiene para la semana del 11 de enero. Antes, el lunes y el martes, el Rey recibe a los partidos."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Debate_Electoral_de_Santiago_Abascal_en_la_Academia_de_Televisi%C3%B3n_27%C2%B711%C2%B72026_-_55682967547.jpg/1280px-Debate_Electoral_de_Santiago_Abascal_en_la_Academia_de_Televisi%C3%B3n_27%C2%B711%C2%B72026_-_55682967547.jpg",
+          "alt": "Santiago Abascal, Pedro Sánchez, Alberto Núñez Feijóo y Ada Colau, de pie en el plató del debate electoral",
+          "credit": "Vox España / Wikimedia Commons · CC0",
+          "caption": "Abascal, Sánchez, Feijóo y Colau antes del debate electoral de noviembre. La foto la distribuyó Vox."
+        },
+        "link": {
+          "url": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
+          "source": "El Español"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Lo que se pacte en Madrid tendrá que caber en Bruselas",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Los dos partidos han dejado lo difícil para el final. Dos de los tres desacuerdos, inmigración y clima, están regulados en buena parte por normas europeas que un Gobierno español no puede cambiar solo. El tercero es Europa misma: Vox reprocha al PP sus acuerdos con socialistas y liberales en Bruselas y propone un eje Madrid–Roma–París, con Meloni y Le Pen. A eso se suma la rebaja de impuestos que ambos prometen, que debe encajar con las cuentas públicas y los compromisos fiscales."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Primero, lo que diga Abascal al Rey el martes. Después, si el texto final habla de «remigración» o la sustituye por otra fórmula, como ocurrió con la «prioridad nacional» en las autonomías. Y el 21 de enero, la primera cumbre europea de Feijóo: ahí se verá si su socio le condiciona el voto sobre el presupuesto de la UE y Ucrania."
+            }
+          ],
+          "key": "Para tu TFG, el tercer desacuerdo es el que cuenta. Un Gobierno español con un socio reticente a integrar más competencias en la UE puede pesar en el próximo presupuesto comunitario, del que dependen IRIS² y buena parte de la política espacial."
+        },
+        {
+          "type": "chart",
+          "title": "Los grandes tenedores compran menos pisos usados en Catalunya",
+          "note": "Viviendas de segunda mano adquiridas por grandes tenedores, en periodos de 12 meses",
+          "bars": [
+            {
+              "label": "Antes del impuesto del 20 %",
+              "value": 7393,
+              "display": "7.393"
+            },
+            {
+              "label": "Después",
+              "value": 4426,
+              "display": "4.426",
+              "highlight": true
+            }
+          ],
+          "footnote": "Comparación de los 12 meses anteriores y posteriores al 27 de junio de 2025. Fuente: Direcció General de Tributs, vía EFE y Diari de Tarragona (26 dic 2026)."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Catalunya · Vivienda, 26 dic",
+              "title": "El impuesto del 20 % frena a los grandes compradores, pero no se nota en los alquileres",
+              "text": "En el primer año de la reforma, las compras de grandes tenedores cayeron un 40 % y las de otras inmobiliarias, un 31 %. Las de jóvenes de 33 a 35 años, que ahora pueden pagar un tipo reducido del 5 %, subieron un 29 %. El total de operaciones casi no cambió. El informe pide prudencia: parte del efecto se debe a que los grandes tenedores adelantaron compras y los jóvenes las retrasaron. Y ve «inciertos» los efectos sobre el alquiler, donde los contratos nuevos de más de un año bajaron un 0,7 %.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/economia/279016/adquisicion-pisos-usados-grandes-tenedores-cae-40-ano.html",
+                "source": "Diari de Tarragona, con EFE"
+              }
+            },
+            {
+              "kicker": "Generalitat · Autogobierno, 26 dic",
+              "title": "Espadaler cree que la ley catalana de memoria está a salvo, pero no la financiación",
+              "text": "El conseller de Justícia sostiene que la norma, aprobada este mes por el Parlament, «no se verá afectada» por el próximo Gobierno. Le preocupan más dos acuerdos pendientes con el Estado: la condonación de la deuda del fondo autonómico y el nuevo modelo de financiación. Da por segura la llegada de 92 jueces y fiscales a Catalunya en 2027 y de otros 95 en 2028. Y admite un problema propio: el uso del catalán en la justicia. «No vamos bien», resume.",
+              "link": {
+                "url": "https://www.europapress.es/catalunya/noticia-espadaler-afirma-ley-catalana-memoria-no-vera-afectada-proximo-gobierno-20261226101815.html",
+                "source": "Europa Press"
+              }
+            },
+            {
+              "kicker": "Tarragona · Municipales 2027, 26 dic",
+              "title": "El Parador rompe la relación entre ERC y Junts en Tarragona a menos de cinco meses de las elecciones",
+              "text": "Junts apoyó el martes ceder al Estado el antiguo Banco de España, y el alcaldable de ERC, Xavier Puig, habló en el pleno de «corruptores y corruptos» y de «fraude electoral». El de Junts, Jordi Sendra, estudia una querella por calumnias. Puig le reprocha haber votado con el PSC en el 99,4 % de las ocasiones, según su propio recuento. La consecuencia va más allá del enfado: se complica una alternativa independentista a Rubén Viñuales en las municipales del 23 de mayo.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278978/relaciones-rotas-divorcio-erc-junts-cinco-meses-municipales.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Tarragona · Tribunales, 23 dic",
+              "title": "El caso Montoro se queda en Tarragona",
+              "text": "La Audiencia Provincial ha rechazado el último intento de las defensas de llevar la causa a Madrid. El Juzgado de Instrucción número 2 seguirá investigando si el exministro de Hacienda del PP favoreció con cambios legales a empresas gasistas a cambio de pagos al despacho Equipo Económico, que él fundó. Montoro está investigado, no condenado. El asunto llega en mal momento para el PP, que se dispone a volver a la Moncloa.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278910/investigacion-caso-montoro-seguira-manos-juez-tarragona.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · Movilidad, 23 dic",
+              "title": "El autobús a demanda de Reus llegará al sur de la ciudad con los primeros vehículos eléctricos de la flota",
+              "text": "Reus Transport ha recibido cuatro minibuses eléctricos para unos 30 pasajeros y con al menos 170 kilómetros de autonomía. Empezarán a circular previsiblemente en enero. Renovarán el BUS x TU de la zona norte, en marcha desde marzo de 2023, y permitirán extenderlo al sur durante 2027, primero para vecinos y para desplazamientos a centros educativos y asistenciales.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/278891/bus-x-reus-creix-quatre-nous-minibusos-electrics-i-nova-zona-cobertura.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "NASA · Rocket Lab · Eta Space · 23 dic",
+        "title": "La primera gasolinera espacial empieza con un satélite pequeño",
+        "dek": "LOXSAT ya está en órbita para ensayar algo que Artemis necesita y nadie domina: guardar oxígeno líquido en el espacio y pasarlo de un depósito a otro.",
+        "body": [
+          "Un cohete Electron de Rocket Lab lo lanzó el miércoles desde Nueva Zelanda a unos 450 kilómetros de altura. Durante <b style=\"font-weight: 600;\">nueve meses</b> probará once tecnologías para manejar combustibles muy fríos. La dificultad es doble. El oxígeno líquido debe mantenerse a unos 180 grados bajo cero para que no se evapore, y sin gravedad no se queda en el fondo del depósito: flota y se pega a las paredes.",
+          "Lo ha construido Eta Space, una empresa de Florida, con un contrato de la NASA de unos 27 millones de dólares firmado en 2020. Con los datos quiere desarrollar Cryo-Dock, un depósito en órbita previsto para principios de la década de 2030. No es la prueba que desbloquea el alunizaje: esa la tiene pendiente SpaceX, con el trasvase entre dos naves Starship. Pero sí la primera ocasión, según la NASA, de ver varias de estas técnicas funcionando juntas en el entorno real."
+        ],
+        "image": {
+          "src": "https://images-assets.nasa.gov/image/CSN_1518/CSN_1518~large.jpg",
+          "alt": "El satélite LOXSAT en una sala limpia, cubierto de aislante plateado y con un panel de células solares negras",
+          "credit": "NASA / Rocket Lab · Dominio público",
+          "caption": "LOXSAT en las instalaciones de Rocket Lab en Long Beach, California, en marzo de 2026."
+        },
+        "link": {
+          "url": "https://nglobenews.com/en/article/us-nasa-rocket-lab-loxsat-cryogenic-refuelling-demo-launch-2026-12-23",
+          "source": "N Globe News, con NASA"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Del ensayo al depósito",
+          "note": "Fechas objetivo · sujetas a cambios",
+          "items": [
+            {
+              "when": "23 dic 2026",
+              "title": "LOXSAT",
+              "text": "En órbita. Nueve meses de pruebas con oxígeno líquido.",
+              "highlight": true
+            },
+            {
+              "when": "Próx. meses",
+              "title": "Trasvase entre Starship",
+              "text": "SpaceX debe pasar combustible de una nave a otra. Sin fecha oficial."
+            },
+            {
+              "when": "2027",
+              "title": "Artemis III",
+              "text": "Ensayo tripulado de acoplamiento en órbita terrestre."
+            },
+            {
+              "when": "Finales 2028",
+              "title": "Artemis IV",
+              "text": "Regreso de astronautas a la superficie, como pronto.",
+              "highlight": true
+            },
+            {
+              "when": "Años 2030",
+              "title": "Cryo-Dock",
+              "text": "Depósito orbital comercial que planea Eta Space."
+            }
+          ],
+          "footnote": "Fuentes: N Globe News (23 dic), Ars Technica (21 dic) y números anteriores de Perigeo."
+        },
+        {
+          "type": "analysis",
+          "title": "Quien venda combustible en órbita pondrá condiciones",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El modelo lunar de EE.UU. se apoya cada vez más en servicios comprados a empresas. Hay una señal reciente: por primera vez desde 2010, el Congreso ha aprobado una ley de la NASA sin reafirmar su apoyo al SLS, el cohete público de Artemis, según <em>Ars Technica</em>. Si el repostaje en órbita funciona, los cohetes gigantes de un solo uso pierden parte de su razón de ser y gana valor quien controle los depósitos."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Europa ha empezado a moverse, con cantidades modestas. La ESA reasignó este mes 260 millones de euros, sobre todo a vuelo tripulado y exploración robótica, incluida la misión Luna Bridge con Japón, y financia cuatro lanzadores privados. Ninguna de esas partidas es un depósito orbital. El riesgo es repetir con el combustible la dependencia que ya existe con los cohetes y las constelaciones."
+            }
+          ],
+          "key": "Añade el repostaje a tu TFG como infraestructura crítica. El artículo II del Tratado del Espacio impide apropiarse de la Luna, pero no regula quién puede negar combustible a una nave ajena. Ese vacío puede importar tanto como el del hielo lunar."
+        },
+        {
+          "type": "chart",
+          "title": "Lo que la ESA ha firmado con cada lanzador privado",
+          "note": "European Launcher Challenge, en millones de euros",
+          "bars": [
+            {
+              "label": "Isar Aerospace (Alemania)",
+              "value": 197.8,
+              "display": "197,8"
+            },
+            {
+              "label": "Rocket Factory Augsburg (Alemania)",
+              "value": 186.9,
+              "display": "186,9"
+            },
+            {
+              "label": "MaiaSpace (Francia)",
+              "value": 173,
+              "display": "173"
+            },
+            {
+              "label": "PLD Space (España)",
+              "value": 158.9,
+              "display": "158,9",
+              "highlight": true
+            }
+          ],
+          "footnote": "Total: 716,6 millones, que se pagan a medida que se cumplen hitos. MaiaSpace fue la última en firmar, el 10 de diciembre. Fuentes: ESA y Space & Sky (10 dic 2026)."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "NASA · Artemis · Houston, 21 dic",
+              "title": "¿Quién mandará en la Luna, la NASA o sus contratistas?",
+              "text": "El administrador Jared Isaacman defiende que la agencia conserve el «mando y control» de las operaciones lunares: «No funcionará si no lo tenemos». El problema es que los aterrizadores se contrataron como un servicio, y SpaceX y Blue Origin tienen sus propios centros de control. La solución inicial serían salas compartidas, con personal mezclado, antes de pasar a un centro integrado en Houston. Isaacman no aclaró si pedirá cambiar los contratos. Es una pregunta jurídica, además de técnica: el Tratado del Espacio hace responsables a los Estados de lo que hagan sus empresas.",
+              "link": {
+                "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+                "source": "Ars Technica"
+              }
+            },
+            {
+              "kicker": "ESA · JAXA · Mercurio, 23 dic",
+              "title": "BepiColombo no consigue soltar su parasol y la ESA no podrá hablar bien con la nave hasta enero",
+              "text": "La pantalla protegía al orbitador japonés durante el viaje y debía desprenderse el 16 de diciembre. Los primeros datos decían que lo había hecho; luego se comprobó que seguía unida al orbitador europeo. La nave está a salvo y la mayoría de sus instrumentos miran hacia el otro lado, aunque el parasol tapa en parte un sensor de rayos X solares. Mercurio pasa ahora por detrás del Sol e interrumpe las comunicaciones, con el máximo el 1 de enero. La ESA promete novedades antes de mediados de mes.",
+              "link": {
+                "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+                "source": "Ars Technica"
+              }
+            },
+            {
+              "kicker": "ISS · NASA · 27 dic",
+              "title": "Mañana, segundo intento de cambiar la bomba averiada de la Estación",
+              "text": "Anil Menon y Joshua Kutryk volverán a salir, como pronto, a las 13.30, hora peninsular. Los ingenieros preparan un procedimiento para soltar el conducto que se atascó en Nochebuena. Si lo logran, retirarán la bomba y colocarán la de repuesto; si no, habrá una tercera salida. La tripulación está a salvo y el otro circuito de refrigeración funciona con normalidad.",
+              "link": {
+                "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+                "source": "NASA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "35 años",
+            "text": "Los que hace hoy de la disolución formal de la URSS, el 26 de diciembre de 1991. Buena parte de este número, de Kyiv al golfo de Finlandia, trata aún de sus fronteras."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "27 dic",
+                "what": "Segundo paseo espacial para reparar la ISS, como pronto (13.30)"
+              },
+              {
+                "when": "28–29 dic",
+                "what": "Consultas del Rey; Abascal y Feijóo, el martes · Artemis III: el cohete sale a la plataforma, según lo previsto (día 28)"
+              },
+              {
+                "when": "30 dic",
+                "what": "Empieza la segunda tregua en Ucrania (22.01, hora peninsular)"
+              },
+              {
+                "when": "11 feb",
+                "what": "Reus · Primer Fórum de Innovación CatSud, en firaReus"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Lee juntos los artículos VI y IX del Tratado del Espacio de 1967. El VI obliga a los Estados a autorizar y supervisar a sus empresas; el IX, a consultar antes de causar interferencias. Aplícalos al debate sobre el mando en la Luna: si decide un contratista, ¿quién consulta a China?"
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Un grupo de países de la ESA encabezado por Italia ha aportado 177 millones de euros más para una futura red de satélites de vigilancia, según <em>Space Intel Report</em>. Oportunidad: identificar en enero a los integradores italianos y ofrecerles subsistemas o análisis térmico antes de las licitaciones."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: The Kyiv Independent (25–26 dic), Al Jazeera (25–26 dic), BBC (25–26 dic), Euronews (26 dic), Infobae (25 dic), The Jerusalem Post con Reuters (25 dic), The Defense Post (23 dic), El Español (26 dic), Córdoba Buenas Noticias (26 dic), Ara (25 dic), Europa Press (26 dic), Diari de Tarragona (22–26 dic), N Globe News (23 dic), Starlust (21 dic), Ars Technica (21–23 dic), Space.com (24 dic), ESA (10 dic), Space & Sky (10 dic), Space Intel Report (17 dic) y NASA (24 dic). Los balances de bajas y de violaciones de la tregua proceden de las partes en conflicto y no están verificados; el número de heridos en Kyiv varía según la fuente. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 26.12.2026."
+}
