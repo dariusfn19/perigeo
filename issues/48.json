@@ -1,0 +1,462 @@
+{
+  "number": 48,
+  "week": 52,
+  "date": "2026-12-27",
+  "dateLabel": "Domingo, 27 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Israel ha matado al jefe militar de Hezbolá al sur de Beirut, en plena ola de protestas del grupo en Líbano. En Europa, un dron presuntamente ruso cayó anoche en Polonia y Zelenski teme otro ataque masivo antes de Año Nuevo.",
+      "Canarias cierra el año con casi el doble de llegadas por mar, una crisis que Feijóo recibirá sin saber aún si Vox entra en su Gobierno. El Rey empieza mañana las consultas.",
+      "El cohete de Artemis III sale mañana a la plataforma para una prueba de combustible. Un europeo pilotará la misión, pero el rumbo lo decide Washington."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Líbano · Israel · Irán · 26–27 dic",
+        "title": "Israel mata al jefe militar de Hezbolá al sur de Beirut, en plena revuelta del grupo contra el Gobierno libanés",
+        "dek": "Es el golpe más importante contra Hezbolá desde que Gadi Eisenkot es primer ministro. El entierro es hoy y falta por ver si Irán cumple su amenaza de responder.",
+        "body": [
+          "Bilal Abu Issa, jefe del Estado Mayor de Hezbolá, murió ayer en un bombardeo contra un edificio de viviendas en Dohet al-Hoss, al sur de la capital. El grupo lo confirmó horas después. Llevaba <b style=\"font-weight: 600;\">alrededor de un año</b> en el cargo, desde que Israel mató a su antecesor, y es el tercer jefe militar de la organización que Israel elimina desde octubre de 2023. El ejército israelí dice que dirigía la reconstrucción de su capacidad militar. Según la prensa israelí, el Gobierno aprobó el ataque y Washington fue informado.",
+          "El golpe llega en un momento muy delicado para Líbano. Hezbolá protesta en la calle desde el 1 de diciembre porque el Gobierno llevó al tribunal que juzga los casos de seguridad nacional la incautación de media tonelada de explosivos del grupo. Ayer sus seguidores bloquearon con tierra y escombros los accesos al aeropuerto de Beirut, que suspendió todos los vuelos esta mañana. Hezbolá ha levantado el bloqueo para el funeral, pero promete anunciar nuevas acciones. El presidente, Joseph Aoun, ofrece diálogo y descarta dar marcha atrás."
+        ],
+        "quote": {
+          "text": "Irán ha prometido en el pasado que reaccionaría a cualquier ataque contra los suburbios del sur de Beirut, o contra altos cargos de Hezbolá, con uno propio contra Israel.",
+          "author": "Randa Slim, directora del programa de Oriente Medio del Stimson Center · A la BBC"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Dahieh_Al_Janubiya-25.jpg/1280px-Dahieh_Al_Janubiya-25.jpg",
+          "alt": "Solar lleno de escombros entre bloques de viviendas en los suburbios del sur de Beirut",
+          "credit": "Magne Hagesæter / Wikimedia Commons · CC BY-SA 3.0",
+          "caption": "Foto de archivo: los suburbios del sur de Beirut en junio de 2008, dos años después de la guerra de 2006. No corresponde al ataque de ayer."
+        },
+        "link": {
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "source": "BBC"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "4.390",
+              "label": "muertos en Líbano por ataques israelíes desde marzo, según el Ministerio de Sanidad libanés, que no separa civiles y combatientes"
+            },
+            {
+              "value": "3.000",
+              "label": "bloques de pisos sin calefacción en Kyiv, como mínimo, según Zelenski"
+            },
+            {
+              "value": "4.975",
+              "label": "personas huyeron el viernes de Gallabat, en la frontera entre Sudán y Etiopía, según la OIM"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Desarmar a Hezbolá, con un Estado débil y un vecino que no espera",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El acuerdo que patrocinó EE.UU. en junio ataba dos cosas: Hezbolá entregaba las armas y las tropas israelíes salían del sur. No se ha completado ninguna de las dos. El grupo considera nulo el pacto e Israel sigue ocupando decenas de localidades. En medio está un Gobierno libanés que en marzo prohibió las actividades militares de Hezbolá y que ahora intenta aplicar esa decisión en los tribunales."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Primero, si Irán responde o deja pasar el ataque, en plena guerra con EE.UU. e Israel. Después, si Hezbolá vuelve a bloquear el aeropuerto tras el funeral. Y a medio plazo, la salida por fases de los cascos azules, aprobada por el Consejo de Seguridad el 18 de diciembre: dejará la frontera con menos testigos justo cuando más falta hacen."
+            }
+          ],
+          "key": "Es un buen caso para Relaciones Internacionales: un acuerdo con condiciones cruzadas y sin un árbitro que decida quién cumple primero. Algo parecido falla en la tregua de Ucrania y puede fallar en las «zonas de seguridad» lunares de los Acuerdos Artemis si nadie verifica."
+        },
+        {
+          "type": "analysis",
+          "title": "De Finlandia a Polonia: la guerra se sale del mapa",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "En cuatro días, dos países de la OTAN han denunciado la entrada en su espacio aéreo de aparatos presuntamente rusos: el misil derribado en Finlandia el día 23, un avión militar frente a Porvoo el 25 y un dron que cayó anoche en Polonia. Las causas no parecen iguales. Varsovia cree que el dron se desvió por las interferencias electrónicas ucranianas; Helsinki no ve intención en el caso del misil. Nadie ha presentado pruebas de un ataque deliberado."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Que sean accidentes no los hace inofensivos: obligan a decidir en minutos si se dispara. Polonia ya anunció en noviembre una zona de exclusión aérea junto a Ucrania para principios de 2027, y Von der Leyen promete presentar a comienzos de año la Estrategia de Seguridad Europea, varias veces aplazada. El riesgo político es acostumbrarse a que cada incidente se cierre con un comunicado."
+            }
+          ],
+          "key": "Busca en esa estrategia qué dice del espacio. Si la vigilancia del flanco oriental depende de satélites propios, IRIS² y la observación por radar pasan de política industrial a política de defensa. Sería una fuente primaria excelente para tu TFG."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Ucrania · Rusia · 26–27 dic",
+              "title": "Zelenski avisa de otro ataque masivo antes de la tregua de Año Nuevo",
+              "text": "Según la inteligencia ucraniana, Rusia acumula misiles para golpear en los días previos al 30 de diciembre, cuando empieza la segunda pausa de 48 horas. Zelenski afirma además que en el ataque a una central de Kyiv se usaron misiles balísticos norcoreanos, un mes después de que sus servicios dijeran que Pyongyang había frenado los envíos. Ayer dos personas murieron en Sloviansk por bombas aéreas. Esta madrugada, canales de Telegram atribuyeron a Ucrania un ataque contra una fábrica de componentes electrónicos en Briansk, quizá con su nuevo misil FP-7; no está confirmado.",
+              "link": {
+                "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "Polonia · OTAN · 26 dic",
+              "title": "Un dron presuntamente ruso cae en Polonia, a unos 12 kilómetros de Hrubieszów",
+              "text": "Entró anoche durante un ataque ruso contra Ucrania y activó la alerta en el este del país. No hubo heridos ni daños, y los restos han aparecido en un campo. El mando militar apunta a un desvío causado por la guerra electrónica ucraniana, una explicación aún preliminar. El mismo día, dos cazas polacos interceptaron un avión ruso de reconocimiento sobre el Báltico. En noviembre, tres misiles de crucero rusos se estrellaron en Polonia.",
+              "link": {
+                "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "Serbia · Presidenciales · Hoy",
+              "title": "Serbia elige presidente con el candidato de los estudiantes como favorito",
+              "text": "Los colegios cierran a las 20.00. Radomir Šaičić, catedrático de Química de 65 años, tiene el apoyo de la Lista Estudiantil, que ya ganó las legislativas de octubre. Se enfrenta al ministro del Interior saliente, Ivica Dačić, y al empresario Bogoljub Karić; no hay sondeos. El partido de Vučić, que gobernó 14 años, no presenta a nadie. Pesa la explosión de la fábrica de Prva Iskra, con al menos 20 muertos. <em>The New York Times</em> publicó que la inteligencia de EE.UU. la atribuye al espionaje militar ruso; Moscú lo niega y Belgrado aún no ha fijado la causa.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_1.jpg/1280px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_1.jpg",
+                "alt": "Edificio de la Asamblea Nacional de Serbia, con cúpulas verdes, en Belgrado",
+                "credit": "kallerna / Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "La Asamblea Nacional, en Belgrado, donde la Lista Estudiantil tiene 140 de los 250 escaños."
+              },
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Cuba · EE.UU. · 26–27 dic",
+              "title": "Crece la presión sobre Cuba, y también las dudas en el Congreso de EE.UU.",
+              "text": "La República Dominicana ha incautado, con ayuda estadounidense, 265.740 litros de diésel destinados a la isla. AFP cuenta unos 20 aviones cisterna militares trasladados a Florida, y el Mando Sur enmarca su actividad en maniobras. Díaz-Canel dice que Cuba se prepara para una agresión y que «no habrá rendición». En Washington, legisladores de los dos partidos avisan de que atacar sin permiso del Congreso sería ilegal. El 3 de enero los demócratas toman el control de ambas cámaras, y el coste político de una operación subirá.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Sudán · Etiopía · 25–27 dic",
+              "title": "Sudán habla de «declaración de guerra» de Etiopía y lleva el caso al Consejo de Seguridad",
+              "text": "El ministro de Exteriores sudanés acusa a Adís Abeba de atacar a través de los paramilitares de las RSF, que dicen haber tomado la zona fronteriza de Gallabat; el ejército asegura que los rechazó. Etiopía niega toda implicación y pide un alto el fuego, y Macron ha hablado con Abiy Ahmed. La ONU se reúne mañana de urgencia a petición de Jartum. El día 25 contábamos el riesgo de que la guerra cruzara la frontera: ahora el paso está cerrado y miles de civiles han huido.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Israel · Tel Aviv, 26 dic",
+              "title": "La protesta en favor de Netanyahu acaba con 123 atendidos y 29 detenidos",
+              "text": "Cientos de manifestantes de derechas invadieron la autopista Ayalon y la policía respondió con cañones de agua y granadas aturdidoras. Entre los atendidos por los servicios de emergencia hay 37 agentes. Netanyahu mantendrá las marchas hasta que caiga el Gobierno en minoría de Eisenkot, investido con votos de partidos árabes. El primer ministro reveló además varias detenciones por amenazas a cargos electos y por planear un asesinato.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+                "source": "BBC"
+              }
+            },
+            {
+              "kicker": "Golfo · Irak · 26 dic",
+              "title": "La guerra del Golfo deja dos muertas en Riad y tensa Bagdad",
+              "text": "Los restos de un misil interceptado mataron a dos mujeres e hirieron a 24 personas en la capital saudí, las primeras muertes allí por estos ataques desde octubre. Riad culpa a los hutíes, que reivindicaron acciones contra dos centrales eléctricas. En Irak, la milicia proiraní Kataib Hezbolá pidió a los vecinos que se alejaran de la embajada de EE.UU. y amenazó a socios del primer ministro, Ali al Zaidi, que intenta someter a los grupos armados. El Gobierno desplegó a las fuerzas de seguridad por toda Bagdad.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Bangladesh · India · 26 dic",
+              "title": "Bangladesh, en alerta ante el regreso anunciado de Sheikh Hasina",
+              "text": "La ex primera ministra, de 79 años, planea cruzar mañana desde la India por Benapole, pese a tener una condena a muerte dictada en su ausencia por la represión de 2024. Sus seguidores han cortado carreteras y aislado de la capital más de 20 distritos. La policía ha instalado 43 controles y el paso ha suspendido el comercio dos días. También es un problema para Nueva Delhi, que ha acogido durante dos años a una condenada por la justicia de su vecino.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+                "source": "BBC"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "32.661",
+        "statLabel": "personas han llegado a Canarias por mar en 2026, hasta el 23 de diciembre: un 83,8 % más que en 2025",
+        "title": "Canarias cierra el año con casi el doble de llegadas, y Feijóo hereda la crisis que prometió resolver",
+        "body": [
+          "Los datos son del Gobierno canario y los publica hoy <em>El Español</em>. La subida no fue gradual: hasta septiembre las llegadas caían un 44 %, y <b style=\"font-weight: 600;\">casi ocho de cada diez</b> personas han desembarcado desde octubre. El Hierro, con unos 12.000 habitantes, ha recibido a 25.058. Gambia y Senegal sustituyen a Mauritania como puntos de salida. El registro oficial cuenta 39 muertos y 231 desaparecidos, frente a 16 y 34 un año antes. Interior no ha publicado su balance del 15 de diciembre.",
+          "Feijóo promete un mando único, más medios, presencia estable de Frontex y recurrir al Ejército. La parte difícil depende de otros: Bruselas recuerda que necesita una petición formal de España, y vigilar frente a la costa africana exige acuerdos con los países de origen. Vox, cuyos votos necesita, pide bloquear los cayucos con la Armada y eliminar la regularización por arraigo."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/La_Restinga_Harbour-El_Hierro.jpg/1280px-La_Restinga_Harbour-El_Hierro.jpg",
+          "alt": "Pequeño puerto pesquero con barcas, rodeado de roca volcánica, en La Restinga",
+          "credit": "Pepelopex / Wikimedia Commons · CC BY-SA 3.0",
+          "caption": "El puerto de La Restinga, en El Hierro, en marzo de 2005. Es uno de los dos de la isla donde se atiende a los rescatados."
+        },
+        "link": {
+          "url": "https://www.elespanol.com/espana/politica/20261227/feijoo-heredara-creciente-crisis-migratoria-canarias-cierra-doble-irregulares-ano-anterior/1003744507378_0.html",
+          "source": "El Español"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Un año que se decidió en otoño",
+          "note": "Personas llegadas a Canarias por mar en 2026",
+          "bars": [
+            {
+              "label": "Enero–septiembre",
+              "value": 7238,
+              "display": "7.238"
+            },
+            {
+              "label": "Octubre",
+              "value": 5306,
+              "display": "5.306"
+            },
+            {
+              "label": "Noviembre",
+              "value": 16789,
+              "display": "16.789",
+              "highlight": true
+            },
+            {
+              "label": "Diciembre (hasta el 23)",
+              "value": 3328,
+              "display": "3.328"
+            }
+          ],
+          "footnote": "La cifra de octubre está calculada por diferencia a partir del total. Fuente: Gobierno de Canarias, vía El Español (27 dic 2026)."
+        },
+        {
+          "type": "analysis",
+          "title": "Vox no tiene prisa, y eso también es negociar",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El Rey abre mañana las consultas, con el PNV en primer lugar; Vox, PSOE y PP van el martes. El PP quiere votar la investidura el 11 y 12 de enero para que Feijóo llegue como presidente al Consejo Europeo del 21 y 22. En Vox dicen que dar una fecha «es imposible» y hablan también de la semana del 18. Quien tiene el calendario en contra es Feijóo: ya pidió retrasar la cumbre y António Costa mantuvo las fechas."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si Abascal aclara el martes si quiere ministerios. Según <em>El Diario de Madrid</em>, no aceptaría solo carteras de menor peso, como Agricultura, y a Vox le interesa Exteriores. Otro pulso es la duración: el PP busca apoyo para cinco Presupuestos y Vox recela de comprometerse por adelantado."
+            }
+          ],
+          "key": "Exteriores es la cartera que debes seguir. Desde ahí se fija buena parte de la posición española en la ONU y de la relación con Washington. Un cambio de manos podría alterar el papel de España en la autonomía europea que estudias."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Gobierno · Economía, 27 dic",
+              "title": "El PP dibuja una gran vicepresidencia económica con vivienda e infraestructuras",
+              "text": "Coordinaría cuatro ministerios: Hacienda, Economía, Industria —con Energía— y Trabajo. Juan Bravo suena para Hacienda y Alberto Nadal, para Economía, Industria o la Oficina Económica de la Moncloa; no hay nada ofrecido en firme. De esa vicepresidencia dependerían las dos grandes promesas de Feijóo: un millón de viviendas en cuatro años y 300.000 millones para trenes, carreteras y aeropuertos. Si se confirma, será la puerta a la que tendrán que llamar Reus y Tarragona por Bellissens y la intermodal.",
+              "link": {
+                "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261227/vicepresidencia-economica-perfila-feijoo-englobara-vivienda-infraestructuras-ministerios-hacienda-economia-industria-trabajo/1003744506120_0.html",
+                "source": "El Español"
+              }
+            },
+            {
+              "kicker": "Generalitat · Discurso de Sant Esteve, 26 dic",
+              "title": "Illa promete «tender la mano» sin renunciar «a nada de lo que somos»",
+              "text": "En su mensaje navideño, el president llamó a reforzar el autogobierno, la lengua y la convivencia, y dio por recuperada la «plena normalización» política e institucional. Junts le niega legitimidad: Mònica Sales le ha recordado esta mañana que defendió la aplicación del 155. El tono anticipa la estrategia del Govern ante PP y Vox: firmeza en las competencias, sin romper los puentes.",
+              "link": {
+                "url": "https://www.europapress.es/catalunya/noticia-illa-reivindica-autogobierno-tiende-mano-acordar-aquello-sea-bueno-catalunya-20261226210645.html",
+                "source": "Europa Press"
+              }
+            },
+            {
+              "kicker": "Vila-seca · Urbanismo, 27 dic",
+              "title": "Vila-seca planea suelo para hasta 4.200 viviendas, pero gran parte depende de una carretera",
+              "text": "El avance del nuevo plan urbanístico, en exposición pública, prevé llegar a 29.000 habitantes en 2045 y no añade suelo industrial: quedan 90 hectáreas por edificar. La mayor zona, entre la Via Màxima y la A-7, tiene sitio para unos 3.500 pisos. Hasta que abra el vial que saque de allí las mercancías peligrosas de la química, solo podría levantarse un millar.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/costa/279046/vila-seca-proyecta-crecimiento-20-anos-tres-ejes-frena-creacion-nuevo-suelo-industrial.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · Energía, 27 dic",
+              "title": "La luz pinchada en Reus equivale al consumo anual de unos 1.270 hogares",
+              "text": "Endesa ha detectado este año 232 fraudes, con más de 4,4 millones de kWh, y sitúa tres barrios de la ciudad entre los más complicados de Catalunya: Sant Josep Obrer, Mas Abelló y Gaudí. Solo una decena de casos, hasta noviembre, tenía que ver con plantaciones de marihuana. El dato da escala a los apagones de Sant Josep Obrer que contamos el día 24: los pinchazos debilitan la red y perjudican a quien sí paga.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/278997/luz-pinchada-reus-permitiria-abastecer-pueblo-montbrio-camp-ano.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Tarragona · Movilidad, 26 dic",
+              "title": "Unas 80 multas al día en la zona de bajas emisiones de Tarragona",
+              "text": "La sanción es de 200 euros. La nueva ordenanza da a los coches sin etiqueta censados en la ciudad un año más, hasta el 31 de diciembre de 2027. Si vas desde Reus con un vehículo sin distintivo, esa prórroga no te cubre: necesitas autorización y cumplir alguno de los supuestos previstos. Los accesos esporádicos suben de 12 a 24 al año. La etiqueta B perderá el acceso libre en enero de 2028.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/278937/tarragona-sanciona-ochenta-vehiculos-dia-incumplir-limitaciones-zona-bajas-emisiones.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "NASA · Artemis III · Mañana, 28 dic",
+        "title": "El cohete de Artemis III sale mañana a la plataforma, sin nave y sin etapa superior",
+        "dek": "La NASA quiere llenarlo de combustible el 6 de enero para probar unas conexiones nuevas, pensadas para reducir las fugas de hidrógeno.",
+        "body": [
+          "El traslado empieza, como pronto, a las 12.00, hora peninsular, y puede durar <b style=\"font-weight: 600;\">doce horas</b> para unos seis kilómetros. Solo salen la etapa central del SLS y sus dos aceleradores. La prueba, el 6 de enero, cargará hidrógeno y oxígeno líquidos y llevará la cuenta atrás hasta los últimos 30 segundos. Lo que se examina son las piezas por las que entra el combustible, fabricadas de nuevo a partir de lo aprendido en las misiones anteriores.",
+          "El vuelo está previsto de forma provisional para el verano de 2027 y no irá a la Luna. Cuatro astronautas, con el europeo Luca Parmitano como piloto, ensayarán en órbita terrestre el encuentro con los aterrizadores de SpaceX y Blue Origin. Como no hace falta el empuje para salir hacia la Luna, el cohete llevará un espaciador en lugar de la etapa superior."
+        ],
+        "image": {
+          "src": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
+          "alt": "La etapa central naranja del cohete SLS entre sus dos aceleradores blancos, rodeada de plataformas de trabajo",
+          "credit": "NASA / Frank Michaux · Dominio público",
+          "caption": "La etapa central y los aceleradores de Artemis III en el edificio de ensamblaje del Centro Kennedy, el 26 de octubre."
+        },
+        "link": {
+          "url": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+          "source": "NASA"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Lo que se juega Artemis de aquí a 2028",
+          "note": "Fechas objetivo · hora peninsular · sujetas a cambios",
+          "items": [
+            {
+              "when": "28 dic",
+              "title": "Salida a la plataforma",
+              "text": "Etapa central y aceleradores, hacia la 39B. Desde las 12.00.",
+              "highlight": true
+            },
+            {
+              "when": "6 ene",
+              "title": "Prueba de carga",
+              "text": "Combustible y cuenta atrás hasta los 30 segundos."
+            },
+            {
+              "when": "1.ª mitad de 2027",
+              "title": "Trasvase entre Starship",
+              "text": "Dos naves deben acoplarse y pasarse combustible, según Ars Technica."
+            },
+            {
+              "when": "Verano 2027",
+              "title": "Artemis III",
+              "text": "Ensayo tripulado en órbita terrestre.",
+              "highlight": true
+            },
+            {
+              "when": "2028",
+              "title": "Artemis IV",
+              "text": "Regreso de astronautas a la superficie."
+            }
+          ],
+          "footnote": "Fuentes: NASA (23 dic), SpacePolicyOnline, FlightGlobal (14 dic) y Ars Technica (24 dic)."
+        },
+        {
+          "type": "analysis",
+          "title": "Europa pilota la misión, pero no fija el rumbo",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Artemis III resume bien la posición europea. Un astronauta de la ESA irá como piloto y el módulo de servicio que propulsa a Orión se fabrica en Europa. Pero el calendario, los aterrizadores y la arquitectura los decide Washington, que este año dejó en pausa la estación Gateway cuando la ESA ya había invertido en ella. De los 260 millones reasignados en Roma el día 15, 60 van a los módulos de servicio séptimo y octavo, y 100 a preparar una nave tripulada propia."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La ESA juega a dos bandas: sigue siendo socia de la NASA y empieza a preparar una alternativa. Las cantidades ponen esa ambición en su sitio. Cien millones pagan estudios y tecnología, no una cápsula, y la siguiente gran decisión no llega hasta la reunión ministerial de 2028, el mismo año en que EE.UU. quiere volver a la superficie."
+            }
+          ],
+          "key": "Aquí tienes una distinción útil para el TFG: ser indispensable no es lo mismo que ser autónomo. El módulo de servicio da influencia a Europa, pero solo mientras exista Orión. Pregúntate qué le quedaría a la ESA si la NASA cambiara otra vez de planes."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Starshield · Ucrania · Pentágono, 24 dic",
+              "title": "SpaceX promete que la red militar de EE.UU. estará lista en Ucrania antes de abril",
+              "text": "La empresa asegura que ha desplazado lanzamientos comerciales de Starlink para acelerar la Space Data Network, una constelación que pertenece al Gobierno estadounidense y que este controla. Hoy Kyiv usa unas 3.500 líneas contratadas por la Fuerza Aérea de EE.UU. sobre la red comercial, las que SpaceX limitó en octubre. El cambio reduciría el papel de Musk, pero no la dependencia: el interruptor pasaría de una empresa a Washington.",
+              "link": {
+                "url": "https://spacenews.com/spacex-cites-extraordinary-efforts-to-accelerate-pentagon-satellite-network/",
+                "source": "SpaceNews"
+              }
+            },
+            {
+              "kicker": "Italia · Vega-C · Mañana, 28 dic",
+              "title": "Italia lanza mañana la mitad de su constelación de radar con un cohete europeo",
+              "text": "El Vega-C despega de Kourou a las 10.44 con seis satélites Nimbus SAR del programa IRIDE, a cargo de Thales Alenia Space. El radar permite observar de noche y a través de las nubes. Serán doce cuando esté completa, a unos 550 kilómetros de altura y centrados sobre todo en territorio italiano. El vuelo, retrasado desde el día 23, es el último del año en la Guayana y lo opera Avio.",
+              "link": {
+                "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
+                "source": "CNES"
+              }
+            },
+            {
+              "kicker": "ISS · NASA · Hoy, 27 dic",
+              "title": "Segundo intento de cambiar la bomba averiada de la Estación Espacial",
+              "text": "La NASA dio anoche el visto bueno: Anil Menon y Joshua Kutryk salen hoy a las 13.30, hora peninsular. Los ingenieros han preparado varios métodos para soltar la abrazadera atascada, incluido desmontar la palanca que estorba. Si les da tiempo, instalarán la bomba de repuesto; si no, habrá una tercera salida. Al cierre de este número el paseo no había empezado.",
+              "link": {
+                "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
+                "source": "NASA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "58 años",
+            "text": "Los que hace hoy del amerizaje del Apolo 8, el 27 de diciembre de 1968: la primera tripulación que orbitó la Luna. Mañana sale a la plataforma otro cohete lunar que, esta vez, se quedará en órbita terrestre."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "28 dic",
+                "what": "Vega-C (10.44) y salida de Artemis III (12.00) · Empiezan las consultas del Rey · Consejo de Seguridad sobre Sudán"
+              },
+              {
+                "when": "30 dic",
+                "what": "Empieza la segunda tregua en Ucrania (22.01, hora peninsular)"
+              },
+              {
+                "when": "3 ene",
+                "what": "EE.UU. · Los demócratas toman el control del Congreso"
+              },
+              {
+                "when": "6 ene",
+                "what": "Artemis III · Prueba de carga de combustible"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Compara dos modelos de soberanía orbital a partir de la noticia de Italia: IRIDE, nacional y coordinado por la ESA, e IRIS², comunitario. ¿Suman autonomía europea o la fragmentan? Es una pregunta de investigación acotada y con fuentes públicas."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "La ESA abrirá, como pronto en febrero, el concurso para tres estudios de cápsula tripulada, y ya ha informado a la industria. Oportunidad: contactar en enero con los candidatos probables —The Exploration Company, Thales Alenia Space, PLD Space— y ofrecerles análisis o subsistemas para la propuesta."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: BBC (26–27 dic), Al Jazeera (26–27 dic), The Kyiv Independent (26–27 dic), Defence Matters (27 dic), Politico (26 dic), El Español (27 dic), El Diario de Madrid (27 dic), Europa Press (26–27 dic), Diari de Tarragona (26–27 dic), NASA (23–26 dic), SpacePolicyOnline (15–27 dic), FlightGlobal (14 dic), Ars Technica (23–24 dic), SpaceNews (24 dic), PPC Land (dic), CNES (dic), Space.com (24 dic) y European Spaceflight (21 dic). Los balances de víctimas y las afirmaciones militares proceden de las partes en conflicto y no están verificados de forma independiente. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 27.12.2026."
+}
