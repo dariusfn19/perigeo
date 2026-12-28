@@ -1,0 +1,471 @@
+{
+  "number": 49,
+  "week": 53,
+  "date": "2026-12-28",
+  "dateLabel": "Lunes, 28 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Estados Unidos ha bombardeado esta madrugada el puerto de La Habana, sin permiso del Congreso y a seis días de que los demócratas lo controlen. Trump alega que allí se montaban drones de ataque; nadie lo ha verificado.",
+      "El Rey empieza las consultas para investir a Feijóo, que tendrá que pelear el presupuesto europeo a los pocos días de llegar a la Moncloa. Cuba le adelanta el primer examen de política exterior.",
+      "La Estación Espacial ya tiene bomba nueva, aunque sin conectar. Y Washington relaja sus normas de exportación espacial mientras endurece las de los chips: en ambos casos, Europa se adapta."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Cuba · EE.UU. · Madrugada del 28 dic",
+        "title": "Estados Unidos bombardea el puerto de La Habana",
+        "dek": "Trump dice haber destruido un astillero donde Cuba montaba drones de ataque. Amenaza con un golpe «mucho más potente» si hay respuesta. No hay balance de víctimas ni verificación independiente.",
+        "body": [
+          "Trump lo anunció en su red social hacia las 8.00, hora peninsular: un «ataque de precisión» contra una instalación militar y un astillero del puerto. Según el secretario de Defensa, Pete Hegseth, lo ejecutaron cazas <b style=\"font-weight: 600;\">F-35</b> y destruyó drones aéreos y navales que Cuba compraba y montaba en secreto. Washington ha difundido imágenes que la cadena australiana ABC no ha podido verificar. La CBS, que cita a dos funcionarios, habla de una operación limitada contra cuatro naves de almacén, sin más ataques previstos por ahora.",
+          "Es el choque más directo entre los dos países desde la invasión de Bahía de Cochinos, en 1961. Horas antes, Díaz-Canel había dicho que Cuba no quiere la guerra, pero tampoco la teme. Al cierre de este número, La Habana no había dado una versión oficial del bombardeo. Su embajador en Madrid lo llama «acción criminal e ilegal», e Irán, violación de la Carta de la ONU. Trump comparece hoy a las 15.30, hora peninsular, según Fox News."
+        ],
+        "quote": {
+          "text": "No se ha hecho el menor esfuerzo por demostrar que Cuba represente un riesgo importante para la seguridad nacional de Estados Unidos.",
+          "author": "Bill Cassidy · Senador republicano, en X, antes del ataque"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cranes_in_Havana_Bay_%2842205125872%29.jpg/1280px-Cranes_in_Havana_Bay_%2842205125872%29.jpg",
+          "alt": "Siluetas de grúas y de un buque en la bahía de La Habana, con el cielo rojizo",
+          "credit": "kuhnmi / Wikimedia Commons · CC BY 2.0",
+          "caption": "Foto de archivo: grúas en la bahía de La Habana, en abril de 2018. No muestra necesariamente el lugar atacado."
+        },
+        "link": {
+          "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+          "source": "ABC (Australia)"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "6 días",
+              "label": "faltan para que los demócratas, contrarios al ataque, tomen el control del Congreso de EE.UU."
+            },
+            {
+              "value": "84,7 %",
+              "label": "de los votos para Radomir Šaičić en las presidenciales serbias, según la comisión electoral"
+            },
+            {
+              "value": "1.750",
+              "label": "drones de ataque, como mínimo, lanzó Rusia en una semana que incluía 48 horas de tregua, según Zelenski"
+            },
+            {
+              "value": "331–0",
+              "label": "fue la votación en la Cámara de Representantes de la ley de chips que Trump no quiere firmar"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Un ataque sin permiso del Congreso, a seis días del relevo",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "EE.UU. asfixia a Cuba con un bloqueo petrolero desde enero, el mismo mes en que capturó a Nicolás Maduro en Venezuela. Este fin de semana había trasladado al menos 22 aviones cisterna a Florida. Congresistas de los dos partidos avisaron de que atacar sin autorización sería ilegal, y los países del Caribe se ofrecieron ayer a mediar. El futuro presidente del Comité de Exteriores de la Cámara, Gregory Meeks, ya había prometido una ley para cortar los fondos de una guerra contra la isla."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Lo primero, si Cuba responde y cómo; la base de Guantánamo está en su propio territorio. Lo segundo, si Washington enseña pruebas del programa de drones o pide que se le crea. Y lo tercero, el 3 de enero: el nuevo Congreso puede votar límites, aunque hacerlos cumplir a un presidente que ya ha atacado es otra cosa."
+            }
+          ],
+          "key": "Tienes un caso de manual sobre el uso preventivo de la fuerza. La Carta de la ONU lo prohíbe salvo legítima defensa ante un ataque armado o mandato del Consejo de Seguridad, y aquí se alega una amenaza futura. El artículo III del Tratado del Espacio somete la actividad en órbita a esa misma Carta: lo que se tolere en La Habana cuenta también como precedente allí arriba."
+        },
+        {
+          "type": "analysis",
+          "title": "La ley de los chips obliga a Europa sin preguntarle",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La norma que Trump deja pasar sin su firma no solo limita lo que venden las empresas estadounidenses. También pide a los aliados que igualen las restricciones, y afecta de lleno a la neerlandesa ASML: sus máquinas más avanzadas nunca se han vendido a China, pero ahora se restringen también las antiguas y su mantenimiento. António Costa, presidente del Consejo Europeo, la ve como una intromisión en decisiones que corresponden a cada país."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Las empresas europeas en China quedan entre dos fuegos: multas de EE.UU. si no cumplen y represalias de Pekín si lo hacen, según su cámara de comercio. Un analista citado por la BBC espera que China responda limitando las tierras raras. Es el flanco más débil de Europa, porque también las necesitan su industria de defensa y sus satélites."
+            }
+          ],
+          "key": "Aquí la dependencia no consiste en que te falte la tecnología: ASML la tiene, y aun así Washington condiciona a quién se la vende. Añade esta variable a tu TFG. La autonomía estratégica exige capacidad propia y también poder decidir sobre ella."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Ucrania · Rusia · 27–28 dic",
+              "title": "Kyiv ataca por primera vez Rusia solo con misiles propios, balísticos incluidos",
+              "text": "El objetivo fue Elektrodetal, una fábrica de Karachev (Briansk) que, según Zelenski, produce componentes para los Iskander y los Kinzhal. Se usaron cuatro modelos ucranianos, entre ellos los balísticos Sapsan y FP-7; no hay verificación independiente de los daños. Esta madrugada, canales de seguimiento sitúan otro impacto en la planta de Smolensk que fabrica los Kh-101, el tipo de misil que Finlandia derribó el día 23. Rusia mató ayer al menos a 13 personas en Ucrania y hoy a tres más en Zaporiyia. La segunda tregua empieza en la noche del miércoles.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+                "source": "BBC"
+              }
+            },
+            {
+              "kicker": "Serbia · Presidenciales, 27 dic",
+              "title": "Serbia completa el relevo: el candidato de los estudiantes arrasa",
+              "text": "Radomir Šaičić, catedrático de Química sin experiencia política, supera con claridad al ministro del Interior saliente, Ivica Dačić, que ronda el 9 %. El dato que enfría la fiesta es la participación: un 33,2 %, según los observadores de CRTA, frente al 69 % de las legislativas de octubre. El partido de Vučić boicoteó la votación. El movimiento controla ya el Parlamento, el Gobierno en formación y la presidencia. La UE se muestra abierta a avanzar en la adhesión si hay reformas y sanciones a Moscú; Šaičić quiere mantener la relación con Rusia.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Eslovaquia · Rusia · 27–28 dic",
+              "title": "Fico viaja a Moscú sin avisar a sus socios",
+              "text": "Un avión del Gobierno eslovaco aterrizó anoche en Vnukovo tras rodear Polonia y los países bálticos. El diario <em>Denník N</em>, que cita fuentes diplomáticas, espera para hoy una reunión con Putin; sería la quinta desde la invasión de 2022. Ni Bratislava ni el Kremlin la habían confirmado al publicarse la noticia. Tras la derrota de Orbán, Fico es el dirigente de la UE más próximo a Moscú, y su voto cuenta allí donde se exige unanimidad, como en las sanciones.",
+              "link": {
+                "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "EE.UU. · China · Taiwán · 27–28 dic",
+              "title": "Trump reniega de la ley de los chips y, de paso, sitúa Taiwán en China",
+              "text": "El jueves dijo que la firmaría; ayer la llamó «equivocada» y «peligrosa», aunque no la bloqueará. Teme que Pekín cancele una gran compra de productos agrícolas. En el mismo mensaje escribió que casi todos los chips se fabrican en «China (¡Taiwán!)», una fórmula que rompe con décadas de ambigüedad calculada. Taipéi respondió hoy que «Taiwán es Taiwán». La norma multiplica las multas por exportar sin permiso, de 300.000 a 1,2 millones de dólares.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+                "source": "BBC"
+              }
+            },
+            {
+              "kicker": "Líbano · Israel · 27–28 dic",
+              "title": "Israel bombardea la Bekaa mientras Hezbolá entierra a su jefe militar",
+              "text": "Un ataque destruyó un edificio en Nabi Chit tras la primera orden de evacuación en meses e hirió a varios rescatistas. En el funeral, Hezbolá habló de «una nueva fase» y dijo que estudia todas las opciones. El bloqueo del aeropuerto de Beirut sigue suspendido, sin que el grupo haya aclarado qué hará después. Las tres explosiones de esta madrugada al sur de la capital se deben al incendio de una fábrica de calzado; Israel niega haber intervenido.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Sudán · Etiopía · 27 dic",
+              "title": "Sudán declara a Etiopía «Estado agresor»",
+              "text": "El consejo de seguridad que preside el general Al Burhan asegura tener pruebas de que los paramilitares de las RSF atacaron desde suelo etíope. Un asesor de Abiy Ahmed lo niega, aunque admite que el grupo ha estado en el país. Arabia Saudí, Egipto, Catar y Turquía figuran entre los seis Estados que piden cerrar el paso a los combatientes, y la UE reclama a Adís Abeba que cumpla su compromiso. El Consejo de Seguridad tenía prevista para hoy una reunión de urgencia.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Bangladesh · India · 28 dic",
+              "title": "Sheikh Hasina llega a la frontera, no la dejan pasar y promete volver a intentarlo",
+              "text": "La ex primera ministra, condenada a muerte en ausencia, apareció esta mañana en el paso de Petrapole y dice que no le permitieron entrar. Volverá a probar el mes que viene. Al menos tres personas murieron hoy por disparos en una marcha de sus seguidores. Dhaka evita así el dilema de detenerla, pero no el problema: su partido ha demostrado que aún puede movilizar la calle.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+                "source": "BBC"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "24",
+        "statLabel": "días para el Consejo Europeo que negociará el presupuesto de la UE 2028–2034",
+        "title": "El Rey abre las consultas y el PP teme llegar «vendido» a Bruselas",
+        "body": [
+          "Felipe VI recibe hoy a UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio. Mañana pasan Abascal, Armengol y Feijóo, que cierra la ronda. ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acuden, y Feijóo les pidió ayer que lo reconsideraran. El candidato no está en duda, porque Vox ya ha comprometido sus votos. Falta el acuerdo de programa, y el PP dice ahora que no hay «plazos».",
+          "La prisa viene de fuera. Feijóo quiere ser investido en la semana del 11 de enero y diez días después tendrá que defender en Bruselas <b style=\"font-weight: 600;\">la PAC y los fondos de cohesión</b>. El PP acusa al Gobierno en funciones de no contarle qué ha negociado ya. «Vamos vendidos al Consejo Europeo», dicen fuentes del partido. Queda un margen: el presupuesto exige unanimidad y no hay obligación de cerrarlo en esa cumbre."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Europa_building_Brussels_2026_01.jpg/1280px-Europa_building_Brussels_2026_01.jpg",
+          "alt": "Fachada del edificio Europa, sede del Consejo Europeo en Bruselas, con su estructura acristalada",
+          "credit": "FrDr / Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "El edificio Europa, sede del Consejo Europeo en Bruselas, donde los 27 se reúnen el 21 y 22 de enero."
+        },
+        "link": {
+          "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+          "source": "Europa Press"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Cuba estalla en pleno traspaso de poderes",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El ataque sorprende a España con un Gobierno en funciones y otro sin formar. Al cierre de este número no habíamos encontrado una posición oficial de la Moncloa ni de Exteriores. En mayo, Albares había descartado «cualquier utilización de la fuerza» para cambiar el destino de Cuba. La izquierda ya presiona: Frente Amplio condena el bombardeo, IU pide consecuencias en la relación con Washington y Compromís exige al ministro que se pronuncie."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Mañana, qué dicen Abascal y Feijóo al salir de la Zarzuela. Cuba obliga al PP a enseñar pronto su política exterior: respaldar a Trump lo acerca a Vox, y pedir respeto al derecho internacional lo alinea con buena parte de Europa. La prensa sitúa a Vox interesado en Exteriores, la cartera donde esa diferencia se notaría antes."
+            }
+          ],
+          "key": "Para un estudiante de Relaciones Internacionales, es una ocasión poco común: ver cómo un país fija posición mientras cambia de Gobierno. Guarda hoy las declaraciones de cada partido y compáralas con lo que voten en la UE dentro de un mes."
+        },
+        {
+          "type": "chart",
+          "title": "Tarragona y Reus, las más endeudadas entre las grandes",
+          "note": "Deuda municipal sobre ingresos corrientes, previsión para 2027, en %",
+          "bars": [
+            {
+              "label": "Tarragona",
+              "value": 51.51,
+              "display": "51,51"
+            },
+            {
+              "label": "Reus",
+              "value": 50.15,
+              "display": "50,15",
+              "highlight": true
+            },
+            {
+              "label": "Lleida",
+              "value": 50.07,
+              "display": "50,07"
+            },
+            {
+              "label": "Girona",
+              "value": 36.1,
+              "display": "36,1"
+            },
+            {
+              "label": "Barcelona",
+              "value": 25.5,
+              "display": "25,50"
+            }
+          ],
+          "footnote": "Selección entre los 25 municipios más poblados de Catalunya. A partir del 75 % hace falta permiso de la Generalitat para pedir préstamos. Fuente: informes de los presupuestos de 2027, vía Diari de Tarragona (28 dic 2026)."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Reus · Tarragona · Cuentas, 28 dic",
+              "title": "Reus y Tarragona encabezan la deuda municipal, pero lejos del límite legal",
+              "text": "Las dos ciudades han saneado sus cuentas; lo que ocurre es que las demás lo han hecho más. Tarragona llegó al 163 % tras la crisis y hoy ronda el 51 %. En 2027 volverá a endeudarse: pedirá 15,9 millones y devolverá 8,8. En la práctica, los dos ayuntamientos conservan margen para pedir préstamos sin tutela, justo cuando esperan que Madrid mantenga las inversiones ferroviarias pendientes.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/279066/tarragona-reus-moderan-deuda-siguen-frente-ranking-catalan.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Gobierno · Quinielas, 27 dic",
+              "title": "Un Ejecutivo de 14 o 15 ministerios, con cuatro posibles para Vox",
+              "text": "Es el escenario que publican <em>La Razón</em> y <em>Vozpópuli</em>, frente a los 22 ministerios actuales. Juan Bravo sigue como favorito para Hacienda y el diplomático Ildefonso Castro, para Exteriores si el PP conserva la cartera. Para Transportes suenan Ethel Vázquez, exconsellera gallega, e Íñigo de la Serna. Son quinielas: Vox no ha decidido si entra. Pero Transportes es el nombre que más importa en el Camp.",
+              "link": {
+                "url": "https://www.elnacional.cat/ca/politica/dentista-enginyera-historiador-art-general-retirat-travessa-ministres-feijoo_1745469_102.html",
+                "source": "ElNacional.cat"
+              }
+            },
+            {
+              "kicker": "Defensa · Líbano · 27 dic",
+              "title": "España cierra veinte años de cascos azules en Líbano",
+              "text": "La misión de la ONU termina el 31 de diciembre. España aporta unos 650 militares, manda el sector este y ha perdido a 15 en el despliegue. La resolución que lo amparaba, la 1701, nunca se cumplió del todo: ni Hezbolá se desarmó al sur del Litani ni Israel dejó de violar territorio libanés. La retirada coincide con la peor escalada en meses.",
+              "link": {
+                "url": "https://www.europapress.es/seguridad-y-defensa/noticia-fin-veinte-anos-presencia-espanola-libano-liderazgo-15-fallecidos-mision-cumplir-20261227110946.html",
+                "source": "Europa Press"
+              }
+            },
+            {
+              "kicker": "Generalitat · Vivienda, 26 dic",
+              "title": "El Govern promete 240 millones a los municipios contra el sinhogarismo",
+              "text": "Es cuatro veces más que ahora, repartido entre 2027 y 2030, y dará para 1.100 plazas temporales de emergencia. Catalunya contó 8.571 personas sin hogar en 2025, un 32 % más que en 2022, y unas 5.500 dormían en la calle. El plan reserva además un 10 % de las 50.000 viviendas públicas previstas para personas en situación vulnerable. El detalle se presentará en enero.",
+              "link": {
+                "url": "https://www.elnacional.cat/ca/politica/govern-quadruplica-financament-municipis-combatre-sensellarisme-davant-augment-casos_1745331_102.html",
+                "source": "ElNacional.cat"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "ISS · NASA · 27 dic",
+        "title": "La Estación Espacial ya tiene bomba nueva, pero falta conectarla",
+        "dek": "Menon y Kutryk soltaron la abrazadera atascada y montaron el repuesto en seis horas. Queda una tercera salida, mañana como pronto.",
+        "body": [
+          "La pieza que estorbaba era un asa del conector. Los ingenieros lo dedujeron en Navidad, y ayer los dos astronautas la desmontaron con unas mordazas y una llave adaptada. Después retiraron la bomba averiada, de <b style=\"font-weight: 600;\">354 kilos</b>, y atornillaron la nueva. Control de Misión la hizo girar un instante y respondió bien.",
+          "Todavía no enfría nada: hay que conectar cuatro conductos de fluido. La NASA lo intentará mañana a partir de las 13.30, hora peninsular. Hasta entonces la Estación depende de un solo circuito de refrigeración, como desde el día 21. La tripulación está a salvo, pero no hay reserva si falla el otro."
+        ],
+        "image": {
+          "src": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-kutryk-useva-102-122726c.jpg",
+          "alt": "Un astronauta con traje blanco trabaja boca abajo en el exterior de la Estación Espacial Internacional",
+          "credit": "NASA · Dominio público",
+          "caption": "Joshua Kutryk, de la agencia espacial canadiense, en la primera salida para cambiar la bomba, el 24 de diciembre."
+        },
+        "link": {
+          "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+          "source": "Space.com"
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "La semana en órbita, y lo que viene",
+          "note": "Hora peninsular · sujeto a cambios",
+          "items": [
+            {
+              "when": "28 dic · 10.44",
+              "title": "Vega-C",
+              "text": "Seis satélites de radar italianos, desde Kourou."
+            },
+            {
+              "when": "28 dic · 12.00",
+              "title": "Artemis III",
+              "text": "El cohete sale hacia la plataforma 39B. Hasta doce horas de trayecto.",
+              "highlight": true
+            },
+            {
+              "when": "29 dic · 13.30",
+              "title": "Tercer paseo espacial",
+              "text": "Conexión de la bomba nueva de la ISS, como pronto."
+            },
+            {
+              "when": "6 ene",
+              "title": "Prueba de carga",
+              "text": "Combustible en el cohete de Artemis III, sin despegar."
+            },
+            {
+              "when": "1 jun 2027",
+              "title": "Nuevas reglas ITAR",
+              "text": "EE.UU. relaja el control de exportación de parte de su tecnología espacial.",
+              "highlight": true
+            }
+          ],
+          "footnote": "Fuentes: ESA, NASA, SpacePolicyOnline (27 dic) y Office of Space Commerce (21 dic)."
+        },
+        {
+          "type": "analysis",
+          "title": "Washington afloja el candado, pero se queda la llave",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Las reglas ITAR tratan muchas piezas espaciales como si fueran armamento. Por eso algunas empresas europeas presumen de vender productos «libres de ITAR», sin componentes que obliguen a pedir permiso a Washington. La reforma saca de esa lista tecnologías ya comunes, como el acoplamiento cooperativo, la inspección y el mantenimiento en órbita. No quedan libres: buena parte pasa al control, más flexible, del Departamento de Comercio."
+            },
+            {
+              "label": "Qué implica",
+              "text": "A corto plazo, colaborar con EE.UU. será más fácil. También será más tentador comprar allí en vez de desarrollar aquí, y el argumento comercial de lo «libre de ITAR» pierde algo de fuerza. La excepción de Comercio cubre la mayor parte de Artemis, pero de momento deja fuera los aterrizadores lunares. La pieza que decide quién llega a la superficie sigue bajo llave."
+            }
+          ],
+          "key": "Es una fuente primaria estupenda para tu TFG. Demuestra que la dependencia europea también se mide en licencias. Y una norma provisional que un Gobierno relaja, otro puede endurecerla: la ley de los chips va justo en sentido contrario."
+        },
+        {
+          "type": "chart",
+          "title": "Alcaraz Space Lab: el grueso de la inversión, al final",
+          "note": "Inversión prevista por fase, en millones de euros",
+          "bars": [
+            {
+              "label": "Fase 1 · Puesta en marcha",
+              "value": 20.5,
+              "display": "20,5",
+              "highlight": true
+            },
+            {
+              "label": "Fase 2 · Ampliación",
+              "value": 35.8,
+              "display": "35,8"
+            },
+            {
+              "label": "Fase 3 · Complejo completo",
+              "value": 164,
+              "display": "164"
+            }
+          ],
+          "footnote": "Total: 220,3 millones. La tercera fase depende de la demanda. Fuente: Aerth Space Solutions, vía European Spaceflight (28 dic 2026)."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Exportaciones · EE.UU. · 21 dic",
+              "title": "EE.UU. saca del régimen de armas parte de su tecnología de satélites",
+              "text": "Es de hace una semana, pero no lo habíamos contado y te afecta. Los Departamentos de Estado y de Comercio han publicado normas que retiran de la lista de municiones la prevención automática de colisiones y ciertos satélites de radar, antenas y propulsores iónicos. Habrá exenciones de licencia para programas como Orión y Gateway. Entran en vigor el 1 de junio y admiten comentarios hasta el 19 de febrero.",
+              "link": {
+                "url": "https://space.commerce.gov/commerce-state-modernize-u-s-space-related-export-controls/",
+                "source": "Office of Space Commerce"
+              }
+            },
+            {
+              "kicker": "España · Infraestructura · 28 dic",
+              "title": "El promotor de Alcaraz Space Lab responde a las dudas sobre sus 220 millones",
+              "text": "El complejo de ensayos que Castilla-La Mancha respalda en Albacete probaría motores, satélites y equipos en vacío térmico. Rodrigo Gomar, director de Aerth, dice a <em>European Spaceflight</em> que hay compromisos de inversión, condicionados a cumplir hitos. La declaración regional no trae dinero ni licencia, y la sociedad figuraba con 34.500 euros de capital. La necesidad que describe es real: a Europa le faltan bancos de prueba.",
+              "link": {
+                "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
+                "source": "European Spaceflight"
+              }
+            },
+            {
+              "kicker": "Italia · ESA · Hoy, 28 dic",
+              "title": "Con el Vega-C de hoy, Italia tendrá 45 satélites propios de observación",
+              "text": "Será el séptimo lanzamiento de IRIDE en menos de dos años. El programa cuesta 1.070 millones, pagados con fondos europeos de recuperación y dinero nacional, y ya ofrece 18 de los 50 servicios previstos. Lo coordina la ESA, pero el dueño es la agencia italiana: soberanía nacional, en parte con dinero común. Al cierre de este número el cohete no había despegado.",
+              "link": {
+                "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+                "source": "ESA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "65 años",
+            "text": "Los transcurridos desde Bahía de Cochinos, en abril de 1961: unos 1.400 exiliados entrenados por la CIA, derrotados en tres días. Era, hasta hoy, el choque más directo entre EE.UU. y la Cuba comunista."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "28 dic",
+                "what": "Trump comparece sobre Cuba (15.30) · Posible reunión de Fico y Putin"
+              },
+              {
+                "when": "29 dic",
+                "what": "Abascal (10.00), Armengol (11.00) y Feijóo (12.00), con el Rey · Tercer paseo espacial (13.30)"
+              },
+              {
+                "when": "30 dic",
+                "what": "Empieza la segunda tregua en Ucrania (22.01, hora peninsular)"
+              },
+              {
+                "when": "3 ene",
+                "what": "EE.UU. · Los demócratas toman el control del Congreso"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Descarga la norma del Departamento de Estado (91 FR 84354) y busca qué sigue vetado. Las nuevas restricciones a naves capaces de atrapar satélites que no cooperan dicen mucho sobre lo que Washington considera un arma en órbita."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "El plazo de comentarios a la reforma ITAR acaba el 19 de febrero. Oportunidad: preparar en enero una nota de una página para empresas europeas de servicio en órbita, con lo que podrán comprar o vender desde junio, y usarla para abrir conversación."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: ABC Australia, NBC News, elDiario.es, ElNacional.cat, Europa Press, Última Hora, Demócrata, Press Digital y RTVC (28 dic), Al Jazeera (27–28 dic), BBC (27–28 dic), The Kyiv Independent (27–28 dic), AP vía PBS (27 dic), CRTA (27 dic), Ukrinform (27 dic), Infobae (21 may), Diari de Tarragona (28 dic), Space.com (27 dic), NASA (24–27 dic), NASA Watch (27 dic), SpacePolicyOnline (27 dic), ESA (dic), European Spaceflight (28 dic), Ecosistema Startup (9 dic), Office of Space Commerce, Departamento de Estado de EE.UU. y CASRAI (18–22 dic). La información sobre el ataque a Cuba es provisional: las afirmaciones militares y los balances de víctimas proceden de las partes y no están verificados de forma independiente. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 28.12.2026."
+}
