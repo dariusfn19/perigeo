@@ -1,0 +1,461 @@
+{
+  "number": 50,
+  "week": 53,
+  "date": "2026-12-29",
+  "dateLabel": "Martes, 29 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Cuba ha roto relaciones con Estados Unidos y el Consejo de Seguridad se reúne hoy. Trump admite que no hay constancia de que la isla planeara un ataque; la UE pide contención, sin condenar.",
+      "El Rey cierra las consultas y Feijóo saldrá, previsiblemente, como candidato. Cuba ya le ha separado de Vox, el socio que necesita. En Reus, el pleno aprueba 242 millones para 2027.",
+      "Ucrania sospecha que Rusia interfiere Starshield, la red militar de la que depende en el frente. Y China acaba el año con 99 intentos de lanzamiento; el Vega C europeo ha volado tres veces."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Cuba · EE.UU. · ONU · 28–29 dic",
+        "title": "Cuba rompe relaciones con Estados Unidos, y Trump avisa de que no ha terminado",
+        "dek": "La Habana ordena salir a los diplomáticos estadounidenses, pero evita responder con las armas. El Consejo de Seguridad se reúne hoy de urgencia a las 16.00, hora peninsular.",
+        "body": [
+          "El ministro de Exteriores cubano, Bruno Rodríguez, anunció ayer la ruptura horas después del bombardeo del puerto de La Habana. Díaz-Canel habla de un ataque «limitado, pero completamente injustificado», con un herido y daños en las instalaciones, y niega que Cuba tenga armas ofensivas. Promete evitar una escalada militar y mantiene al ejército en alerta. Miles de personas marcharon por la capital para protestar.",
+          "Desde Mar-a-Lago, Trump calificó la operación de éxito completo y dejó la puerta abierta a más ataques: si las conversaciones con dirigentes cubanos no le satisfacen, «no hemos terminado». No aclaró qué exige. También admitió que <b style=\"font-weight: 600;\">no hay constancia de que Cuba planeara un ataque</b>; sostiene que, por la cantidad y el tipo de armas, «algo habría pasado en algún momento». Varios analistas consultados por la BBC ven drones poco sofisticados y una amenaza mínima."
+        ],
+        "quote": {
+          "text": "Estados Unidos nunca ha considerado que el mero hecho de que otro país tenga armas o capacidad militar suponga una amenaza inminente.",
+          "author": "Brian Finucane · International Crisis Group, exabogado del Departamento de Estado, a Al Jazeera"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view.jpg/1280px-United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view.jpg",
+          "alt": "Sala vacía del Consejo de Seguridad de la ONU, con la mesa en herradura y el gran mural al fondo",
+          "credit": "Jdforrester / Wikimedia Commons · CC BY 4.0",
+          "caption": "La sala del Consejo de Seguridad, en Nueva York, en septiembre de 2024. Rusia y China han pedido la reunión de hoy."
+        },
+        "link": {
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "source": "NPR"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Washington busca una rendición sin decir cuál",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El ataque fue pequeño: Trump habla de 32 bombas y no hay noticia de más bombardeos. Pero persigue algo grande, una «Cuba libre» que nadie ha definido. Los analistas consultados por Al Jazeera discrepan. Philip Brenner cree que el golpe puede servir a Trump de salida honrosa para negociar; Peter Kornbluh lo ve como un aviso antes de un cambio de régimen. Romper relaciones complica la primera vía, aunque no la cierra: Trump asegura que Marco Rubio sigue en contacto con La Habana."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Hoy, la ONU: Estados Unidos tiene derecho de veto, así que importa menos el resultado que ver qué aliados lo critican en público. La semana que viene, el Congreso: los demócratas controlarán las dos cámaras desde el día 3 y presentarán una resolución para prohibir las hostilidades contra Cuba. Tras la sesión informativa de ayer, su líder en el Senado, Chuck Schumer, dijo no haber oído ni una prueba de amenaza inminente."
+            }
+          ],
+          "key": "La frase de Trump te sirve como fuente primaria. Si él mismo descarta un ataque inminente, la legítima defensa del artículo 51 de la Carta queda muy debilitada. Compárala con lo que diga hoy su delegación en la ONU: los Estados suelen cuidar mucho más el argumento jurídico ante el Consejo que ante la prensa."
+        },
+        {
+          "type": "analysis",
+          "title": "La UE pide contención, pero no condena; Fico condena, pero no firma",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El comunicado conjunto de anoche expresa «preocupación», pide «máxima contención» y recuerda que hay que respetar la Carta de la ONU. No condena a Washington y reclama a La Habana que libere a los presos políticos. Lo firman 26 países, España incluida; falta Eslovaquia. Robert Fico había ido más lejos por su cuenta, al hablar de «agresión militar». Macron también había sido más claro: dijo que el ataque viola el derecho internacional."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Cada capital dice por separado lo que no logra decir en grupo. Kallas había escrito que el uso de la fuerza plantea «serias dudas» sobre su base jurídica, una frase más dura que el tono del texto común. Ucrania tampoco criticó a Washington: prefirió recordar el apoyo de La Habana a Moscú. Cuando se depende de Estados Unidos para la defensa, la prudencia tiene una explicación evidente."
+            }
+          ],
+          "key": "Guarda ese comunicado para tu TFG. En la COPUOS, donde se negocian las normas del espacio, también se decide por consenso, y el resultado suele parecerse: textos que todos pueden firmar porque evitan el punto que divide."
+        },
+        {
+          "type": "chart",
+          "title": "El gas que España tendrá que sustituir",
+          "note": "Origen de las importaciones españolas de gas natural, enero–octubre de 2026, en %",
+          "bars": [
+            {
+              "label": "Argelia",
+              "value": 33.9,
+              "display": "33,9"
+            },
+            {
+              "label": "Estados Unidos",
+              "value": 32,
+              "display": "32,0"
+            },
+            {
+              "label": "Rusia",
+              "value": 14.3,
+              "display": "14,3",
+              "highlight": true
+            },
+            {
+              "label": "Resto",
+              "value": 19.8,
+              "display": "19,8"
+            }
+          ],
+          "footnote": "«Resto» está calculado por diferencia. Las compras a Rusia subieron un 32,9 % respecto al mismo periodo de 2025. Fuente: CORES, vía TodoAlicante (14 dic 2026)."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Rusia · Eslovaquia · Energía, 28 dic",
+              "title": "Fico defiende el gas ruso ante Putin, a tres días de que la UE vete el que llega por barco",
+              "text": "La reunión que ayer dábamos por probable se celebró en el Kremlin. Fico criticó las sanciones y el calendario europeo: desde el viernes queda prohibido el gas natural licuado ruso, también con contratos largos, y el de gasoducto lo estará antes de que acabe 2027. Eslovaquia y Hungría lo han recurrido ante la justicia europea. La oposición eslovaca le reprocha haber viajado sin mandato. A España le afecta de lleno: Rusia es su tercer proveedor.",
+              "link": {
+                "url": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "Finlandia · Rusia · 28 dic",
+              "title": "Putin reconoce que el misil derribado en Finlandia era ruso",
+              "text": "Llamó al presidente Alexander Stubb y lo atribuyó a un «fallo técnico». Confirmó que era un Kh-101 con carga explosiva convencional y admitió que un avión militar entró tres minutos en el espacio aéreo finlandés el día 25. Según Stubb, Putin se disculpó, algo «bastante raro». Helsinki exige una explicación completa. El gesto rebaja la tensión con un país de la OTAN, no con Ucrania, donde se usan esos mismos misiles.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+                "source": "BBC"
+              }
+            },
+            {
+              "kicker": "Ucrania · 28–29 dic",
+              "title": "Kyiv espera otro ataque masivo antes de la tregua de mañana",
+              "text": "La inteligencia militar ucraniana calcula que Rusia prepara unos 70 misiles contra la energía, el agua y el transporte. Ayer, un ataque con drones mató a cuatro civiles en Barvinkove, en la región de Járkiv, y otro a tres personas en la entrada de un refugio en Shostka. La pausa de 48 horas empieza mañana a las 22.01, hora peninsular. El mismo día deberían volver a casa 700 prisioneros ucranianos.",
+              "link": {
+                "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "China · EE.UU. · Pekín, 29 dic",
+              "title": "China condena el ataque a Cuba y celebra un año «histórico» con Washington",
+              "text": "El ministro de Exteriores, Wang Yi, hizo las dos cosas en el mismo discurso esta mañana. Se opone al uso «arbitrario» de la fuerza, pero destaca la estabilidad de la relación, con una tregua comercial prorrogada hasta julio. No mencionó la ley de los chips. El orden de prioridades queda claro: Pekín defenderá a Cuba en la ONU, pero no parece dispuesto a arriesgar por ella su entendimiento con Trump.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Irán · Golfo · 28–29 dic",
+              "title": "Otro buque de gas catarí, alcanzado en el estrecho de Ormuz",
+              "text": "Varios «objetos no identificados» golpearon ayer el <em>Bu Samra</em>, sin heridos. Es el cuarto incidente del mes con gaseros de Catar, que el viernes denunció a Irán ante la ONU. La Guardia Revolucionaria dice que otros tres petroleros han chocado hoy con minas; la agencia marítima británica habla de dos barcos alcanzados. Europa renuncia al gas ruso justo cuando la ruta del catarí es más peligrosa.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Sudán · Etiopía · 28–29 dic",
+              "title": "La ONU avisa de una guerra regional en el Cuerno de África",
+              "text": "António Guterres pide el «cese inmediato» de los ataques a través de la frontera, y Jartum ha llamado a consultas a su embajador en Adís Abeba. El responsable humanitario de la ONU, Tom Fletcher, recibe informes «alarmantes» de víctimas civiles en Gedaref. En esa región viven más de 55.000 refugiados y 150.000 desplazados. Etiopía sigue negando que ayude a los paramilitares de las RSF.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+                "source": "BBC"
+              }
+            },
+            {
+              "kicker": "Nigeria · Elecciones, 28 dic",
+              "title": "Al menos 21 muertos en un ataque a tres semanas de las elecciones nigerianas",
+              "text": "Hombres armados asaltaron durante horas la aldea de Tungar Sakke, en el estado de Zamfara, y quemaron buena parte de las casas. Las autoridades locales lo atribuyen a una venganza contra los vecinos que se defienden por su cuenta. El 16 de enero se eligen presidente y Parlamento en el país más poblado de África. El riesgo es que el miedo vacíe las urnas en el noroeste.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+                "source": "Al Jazeera"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "3 de 10",
+        "statLabel": "rondas de consultas de Felipe VI han acabado con su candidato investido por el Congreso",
+        "title": "El Rey cierra hoy las consultas y Feijóo tendrá, previsiblemente, el encargo que en 2023 no pudo cumplir",
+        "body": [
+          "Felipe VI recibe a Abascal a las 10.00, a Francina Armengol a las 11.00 y a Feijóo a las 12.00. Después comunicará el nombre del candidato a la presidenta del Congreso, Cayetana Álvarez de Toledo, que fijará la fecha del debate. Es la undécima ronda de su reinado. En la anterior con Feijóo como protagonista, en 2023, el líder del PP ganó las elecciones y <b style=\"font-weight: 600;\">perdió la investidura</b>. Esta vez Vox le garantiza la mayoría absoluta.",
+          "Lo que falta es el Gobierno. Vox no ha dicho si quiere entrar y el acuerdo de programa sigue abierto; el PP aspira a votar en la semana del 11 de enero. Ayer UPN confirmó su apoyo, sin «cheque en blanco». Los dos diputados canarios esperan una llamada y piden medios para atender la inmigración. PNV, Compromís y Frente Amplio votarán en contra."
+        ],
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_10.jpg/1280px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_10.jpg",
+          "alt": "Fachada del Congreso de los Diputados iluminada de noche",
+          "credit": "Roberto García / Wikimedia Commons · CC BY 2.0",
+          "caption": "El Congreso de los Diputados, en Madrid, en marzo de 2008. Su presidenta debe fijar la fecha de la investidura."
+        },
+        "link": {
+          "url": "https://www.elespanol.com/espana/politica/20261229/ultima-hora-politica-directo-rey-cierra-abascal-armengol-feijoo-ronda-consultas-previa-investidura/1003744509645_10.html",
+          "source": "El Español"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Cuba separa a PP y Vox antes de gobernar juntos",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Ayer te proponíamos mirar cómo reaccionaban, y la diferencia apareció enseguida. Abascal pidió «apoyar cualquier acción» que limite la capacidad ofensiva del régimen y culpó a Bruselas de sostenerlo. Dos horas después, Feijóo reclamó «contención y respeto al Derecho Internacional», sin condenar el ataque. Es un cambio: en enero, recuerda elDiario.es, aplaudió la captura de Maduro."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si el pacto de Gobierno incluye política exterior y con qué palabras. Vox se queda más solo de lo que parece: Marine Le Pen condenó el bombardeo y el Ejecutivo de Meloni también lo criticó. El Gobierno en funciones, por su parte, ya tiene posición escrita, porque España firmó el comunicado de los 26. Hasta última hora de ayer ni Sánchez ni Albares se habían pronunciado, según varios medios, aunque ministros como Mónica García sí lo condenaron."
+            }
+          ],
+          "key": "Fíjate en Le Pen y Meloni. Compartir familia política con Trump no garantiza compartir intereses: Francia tiene territorios en el Caribe. Es un buen argumento contra la idea de que la ideología explica por sí sola la política exterior, y te sirve también para analizar quién firma los Acuerdos Artemis y por qué."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "242,2 M€",
+              "label": "es el presupuesto de Reus para 2027, un 8 % más que el de este año"
+            },
+            {
+              "value": "22,2 M€",
+              "label": "de esa cantidad se destinarán a inversiones"
+            },
+            {
+              "value": "14–11",
+              "label": "fue la votación: PSC, ERC y Ara Reus, a favor; toda la oposición, en contra"
+            }
+          ]
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Reus · Presupuestos, 28 dic",
+              "title": "Reus aprueba unas cuentas de 242 millones que heredará el próximo gobierno",
+              "text": "Entran en vigor el viernes, pero en mayo hay elecciones, así que buena parte la gestionará quien gane. La tasa de basuras sube un 1,6 % y el tipo del IBI se mantiene. Junts replica que ese tipo sigue un 12,5 % por encima del que había al empezar el mandato. Hay una novedad para la vivienda: 50 % de rebaja del IBI para los pisos vacíos que se incorporen a la bolsa municipal de alquiler, si han estado alquilados al menos tres meses el año anterior.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Ajuntament_de_Reus.jpg/1280px-Ajuntament_de_Reus.jpg",
+                "alt": "Fachada y torre del reloj del Ayuntamiento de Reus, junto a las terrazas de la plaza del Mercadal",
+                "credit": "Pitxiquin / Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "El Ayuntamiento de Reus, en la plaza del Mercadal, en febrero de 2022."
+              },
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/279110/guaita-aprova-els-pressupostos-reus-sense-suport-l-oposicio-els-comptes-creixen-fins-als-242-milions.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Tribunal Constitucional · 28 dic",
+              "title": "El Constitucional mantiene suspendida la derogación de la ley de memoria extremeña",
+              "text": "Cree que aplicarla podría causar a las víctimas «perjuicios de difícil o imposible reparación». Ya frenó normas parecidas en Cantabria, la Comunitat Valenciana y Baleares. No es la sentencia definitiva, pero sí un aviso para Feijóo y Abascal, que han prometido derogar pronto la ley estatal de 2022. Conviene no confundir las dos cosas: el Congreso sí puede cambiar una ley estatal.",
+              "link": {
+                "url": "https://www.elnacional.cat/ca/politica/correctiu-constitucional-govern-pp-vox-extremadura-suspen-derogacio-llei-memoria_1745766_102.html",
+                "source": "ElNacional.cat"
+              }
+            },
+            {
+              "kicker": "Generalitat · Lengua, 28 dic",
+              "title": "Òmnium pide a Illa un «frente común» para proteger el catalán en la escuela",
+              "text": "El president recibió a la entidad independentista en el Palau. Su presidente, Xavier Antich, agradeció el discurso de Sant Esteve y le reclamó un compromiso «valiente y ambicioso» ante un Gobierno de PP y Vox. A Illa le conviene mostrarse como defensor del autogobierno; a Òmnium, tener influencia sobre un Govern que no es independentista. La prueba llegará con la primera ley estatal que afecte a la inmersión.",
+              "link": {
+                "url": "https://www.elnacional.cat/ca/politica/omnium-reclama-illa-compromis-catala-autogovern-davant-pp-vox-hem-fer-front-comu_1745787_102.html",
+                "source": "ElNacional.cat"
+              }
+            },
+            {
+              "kicker": "Reus · Cultura, 28 dic",
+              "title": "El Fortuny sigue sin fecha de reapertura y reparte su programación por la ciudad",
+              "text": "Unas obras de tres meses por filtraciones destaparon problemas estructurales. La reforma se calcula en unos dos millones de euros y su financiación no está cerrada. La Generalitat, que dejó el consorcio en 2013, ofrece 100.000 euros y negocia si vuelve. Mientras tanto habrá 27 espectáculos en otros cinco espacios, incluido el regreso de los Whiskyn’s el 24 de abril en La Palma.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/279112/teatre-fortuny-reus-reparteix-programacio-2027-cinc-equipaments-mentre-continua-tancat.html",
+                "source": "Diari de Tarragona"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "Starshield · Ucrania · 28 dic",
+        "title": "Ucrania sospecha que Rusia ya sabe interferir Starshield",
+        "dek": "El 7.º Cuerpo de Asalto Aéreo denuncia dos cortes en dos días en el frente de Zaporiyia. No hay confirmación independiente de la causa.",
+        "body": [
+          "Los fallos se concentran en Huliaipole, donde la unidad dice que los pilotos pierden la conexión cuando el dron se acerca al objetivo. A veces pierden también el aparato. Según el cuerpo, las fuerzas rusas han empezado a usar <b style=\"font-weight: 600;\">nuevos equipos de guerra electrónica</b> capaces de perturbar las terminales de satélite. Starshield es la versión militar de Starlink, de SpaceX.",
+          "El matiz importa. En octubre el problema fue una decisión de la empresa, que limitó el servicio. Ahora se sospecha del enemigo. Son dos vulnerabilidades distintas con el mismo efecto en la trinchera, y la red militar estadounidense que SpaceX promete para antes de abril cambiaría, como mucho, quién decide sobre el servicio; por sí sola no garantiza que resista las interferencias."
+        ],
+        "link": {
+          "url": "https://kyivindependent.com/ukraine-reports-starshield-disruptions-on-zaporizhzhia-front-russian-electronic-warfare-suspected/",
+          "source": "The Kyiv Independent"
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "99",
+              "label": "intentos de lanzamiento orbital de China en 2026, récord nacional; su objetivo era llegar a 100"
+            },
+            {
+              "value": "22",
+              "label": "lanzamientos orbitales del Electron, de Rocket Lab, más cuatro suborbitales"
+            },
+            {
+              "value": "3",
+              "label": "vuelos del Vega C europeo en todo el año, el último ayer"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "China lanza cada cuatro días; Kourou, por turnos",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "China cerró su año con tres misiones en tres días, nueve satélites Yaogan de reconocimiento incluidos. El contraste con Europa no se explica solo por los cohetes. El Vega C de ayer salió con cinco días de retraso porque comparte medios de apoyo con el Ariane 6, cuyo próximo vuelo se ha ido a enero. Cuando esos equipos atienden un lanzamiento, no pueden preparar el siguiente, según el director del centro, Philippe Lier."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La capacidad de acceso al espacio también se mide en salas de control y personal en tierra. El CNES construye un nuevo centro de operaciones para preparar varias misiones a la vez. Es una inversión poco vistosa, pero condiciona todo lo demás: IRIS² necesitará una cadencia que hoy Kourou no puede dar por supuesta."
+            }
+          ],
+          "key": "Añade a tu TFG un indicador que casi nadie usa: cuántas campañas puede preparar a la vez cada potencia. Tener un cohete propio da independencia jurídica; poder lanzarlo cuando hace falta da autonomía real. Con China, además, ese ritmo es la base material de la ILRS."
+        },
+        {
+          "type": "timeline",
+          "title": "Lo que viene en órbita y en la plataforma",
+          "note": "Hora peninsular · fechas sujetas a cambios",
+          "items": [
+            {
+              "when": "29 dic · 13.30",
+              "title": "Tercer paseo espacial",
+              "text": "Conexión de cuatro conductos a la bomba nueva de la ISS, como pronto.",
+              "highlight": true
+            },
+            {
+              "when": "Inicios de ene",
+              "title": "Ariane 6",
+              "text": "Lanzamiento del satélite meteorológico Metop-SGB1, tras varios aplazamientos."
+            },
+            {
+              "when": "6 ene",
+              "title": "Artemis III",
+              "text": "Prueba de carga de combustible en la plataforma 39B, como pronto.",
+              "highlight": true
+            },
+            {
+              "when": "1 jun 2027",
+              "title": "Reforma ITAR",
+              "text": "Entran en vigor las nuevas reglas de exportación espacial de EE.UU."
+            },
+            {
+              "when": "2027",
+              "title": "Chang’e-7",
+              "text": "Misión china al polo sur lunar, aplazada en agosto. Sin fecha oficial."
+            }
+          ],
+          "footnote": "Fuentes: NASA (27–28 dic), European Spaceflight (28 dic), SpaceNews (ago) y números anteriores de Perigeo."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "NASA · Artemis III · 28 dic",
+              "title": "El cohete de Artemis III ya está en la plataforma",
+              "text": "Llegó a la 39B hacia las 22.00, hora peninsular, tras unas diez horas de trayecto. Ahora los equipos preparan la prueba de combustible, que examinará las nuevas conexiones de hidrógeno, el punto débil en Artemis I y II. Si vuelven las fugas, la NASA tendrá margen para corregirlas antes del vuelo de 2027. Si no, habrá resuelto uno de los problemas que más la han retrasado.",
+              "image": {
+                "src": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png?w=1280",
+                "alt": "La etapa central naranja del cohete SLS y sus dos aceleradores blancos, sobre la rampa de la plataforma 39B",
+                "credit": "NASA / Jonathan Shaban · Dominio público",
+                "caption": "La etapa central y los aceleradores de Artemis III, sin etapa superior ni nave, llegan ayer a la plataforma 39B."
+              },
+              "link": {
+                "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+                "source": "NASA"
+              }
+            },
+            {
+              "kicker": "Italia · Avio · 28 dic",
+              "title": "El Vega C cumple con Italia mientras se decide quién será su dueño",
+              "text": "Los seis satélites de radar de IRIDE están en órbita y la ESA ha recibido señal de todos. Es también el fin del primer año en que Avio opera el cohete sin Arianespace. Queda la duda empresarial: la finlandesa ICEYE ofrece unos 2.000 millones de euros por la compañía y Roma aún no se ha pronunciado con sus poderes especiales. Está en juego quién controla el lanzador ligero europeo.",
+              "link": {
+                "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+                "source": "European Spaceflight"
+              }
+            },
+            {
+              "kicker": "Telecomunicaciones · Europa, 28 dic",
+              "title": "Ericsson pide fusiones para que las operadoras europeas resistan a Starlink",
+              "text": "Su consejero delegado, Per Narvinger, recuerda en el <em>Financial Times</em> que Europa tiene 44 operadores móviles con más de medio millón de clientes, frente a ocho en EE.UU. y cuatro en China. SpaceX quiere dar servicio directo al teléfono. Los ministros de la UE respaldaron el día 1 reservar dos tercios de la banda de 2 GHz para usos gubernamentales y un nuevo operador europeo. Ericsson, que vende redes a esas empresas, también defiende su negocio.",
+              "link": {
+                "url": "https://satnews.com/2026/12/28/ericsson-ceo-calls-for-european-telecom-consolidation-to-counter-spacex-direct-to-device-push/",
+                "source": "SatNews"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "11 años",
+            "text": "Los que han durado las relaciones diplomáticas entre EE.UU. y Cuba desde que se restablecieron, en julio de 2015. La ruptura anterior, de enero de 1961, duró 54."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "29 dic",
+                "what": "Feijóo, con el Rey (12.00) · Paseo espacial (13.30) · Consejo de Seguridad sobre Cuba (16.00)"
+              },
+              {
+                "when": "30 dic",
+                "what": "Canje de prisioneros y segunda tregua en Ucrania (22.01, hora peninsular)"
+              },
+              {
+                "when": "1 ene",
+                "what": "La UE prohíbe el gas natural licuado ruso"
+              },
+              {
+                "when": "3 ene",
+                "what": "EE.UU. · Los demócratas toman el control del Congreso"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Separa tres riesgos de depender de una red ajena: que el dueño la limite, que el enemigo la interfiera y que un tercer Estado condicione su uso. Ucrania ya ofrece ejemplos de los dos primeros. ¿Cuál resuelve de verdad IRIS²?"
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Si se confirman las interferencias, crecerá el interés por terminales que cambien de red y resistan mejor el bloqueo. Oportunidad: preparar en enero una lista de fabricantes europeos de antenas y módems, y ofrecerles contacto con integradores de defensa."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: NPR (28 dic), Al Jazeera (28–29 dic), BBC (28–29 dic), The Kyiv Independent (28–29 dic), Euronews (28 dic), Europa Press (28–29 dic), El Español (29 dic), elDiario.es (28 dic), Demócrata (28 dic), Moncloa.com (28 dic), Fuentes Informadas (dic), Ara (28 dic), ElNacional.cat (28 dic), Diari de Tarragona (28 dic), Reusdigital.cat (28 dic), TodoAlicante con datos de CORES (14 dic), NASA (27–28 dic), European Spaceflight (28 dic) y SatNews (28 dic). La información sobre Cuba es provisional: las afirmaciones militares proceden de las partes y no están verificadas de forma independiente. Cierre de la edición: 8.30, antes de las audiencias del Rey, el paseo espacial y la reunión de la ONU. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 29.12.2026."
+}
