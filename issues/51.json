@@ -1,0 +1,423 @@
+{
+  "number": 51,
+  "week": 53,
+  "date": "2026-12-30",
+  "dateLabel": "Miércoles, 30 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Guterres declara ilegal el bombardeo de Cuba y hasta Londres pide pruebas. Trump dice que Rubio negocia a diario con La Habana, y La Habana lo niega.",
+      "La Casa Blanca lleva su doctrina militar hasta la Luna, un día después de que SpaceX pidiera permiso para rodearla de satélites.",
+      "La inflación baja al 3,5 % y Feijóo ya tiene fecha de investidura. Móra la Nova opta a una gigafactoría europea de inteligencia artificial."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Cuba · ONU · EE.UU. · 29–30 dic",
+        "title": "La ONU deja a Washington casi solo, y Trump responde que negocia a diario con La Habana",
+        "dek": "Guterres califica el bombardeo de violación del derecho internacional. Londres dice que no ha visto pruebas que lo justifiquen.",
+        "body": [
+          "El Consejo de Seguridad se reunió ayer a petición de Cuba, con el respaldo de China y Rusia. La mayoría de sus miembros criticó el ataque, y no solo los rivales de Estados Unidos. La embajadora británica, Sarah MacIntosh, afirmó que no ha visto <b style=\"font-weight: 600;\">pruebas que justifiquen la acción militar</b>, y Francia mantuvo lo que Macron dijo el lunes: es una violación del derecho internacional. Brasil y México la condenaron; Colombia y Argentina la celebraron. El embajador estadounidense, Mike Waltz, defendió que Trump actuó ante una amenaza ofensiva creciente, sin aportar pruebas nuevas, según la BBC.",
+          "Horas después, en Mar-a-Lago y ante aliados latinoamericanos, Trump aseguró que Marco Rubio mantiene «conversaciones extremadamente buenas» con cubanos a diario, «cada hora», para entregarles las condiciones de Washington. No dijo cuáles son. Cuba niega que haya habido conversaciones desde el ataque. El presidente añadió que la tecnología de las armas atacadas «podría haber venido de Irán», y que Estados Unidos «nunca pedirá permiso para defenderse»."
+        ],
+        "quote": {
+          "text": "La Carta es clara. Prohíbe la amenaza o el uso de la fuerza contra la integridad territorial o la independencia política de cualquier Estado.",
+          "author": "António Guterres, secretario general de la ONU, ante el Consejo de Seguridad"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/COP30_-_Ant%C3%B3nio_Guterres_01.jpg/1280px-COP30_-_Ant%C3%B3nio_Guterres_01.jpg",
+          "alt": "António Guterres, secretario general de la ONU, en la cumbre del clima de Belém",
+          "credit": "Xuthoria / Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "António Guterres en la COP30 de Belém, en noviembre de 2025."
+        },
+        "link": {
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "source": "NPR"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Mucho reproche y ninguna resolución a la vista",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Estados Unidos tiene veto en el Consejo, así que lo que importa es quién habla y con qué dureza. Ayer Londres y París, dos aliados con asiento permanente, se desmarcaron en público. El primer ministro británico, Andy Burnham, dijo que no puede apoyar los bombardeos. Es un tono más claro que el del comunicado de la UE, que pedía contención sin condenar."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Las condiciones que lleva Rubio. El <em>New York Times</em> informa de que ha hablado con Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro. Si Washington negocia con la familia y no con el presidente, Díaz-Canel queda fuera de la foto. En casa, los demócratas toman el Congreso el domingo y quieren limitar las hostilidades."
+            }
+          ],
+          "key": "Tienes en un mismo día tres registros útiles: el jurídico de Guterres, el de seguridad nacional de Waltz y el de los aliados que piden pruebas. Compara cómo invoca cada uno la Carta. En la COPUOS verás la misma pugna entre quien interpreta la norma y quien tiene capacidad para actuar primero."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "+10.000 M€",
+              "label": "ha ingresado Rusia en 2026 por el gas natural licuado vendido a la UE, según Urgewald"
+            },
+            {
+              "value": "29",
+              "label": "barcos forman la flota que transporta el gas desde Yamal"
+            },
+            {
+              "value": "4",
+              "label": "de ellos llevaban carga el 29 de diciembre, a tres días del veto europeo"
+            }
+          ]
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Ucrania · 30 dic",
+              "title": "Rusia golpea Kyiv horas antes de la tregua de Año Nuevo",
+              "text": "El ataque de madrugada con misiles balísticos y drones dejó un muerto en Brovary y varios heridos, además de cortes de luz y agua. En Kryvyi Rih, 223 mineros quedaron bajo tierra al fallar la electricidad. La pausa empieza esta noche a las 22.01, hora peninsular, y coincide con el canje de 1.400 prisioneros, 700 por bando, hoy y mañana en Bielorrusia. El jefe de las fuerzas de drones ucranianas, Robert Brovdi, da por hecho que la guerra durará al menos dos años más.",
+              "link": {
+                "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "UE · Rusia · Energía, 30 dic",
+              "title": "La flota rusa del Ártico espera vacía el veto europeo",
+              "text": "La prohibición de importar gas natural licuado ruso entra en vigor el viernes. La UE era el mayor cliente, y la campaña Urgewald, con datos de Kpler, ve pocas señales de que la empresa Novatek haya encontrado cómo mantener el volumen. Le quedan China, India y Turquía, con viajes mucho más largos y margen para exigir descuentos. Si el dato se confirma en enero, será una de las sanciones con efecto más visible.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Ceremony_of_loading_of_the_first_LNG_tanker_within_the_project_of_Yamal_LNG.jpg/1280px-Ceremony_of_loading_of_the_first_LNG_tanker_within_the_project_of_Yamal_LNG.jpg",
+                "alt": "Ceremonia de carga del primer metanero del proyecto Yamal LNG",
+                "credit": "Servicio de prensa del presidente de Rusia / Wikimedia Commons · CC BY 4.0",
+                "caption": "La carga del primer metanero de Yamal, en diciembre de 2017."
+              },
+              "link": {
+                "url": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "Turquía · OTAN, 30 dic",
+              "title": "Los S-400 rusos salen de Turquía para abrir la puerta al F-35",
+              "text": "El Ministerio de Defensa turco asegura que los sistemas antiaéreos ya han abandonado el país y que ha informado por carta al secretario de Defensa estadounidense. Ankara retira así el principal obstáculo para comprar los cazas F-35. Es un giro de peso: un aliado de la OTAN deshace su compra militar más polémica a Moscú justo cuando Europa discute cómo armarse sin depender tanto de Washington.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Corea del Norte · 29–30 dic",
+              "title": "Kim usa Cuba para justificar un arsenal nuclear mayor",
+              "text": "Ante el Parlamento, Kim Jong Un llamó a Estados Unidos «Estado canalla» y sostuvo que la soberanía solo es condicional para quien no puede hacer pagar al agresor un precio insoportable. Anunció que dos unidades con misiles intercontinentales móviles entrarán en alerta en enero. Aun así, dijo conservar «buenos sentimientos» hacia Trump. Es el efecto que temen los expertos en no proliferación: cada intervención refuerza el argumento de tener la bomba.",
+              "link": {
+                "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+                "source": "Euronews"
+              }
+            },
+            {
+              "kicker": "Arabia Saudí · Yemen, 30 dic",
+              "title": "Los hutíes amenazan todos los puertos saudíes del mar Rojo",
+              "text": "Reivindican cuatro ataques, uno contra una estación de bombeo de Aramco cerca de Yanbu, la principal salida del crudo saudí por ese mar, y exigen evacuar siete puertos. Riad no ha confirmado los daños. La agencia marítima británica informa de que un petrolero fue alcanzado en la refinería de Jazan, con la tripulación a salvo. Con Ormuz todavía inseguro, la ruta alternativa también queda bajo amenaza.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Israel · Cisjordania, 30 dic",
+              "title": "El Gobierno de Eisenkot estudia hoy 427 viviendas más en asentamientos",
+              "text": "El consejo de planificación debate 397 en Bruchin y 30 en un puesto avanzado junto a Beit Sahour, que quedaría legalizado. No sería la aprobación final. Según Paz Ahora, con estos planes el Ejecutivo habría impulsado 3.531 unidades en menos de un mes. El cambio de primer ministro no ha cambiado, de momento, la política de asentamientos, ilegales según el derecho internacional.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Taiwán · EE.UU. · Chips, 29–30 dic",
+              "title": "Taipéi protesta porque Trump vuelve a situarla en China",
+              "text": "El domingo, Trump escribió que casi todos los chips se fabrican en «China (¡Taiwán!)». Exteriores de Taiwán tacha el comentario de erróneo y advierte de que daña los esfuerzos comunes en la cadena de semiconductores. El presidente Lai Ching-te respondió que «Taiwán es Taiwán». Washington asegura que su política no ha cambiado, pero Pekín ya dio otra versión de la cena de Trump con Xi en el G20.",
+              "link": {
+                "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
+                "source": "Euronews"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "3,5 %",
+        "statLabel": "es la inflación interanual de diciembre, según el dato adelantado del INE: cinco décimas menos que en noviembre",
+        "title": "La gasolina frena los precios, pero el año se cierra muy por encima de lo previsto",
+        "body": [
+          "Es la tasa más baja desde junio, y la explica sobre todo la caída de carburantes, más fuerte que hace un año. La electricidad y los paquetes turísticos también subieron menos. La inflación subyacente, sin energía ni alimentos frescos, se queda en <b style=\"font-weight: 600;\">el 2,6 %</b>, igual que en enero: el golpe energético de la guerra de Irán no se ha trasladado al resto de la cesta.",
+          "La media de 2026 queda en el 3,56 %, lejos del 2,1 % que preveían hace un año el Banco de España y el panel de Funcas. En la gasolinera habrá un cambio esta misma semana: la rebaja fiscal de 20 céntimos por litro acaba mañana y en enero sigue, pero reducida; en la gasolina, a 15 céntimos."
+        ],
+        "link": {
+          "url": "https://www.ara.cat/economia/macroeconomia/caiguda-dels-preus-dels-carburants-rebaixa-inflacio-tancament-l-any_1_5956949.html",
+          "source": "Ara"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "De casi el 5 % al 3,5 % en dos meses",
+          "note": "Variación interanual del IPC, meses seleccionados de 2026, en %",
+          "bars": [
+            {
+              "label": "Junio",
+              "value": 3.2,
+              "display": "3,2"
+            },
+            {
+              "label": "Septiembre",
+              "value": 4.9,
+              "display": "4,9"
+            },
+            {
+              "label": "Octubre",
+              "value": 4.9,
+              "display": "4,9"
+            },
+            {
+              "label": "Noviembre",
+              "value": 4.0,
+              "display": "4,0"
+            },
+            {
+              "label": "Diciembre",
+              "value": 3.5,
+              "display": "3,5",
+              "highlight": true
+            }
+          ],
+          "footnote": "Septiembre, octubre y noviembre calculados a partir de las diferencias publicadas con el dato de diciembre. Diciembre es un avance. Fuente: INE, vía elDiario.es y Ara (30 dic 2026)."
+        },
+        {
+          "type": "analysis",
+          "title": "Investidura con fecha, coalición sin cerrar",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El Rey propuso ayer a Feijóo, y Álvarez de Toledo fijó el debate para el 12 y 13 de enero, después de que el propio candidato le pidiera esa semana. PP, Vox y UPN suman 186 diputados, diez más que la mayoría absoluta. Abascal garantizó su voto «aunque me lance adoquines a la cabeza», pero no dice si Vox entrará en el Gobierno ni cuándo habrá acuerdo."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "La fecha del 21 de enero. Ese día el Consejo Europeo aborda el presupuesto de la UE para los próximos siete años, y Feijóo quiere llegar investido, con ministros nombrados y una posición pactada. Para Vox, que ya tiene comprometido el voto, la palanca que queda es el reparto de carteras y el programa."
+            }
+          ],
+          "key": "Sigue ese Consejo Europeo: del próximo presupuesto saldrá buena parte del dinero para IRIS² y los programas espaciales de la Unión. La posición de España, con un Ejecutivo recién formado, puede darte un apartado muy actual para el TFG."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Móra la Nova · IA, 30 dic",
+              "title": "La Ribera d’Ebre entra en la carrera europea por las gigafactorías de IA",
+              "text": "El consorcio español registró su candidatura el último día de plazo, para optar a una de las siete grandes infraestructuras que contempla la UE. Participan, entre otros, ACS, Telefónica, Banco Santander, Multiverse Computing, la sociedad pública SETT y la Generalitat. Se levantaría en el polígono El Molló, con posibilidad de ampliarse a Madrid. Falta lo decisivo, la selección europea. El argumento de venta es la soberanía tecnológica, el mismo que rodea a IRIS².",
+              "link": {
+                "url": "https://www.diaridetarragona.com/economia/279180/espana-presenta-candidatura-mora-nova-acoja-gigafactorias-ia-europa.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · La Canonja, 29 dic",
+              "title": "La Canonja se opone a una planta de residuos en la antigua Nanta de Reus",
+              "text": "El proyecto, privado, prevé gestionar hasta 40.210 toneladas al año y almacenar al aire libre hasta 25.000 de envases mezclados, a menos de un kilómetro del núcleo de La Canonja y a unos 180 metros de un centro educativo. Tiene informe favorable de la Agència de Residus, pero no autorización definitiva. Reus recalca que no lo promueve. Las alegaciones se pueden presentar hasta el 13 de enero.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/279198/canonja-vol-aturar-planta-residus-fabrica-antiga-nanta-reus.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Economía · Catalunya, 29 dic",
+              "title": "El Cercle d’Economia avisa sobre Vox y pide no tocar los grandes consensos",
+              "text": "La entidad que preside Teresa Garcia-Milà pide a Feijóo que gobierne para todos y defienda el modelo territorial, el compromiso europeo y el Estado del bienestar. Reclama además una financiación autonómica pactada, que tome como punto de partida la propuesta acordada por ERC y PSC. El mismo día, Álvarez de Toledo reafirmó que quiere sacar el catalán, el euskera y el gallego del Congreso.",
+              "link": {
+                "url": "https://www.ara.cat/economia/patronals/cercle-d-economia-carrega-vox-questiona-grans-consensos-politica-espanyola_1_5956162.html",
+                "source": "Ara"
+              }
+            },
+            {
+              "kicker": "Gibraltar · UE, 29 dic",
+              "title": "Gibraltar avisa al futuro Gobierno: de soberanía no se hablará",
+              "text": "La ministra principal, Gemma Arias-Vásquez, dijo al <em>Financial Times</em> que ni se sentará a negociarla. El acuerdo que suprimió la Verja se aplica de forma provisional desde julio y su ratificación está parada en el Parlamento Europeo. Si llega al Consejo con Feijóo en la Moncloa, España podría bloquearlo, porque se exige unanimidad.",
+              "link": {
+                "url": "https://www.europapress.es/nacional/noticia-nueva-ministra-principal-gibraltar-niega-negociar-futuro-nuevo-gobierno-espanol-soberania-penon-20261229082656.html",
+                "source": "Europa Press"
+              }
+            },
+            {
+              "kicker": "Ciberseguridad · Barcelona, 30 dic",
+              "title": "Detenido en Barcelona el presunto autor del ataque a la DGT",
+              "text": "La Guardia Civil cree que usó una herramienta de inteligencia artificial para automatizar el asalto del 21 de diciembre, que mantiene paradas gestiones como las matriculaciones y el pago de multas. Hacienda ha detectado además accesos con certificados robados a nombres, domicilios y fechas de nacimiento. Si recibes una carta o un aviso de pago con tus datos correctos, compruébalo antes en la sede oficial.",
+              "link": {
+                "url": "https://www.ara.cat/societat/detingut-barcelona-presumpte-autor-ciberatac-paralitzat-dgt_1_5956832.html",
+                "source": "Ara"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "EE.UU. · Estrategia de seguridad espacial · 29 dic",
+        "title": "Washington extiende su defensa hasta la Luna",
+        "dek": "La nueva estrategia pide presencia en los puntos de Lagrange, operaciones ofensivas si hacen falta y una red militar de mando con inteligencia artificial.",
+        "body": [
+          "La Casa Blanca publicó ayer la Estrategia Nacional de Seguridad Espacial 2026, firmada por Marco Rubio y el asesor científico Michael Kratsios. Amplía el ámbito militar desde las órbitas muy bajas hasta <b style=\"font-weight: 600;\">el espacio cislunar y más allá</b>. Quiere repetidores de comunicaciones, vigilancia y posicionamiento entre la Tierra y la Luna, y presencia activa en los puntos de Lagrange, donde la gravedad permite mantener una nave con poco combustible.",
+          "Señala a China y Rusia por desarrollar armas espaciales y se reserva el derecho a responder por la fuerza a las interferencias deliberadas. Reafirma el regreso tripulado a la Luna en 2028 y los primeros elementos de una base permanente en 2030. Las agencias tienen 90 días para presentar cómo lo aplicarán; falta saber con qué presupuesto."
+        ],
+        "image": {
+          "src": "https://images-assets.nasa.gov/image/art002e009284/art002e009284~large.jpg",
+          "alt": "La Tierra poniéndose tras el borde de la Luna, vista desde la nave Orion",
+          "credit": "NASA · Dominio público",
+          "caption": "La Tierra tras el horizonte lunar, fotografiada desde Orion durante Artemis II, en abril de 2026."
+        },
+        "link": {
+          "url": "https://spacenews.com/white-house-calls-for-ai-military-network-and-u-s-presence-near-moon/",
+          "source": "SpaceNews"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "El Estado fija la ambición y una empresa propone la red",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La estrategia llega un día después de que SpaceX pidiera permiso para Lunarlink, 605 satélites alrededor de la Luna y en el camino. No consta que sean parte del mismo plan, pero encajan: comunicaciones y posicionamiento son justo lo que el documento quiere tener en el espacio cislunar. La ESA tiene su propio programa, Moonlight, de una escala muy inferior: cinco satélites, según Latin Times."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Quien despliegue primero la red fijará, en la práctica, formatos, frecuencias y condiciones de acceso. El Tratado del Espacio prohíbe apropiarse de la Luna y poner bases militares en ella, pero deja mucho sin precisar sobre la presencia militar en órbitas cislunares. La solicitud a la FCC es además un trámite nacional: SpaceX reconoce que aún no ha enviado la información a la Unión Internacional de Telecomunicaciones."
+            }
+          ],
+          "key": "Este es probablemente el documento más útil del mes para tu TFG. Cita el original de la Casa Blanca y contrasta su lenguaje con el artículo IV del Tratado del Espacio de 1967. Después pregunta qué puede ofrecer la COPUOS cuando la infraestructura la autoriza un regulador nacional y la opera una empresa."
+        },
+        {
+          "type": "orbitmap",
+          "title": "Dónde quiere estar Washington",
+          "note": "Esquema · no a escala",
+          "distance": "≈ 384.400 km",
+          "transit": "La luz tarda ≈ 1,3 s",
+          "legend": [
+            {
+              "label": "Órbita baja terrestre",
+              "text": "<b style=\"font-weight: 600;\">Starlink</b> · Sería la conexión de Lunarlink con la Tierra mediante enlaces láser. Artemis III ensayará allí en 2027."
+            },
+            {
+              "label": "Cislunar y puntos de Lagrange",
+              "text": "<b style=\"font-weight: 600;\">La nueva frontera militar</b> · Repetidores, vigilancia y posicionamiento. SpaceX plantea 317 satélites en este tramo."
+            },
+            {
+              "label": "Órbita y superficie lunar",
+              "text": "<b style=\"font-weight: 600;\">288 satélites</b> en la propuesta de SpaceX. La estrategia sitúa los primeros elementos de la base en 2030."
+            }
+          ]
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "SpaceX · FCC · 28 dic",
+              "title": "Lunarlink: 605 satélites para dar cobertura a la Luna",
+              "text": "Serían 288 en órbita lunar y 317 en el espacio intermedio, de unas 2,5 toneladas y cinco años de vida útil, con funciones de comunicaciones, navegación e imagen. La solicitud no da calendario, coste ni financiación, y está pendiente de aprobación. Las reglas que pide SpaceX obligarían a tener desplegado el 10 % a los nueve años: unos 60 satélites. Son plazos máximos, no la hoja de ruta de la empresa.",
+              "link": {
+                "url": "https://cloudnews.tech/lunarlink-spacex-fcc-waivers-605-satellite-moon-network/",
+                "source": "Cloud News"
+              }
+            },
+            {
+              "kicker": "Reino Unido · Starshield, dic",
+              "title": "Londres no detalla ninguna garantía de acceso a Starshield",
+              "text": "El Ministerio de Defensa confirma que contrata el servicio en las condiciones estándar de SpaceX y que se protege usando varios proveedores, entre ellos su sistema Skynet. A finales de agosto tenía unos 1.000 terminales Starshield. El Gobierno también ha dicho que no busca participar en IRIS². Es el dilema europeo en pequeño: depender de una empresa o pagar capacidad propia, que además llega tarde.",
+              "link": {
+                "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+                "source": "European Spaceflight"
+              }
+            },
+            {
+              "kicker": "IRIS² · Cuántica, dic",
+              "title": "La Comisión encarga un demostrador de comunicaciones cuánticas",
+              "text": "El contrato, de 25 millones de euros, cubre el desarrollo, el lanzamiento y la operación de un satélite de demostración dentro de IRIS², el programa europeo de conectividad segura. Las comunicaciones cuánticas buscan distribuir claves de cifrado que delaten cualquier intento de interceptarlas. Es una pieza pequeña, pero apunta a una autonomía que no se mide solo en número de satélites.",
+              "link": {
+                "url": "https://spacenews.com/european-commission-awards-26-7-million-contract-for-quantum-communications-satellite/",
+                "source": "SpaceNews"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "90 días",
+            "text": "El plazo de las agencias estadounidenses para presentar sus planes de aplicación de la estrategia espacial. Vence hacia finales de marzo de 2027."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "30 dic",
+                "what": "Canje de prisioneros y tregua en Ucrania (22.01, hora peninsular)"
+              },
+              {
+                "when": "1 ene",
+                "what": "La UE prohíbe el gas natural licuado ruso"
+              },
+              {
+                "when": "6 ene",
+                "what": "NASA · Prueba de combustible de Artemis III, como pronto"
+              },
+              {
+                "when": "12–13 ene",
+                "what": "Debate y votación de investidura de Feijóo"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Añade el espacio cislunar a tu definición de autonomía estratégica. Europa discute cómo no depender de otros en órbita baja, mientras Washington ya escribe doctrina para el tramo siguiente. ¿Tiene la UE una posición propia sobre él, o solo programas de la ESA?"
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Una red lunar y una estrategia militar abren demanda de terminales ópticos, relojes, navegación y vigilancia cislunar. Para una empresa europea, la vía realista es vender componentes compatibles. Primer paso: cruzar en enero los proveedores de Moonlight con los de enlaces láser y ver quién puede ofrecer a ambos lados."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: NPR (29 dic), BBC (30 dic), Euronews (29–30 dic), Al Jazeera (30 dic), The Kyiv Independent (29–30 dic), Ara (29–30 dic), elDiario.es (30 dic), Europa Press (29 dic), Diari de Tarragona (29–30 dic), Nació Digital (29 dic), SpaceNews (29 dic), N Globe News, ENM News y Military AI (29–30 dic, sobre el texto de la estrategia), Cloud News y New Atlas (29 dic), Arab News y Latin Times (dic), European Spaceflight (dic) y NASA. Las reivindicaciones militares proceden de las partes y no están verificadas de forma independiente. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 30.12.2026."
+}
