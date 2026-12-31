@@ -1,0 +1,381 @@
+{
+  "number": 52,
+  "week": 53,
+  "date": "2026-12-31",
+  "dateLabel": "Jueves, 31 de diciembre de 2026",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Trump y Putin hablan de volver a Abu Dabi en enero. Ucrania recibe la propuesta en plena tregua de Año Nuevo y con apagones por los ataques a su red eléctrica.",
+      "El salario mínimo sube mañana a 1.286 euros, y Vox tiene menos de dos semanas para decidir si entra en el Gobierno de Feijóo.",
+      "El Pentágono confirma que China ya reposta satélites en órbita geoestacionaria, una capacidad que sirve para alargarles la vida y también para acercarse a los ajenos."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Ucrania · EE.UU. · Rusia · 30–31 dic",
+        "title": "Trump y Putin reabren la puerta de Abu Dabi, y Zelenski responde a oscuras",
+        "dek": "El Kremlin dice que podría haber una nueva ronda en enero. No ha informado de ningún avance.",
+        "body": [
+          "Donald Trump y Vladímir Putin hablaron ayer unos 40 minutos, en una llamada que según el Kremlin partió de Moscú. Es la octava del año. El asesor Yuri Ushakov explicó que los enviados estadounidenses, Steve Witkoff y Jared Kushner, podrían convocar <b style=\"font-weight: 600;\">otra ronda de negociación en Abu Dabi ya en enero</b>. Trump escribió después que tiene «la fuerte sensación» de que Putin quiere terminar la guerra. Hablaron también de Cuba: el ruso le trasladó la opinión de Díaz-Canel sobre cómo evitar una escalada.",
+          "La respuesta de Zelenski llegó con apagones en buena parte del país. Los ataques a la red han dejado sin luz a muchos hogares del norte, el este y el centro, y el presidente avisó de que, mientras Washington no condene el cinismo de Moscú, la guerra se alargará. La segunda tregua de 48 horas entró en vigor anoche a las 22.01, hora peninsular, y dura hasta la noche del 1 de enero, con Estados Unidos vigilando su cumplimiento. Ayer volvieron a casa 350 prisioneros de cada bando y hoy se espera a otros tantos."
+        ],
+        "quote": {
+          "text": "Lo único que de verdad quiere es infligir dolor a Ucrania y a los ucranianos.",
+          "author": "Volodímir Zelenski, sobre Vladímir Putin, 30 de diciembre"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Trump%2C_Putin_Alaska_Arrival_%289260672%29.jpg/1280px-Trump%2C_Putin_Alaska_Arrival_%289260672%29.jpg",
+          "alt": "Donald Trump y Vladímir Putin a su llegada a la cumbre de Alaska",
+          "credit": "Benjamin D. Applebaum / Gobierno de EE.UU. · Dominio público",
+          "caption": "Trump y Putin en Alaska, en agosto de 2025."
+        },
+        "link": {
+          "url": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
+          "source": "The Kyiv Independent"
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Una tregua sirve para canjear; todavía no para negociar",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La última ronda en Abu Dabi, en noviembre, acabó en un acuerdo de canje de unos 3.400 prisioneros. Es, de momento, su único resultado visible, según <em>The Moscow Times</em>. Las posiciones sobre cómo terminar la guerra siguen muy alejadas. Horas antes de la tregua, un dron ucraniano mató a 18 personas en la ciudad rusa de Lgov, según el gobernador de Kursk, y los ataques rusos dejaron muertos y heridos en toda Ucrania."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Si Kyiv confirma que irá a Abu Dabi y si la tercera tregua, del 5 al 7 de enero, se respeta. Hay además otro canje de 500 prisioneros acordado para principios de mes. Y el domingo cambia el Congreso de Estados Unidos, con mayoría demócrata: puede pesar en lo que Trump esté dispuesto a ofrecer y en la prisa con que quiera un resultado."
+            }
+          ],
+          "key": "Fíjate en quién no estaba en la llamada: ni Ucrania ni la UE. Trump asegura que los europeos también quieren la paz, pero hablar en su nombre no es sentarlos a la mesa. Para tu TFG es un buen ejemplo de lo que cuesta convertir la autonomía estratégica en asiento propio cuando las capacidades decisivas son de otro."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Irán · Ormuz, 30–31 dic",
+              "title": "Trump reúne a su equipo para valorar nuevos ataques",
+              "text": "El presidente tenía prevista anoche una reunión de alto nivel en Mar-a-Lago, sin decisión conocida. Afirma que Irán está «desesperado» por un acuerdo y que no lo firma porque espera a los demócratas. El lunes, Estados Unidos destruyó un dron naval que, según su mando militar, intentaba sembrar minas. Teherán asegura que más petroleros han chocado con minas en Ormuz; Washington lo niega.",
+              "link": {
+                "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html",
+                "source": "ABC News"
+              }
+            },
+            {
+              "kicker": "Cuba · 30–31 dic",
+              "title": "Detenciones tras el bombardeo: la ONU pide localizar a un opositor",
+              "text": "El Comité contra la Desaparición Forzada ha activado una acción urgente por Manuel Cuesta Morúa, incomunicado desde el lunes, según organizaciones cubanas. La Habana debe responder antes del 13 de enero. El Gobierno reconoce un canal habitual con Washington, pero niega que haya negociación. La embajada estadounidense pide a sus ciudadanos que consideren salir de la isla, y Lula llama «mentira» a la supuesta amenaza militar cubana.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "ONU · Desde mañana",
+              "title": "Guterres se va sin sucesor y Catherine Pollard toma el mando",
+              "text": "La diplomática guyanesa dirigirá la organización del 1 de enero al 28 de febrero, con todas las atribuciones del cargo. Será la primera mujer al frente de la ONU. La razón es el bloqueo: once votaciones de sondeo y ningún candidato capaz de evitar el veto de los cinco permanentes, algo que no ocurría desde 1961. La costarricense Rebeca Grynspan logró diez apoyos en la última, pero dos potencias con veto la rechazaron.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Líbano · 31 dic",
+              "title": "Hoy expira el mandato de la FINUL tras 48 años",
+              "text": "La misión de la ONU, con unos 7.500 efectivos, empieza un año de retirada con funciones reducidas, mientras Israel vuelve a ocupar zonas del sur. Guterres pide que las tropas israelíes salgan y que se desarmen todos los grupos. No hay relevo pactado: el Consejo de Seguridad quiere decidir antes del 31 de marzo qué apoyo dará, y Macron propone una nueva fuerza multinacional.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "EE.UU. · UNESCO, 31 dic",
+              "title": "Washington se marcha de la UNESCO y deja 757 millones por pagar",
+              "text": "Es la tercera salida de Estados Unidos y la segunda con Trump, solo tres años después de que Biden regresara para frenar la influencia china en las normas de las tecnologías emergentes. La organización cifra la deuda pendiente en 757,1 millones de dólares. El hueco importa más allá del patrimonio: allí se discuten, entre otras cosas, pautas éticas para la inteligencia artificial.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Comercio · EE.UU. · China, 31 dic",
+              "title": "Veto a los coches chinos hasta 2042 y arancel al cobre",
+              "text": "Trump firmó una ley que prohíbe vender, importar y fabricar coches chinos y su tecnología conectada al menos hasta 2042; también alcanza a Rusia, Irán y Corea del Norte. Además, el cobre refinado pagará un 15 % desde mañana y un 30 % en 2028, por motivos de seguridad nacional. El precio del metal subió casi un 9 % en Shanghái. Pekín había tachado el veto de proteccionismo y coacción.",
+              "link": {
+                "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+                "source": "BBC"
+              }
+            },
+            {
+              "kicker": "Sudán · 31 dic",
+              "title": "Un dron mata a un cámara de Al Jazeera en un hotel de Gedaref",
+              "text": "Eltayib Hassan murió en su habitación, en una ciudad del este cercana a la frontera con Etiopía. Fuentes del ejército atribuyen el ataque a las Fuerzas de Apoyo Rápido y ven indicios de que el equipo era el objetivo; el grupo paramilitar no había respondido. Ocurre cuando Jartum acaba de acusar a Etiopía de dejar usar su territorio para lanzar drones, un frente que amenaza con regionalizar la guerra.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "UE · Desde mañana",
+              "title": "Lituania toma la presidencia con la defensa como prioridad",
+              "text": "Vilna coordinará el Consejo de la UE hasta junio con la seguridad, la competitividad, la ampliación, el presupuesto 2028–2034 y la agenda social en lo alto de la lista. El presupuesto llega abierto al Consejo Europeo del 21 de enero. Mañana entra también en vigor el veto al gas natural licuado ruso. El embajador lituano avisó de que no pactar las cuentas sería «una crisis».",
+              "link": {
+                "url": "https://euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe",
+                "source": "Euronews"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "1.286 €",
+        "statLabel": "al mes en 14 pagas será el salario mínimo desde mañana, un 5,3 % más que en 2026",
+        "title": "El año empieza con 65 euros más para el sueldo mínimo",
+        "body": [
+          "Son <b style=\"font-weight: 600;\">18.004 euros al año</b>, 910 más que ahora. El Gobierno calcula que beneficia a unos 2,7 millones de personas, el 13,6 % de los asalariados, sobre todo mujeres y jóvenes. La subida se aprobó antes de las elecciones y va acompañada de una rebaja del IRPF para que quien cobre el mínimo no tenga que tributar.",
+          "No es la única cifra que cambia mañana. Los empleados públicos tendrán un 4,5 % más y las pensiones contributivas suben un 3,5 %, lo mismo que la inflación adelantada de diciembre. Todo ello lo deja en marcha un Ejecutivo en funciones al que le quedan unas dos semanas."
+        ],
+        "link": {
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
+          "source": "Europa Press"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Cuatro años de salario mínimo",
+          "note": "Euros brutos al mes, en 14 pagas",
+          "bars": [
+            { "label": "2024", "value": 1134, "display": "1.134 €" },
+            { "label": "2025", "value": 1184, "display": "1.184 €" },
+            { "label": "2026", "value": 1221, "display": "1.221 €" },
+            { "label": "2027", "value": 1286, "display": "1.286 €", "highlight": true }
+          ],
+          "footnote": "Fuentes: reales decretos del SMI publicados en el BOE (2024–2027) y Europa Press (30 dic 2026)."
+        },
+        {
+          "type": "analysis",
+          "title": "Feijóo tiene los votos; le falta saber qué Gobierno",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "PP y Vox negocian en silencio desde hace más de un mes. Feijóo quiere una coalición y sumar algún apoyo más; Abascal duda, por miedo a desgastarse. La investidura es el 12 y 13 de enero. Cuba ha enseñado la distancia: el PP se alineó con la UE, con una crítica suave a Washington, y Vox respaldó el ataque."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "La fórmula. Dentro del Consejo de Ministros, la dirección de Vox admite que habría que hablar con una sola voz. Con un pacto solo de programa mantendría sus posiciones, aunque choquen con el Gobierno. Abascal ya ha advertido de que para él los acuerdos nacionales están por encima de cualquier compromiso internacional, incluidos los que el PP firma en Bruselas."
+            }
+          ],
+          "key": "Esa frase te interesa: IRIS², los programas de la ESA y el presupuesto europeo son compromisos internacionales de largo plazo. Cuando haya programa de Gobierno, busca en él las palabras «espacio», «defensa» y «autonomía estratégica». Lo que falte será tan informativo como lo que figure."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Móra la Nova · IA, 31 dic",
+              "title": "La gigafactoría de la Ribera d’Ebre prevé 3.500 millones de inversión",
+              "text": "La documentación enviada a Bruselas sitúa el proyecto en una única ubicación, el polígono El Molló, aunque los socios dejan abierta una ampliación a Madrid. La inversión prevista roza los 3.500 millones, y el Gobierno contempla comprar capacidad de cómputo si sale elegida. Las ofertas se abren el 7 de enero: ese día se sabrá con quién compite. La selección sigue pendiente.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/economia/279260/gigafactoria-mora-nova-preve-inversion-3-500-millones-euros.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Port de Tarragona · 30 dic",
+              "title": "Atraca uno de los mayores barcos de coches del mundo, cargado desde China",
+              "text": "El <em>Anji Soundness</em>, estrenado en 2025 y con sitio para 9.500 vehículos, llegó el martes al moll de Cantàbria. Es otro de los grandes portacoches de la filial logística de SAIC, propietaria de MG, que han convertido el puerto en una de las puertas del sur de Europa para el coche chino. Justo cuando Estados Unidos cierra el paso, este mercado gana peso para los fabricantes chinos y para la economía del Camp.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Vista_del_Sea_Patris%2C_vaixell_ro-ro_per_al_transport_de_vehicles%2C_atracat_al_Port_de_Tarragona.jpg/1280px-Vista_del_Sea_Patris%2C_vaixell_ro-ro_per_al_transport_de_vehicles%2C_atracat_al_Port_de_Tarragona.jpg",
+                "alt": "Un barco de transporte de vehículos atracado en el puerto de Tarragona",
+                "credit": "Port de Tarragona / Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "Imagen de archivo: el portavehículos Sea Patris en el puerto, en 2016."
+              },
+              "link": {
+                "url": "https://www.diaridetarragona.com/tarragona/279243/llega-tarragona-descargar-coches-chinos-mayores-barcos-mundo.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · Salud, 30 dic",
+              "title": "El Hospital Sant Joan vuelve a exigir mascarilla al personal",
+              "text": "El aumento de las infecciones respiratorias obliga a los profesionales a llevarla en todos los equipamientos del grupo, incluidos los centros de Cambrils, Riudoms, La Selva y Vandellòs. Se limitan a tres personas las salas de descanso y hay turnos en la cafetería. A pacientes y acompañantes solo se les recomienda. Si vas estas fiestas, lleva una.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/279255/hospital-sant-joan-reus-obliga-professionals-dur-mascareta-augment-infeccions-respiratories.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Reus · Emergencias, 31 dic",
+              "title": "Los Bombers de Reus dejan las horas extra: «Trabajamos bajo mínimos»",
+              "text": "El parque suele tener nueve efectivos y necesita al menos siete para seguir abierto. Según la CGT, a menudo se llega desplazando personal de otros parques y algunos días ni así. Reclaman más plantilla, lavadoras que descontaminen los equipos, vestuarios adaptados a las mujeres, formación y recuperar poder adquisitivo.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/reus/279241/bombers-reus-denuncien-manca-personal-treballem-sota-minims.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Vivienda · España, 30 dic",
+              "title": "Caen las compraventas y los pisos siguen subiendo",
+              "text": "Los notarios registraron en noviembre un 16,9 % menos de operaciones que un año antes, mientras el precio de los pisos subía un 14,5 %. Es la combinación que más castiga a quien busca su primera casa: menos mercado y más caro. La vivienda figura entre las áreas que el PP quiere reunir en una gran vicepresidencia económica.",
+              "link": {
+                "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-compraventas-vivienda-caen-169-noviembre-precio-pisos-sube-145-notarios-20261230120713.html",
+                "source": "Europa Press"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "China · Órbita geoestacionaria · 30 dic",
+        "title": "Pekín ya reposta satélites a 36.000 kilómetros, confirma el Pentágono",
+        "dek": "El informe anual sobre el poder militar chino da por hecha una maniobra que Washington aún intenta dominar.",
+        "body": [
+          "En 2025, dos naves experimentales chinas, Shijian-21 y Shijian-25, completaron el primer repostaje entre satélites en órbita geoestacionaria, según el informe que el Departamento de Defensa presenta cada año al Congreso. Después se observó <b style=\"font-weight: 600;\">la mayor maniobra vista nunca a esa altitud</b>, que gastó el combustible equivalente a unos seis años de mantenimiento de posición.",
+          "En esa órbita están muchos de los satélites de comunicaciones y alerta más valiosos, y su vida útil suele depender del propelente que les queda. Poder repostar permite alargarles la vida. El Pentágono advierte de que la misma destreza sirve para aproximarse a un satélite ajeno y actuar contra él en un conflicto."
+        ],
+        "image": {
+          "src": "https://images-assets.nasa.gov/image/GSFC_20241004_OSAM1_064451/GSFC_20241004_OSAM1_064451~large.jpg",
+          "alt": "Brazo robótico de la nave de servicio OSAM-1 en una sala limpia",
+          "credit": "NASA / Mike Guinto · Dominio público",
+          "caption": "Un brazo robótico de OSAM-1, la misión de servicio en órbita que la NASA decidió cancelar en 2024."
+        },
+        "link": {
+          "url": "https://satnews.com/2026/12/30/pentagon-confirms-china-completed-first-geo-satellite-to-satellite-refueling-in-2025/",
+          "source": "Satnews"
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "China lanza cada vez más",
+          "note": "Intentos de lanzamiento orbital por año",
+          "bars": [
+            { "label": "2023", "value": 67, "display": "67" },
+            { "label": "2024", "value": 68, "display": "68" },
+            { "label": "2025", "value": 92, "display": "92" },
+            { "label": "2026", "value": 99, "display": "99", "highlight": true }
+          ],
+          "footnote": "2026: recuento de seguimiento, pendiente del balance oficial; se quedó a uno del objetivo de 100. Para 2025, el Pentágono cuenta 93. Fuentes: Satnews y SpaceNews (28 dic 2026), Global Times y CNSA."
+        },
+        {
+          "type": "analysis",
+          "title": "Cuando el mecánico también puede ser el intruso",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "El mismo informe describe constelaciones en órbita baja —unos 140 satélites de imagen Jilin-1 y en torno a un centenar de comunicaciones G60, lejos de los 648 previstos— y avances en armas antisatélite. Según Reuters, en octubre de este año China ensayó además un interceptor lanzado desde un satélite. Llega un día después de la estrategia estadounidense que extiende la defensa hasta la Luna."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Las operaciones de proximidad son de doble uso: desde fuera cuesta distinguir una reparación de una amenaza. El Tratado del Espacio de 1967 prohíbe las armas de destrucción masiva en órbita, pero no regula acercarse a un satélite ni engancharse a él. La discusión pendiente es de normas de conducta: aviso previo, distancias y consentimiento. Es un informe de una de las partes, y conviene leerlo como tal."
+            }
+          ],
+          "key": "Aquí tienes un puente entre tu capítulo sobre la COPUOS y el de seguridad. Si la UE quiere autonomía estratégica en órbita, no le basta con lanzadores y constelaciones: necesita ver quién se acerca a sus satélites. Pregunta en tu TFG cuánto de esa vigilancia depende hoy de datos estadounidenses."
+        },
+        {
+          "type": "timeline",
+          "title": "De remolcar un satélite a repostarlo",
+          "note": "Hitos chinos de servicio en órbita",
+          "items": [
+            { "when": "Ene 2022", "title": "Remolque", "text": "Shijian-21 se acopla a un satélite BeiDou inservible y lo lleva a una órbita cementerio." },
+            { "when": "Ene 2025", "title": "Depósito", "text": "Sale Shijian-25, preparado para actuar como surtidor." },
+            { "when": "2025", "title": "Repostaje", "text": "Traspaso entre ambos en órbita geoestacionaria y gran maniobra posterior.", "highlight": true },
+            { "when": "29–30 dic 2026", "title": "Confirmación", "text": "El Pentágono lo recoge en su informe anual." }
+          ],
+          "footnote": "Fuente: Satnews (30 dic 2026), sobre el informe del Departamento de Defensa de EE.UU."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "PLD Space · España, 30 dic",
+              "title": "Miura 5 supera dos pruebas clave antes de su estreno en 2027",
+              "text": "La empresa de Elche anuncia un encendido de 120 segundos de su motor TEPREL-C y el primer ensayo de carga completo de una primera etapa, en Teruel. El vuelo inaugural, desde Kourou, apunta a la primera mitad de 2027. Acumula 488 millones de financiación y un contrato de la ESA de 158,9 millones. Según la compañía, quiere ayudar a que Europa tenga «capacidad soberana» de acceso al espacio.",
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Motor_TEPREL-C_durante_el_lanzamiento_exitoso_del_cohete_MIURA_1.jpg/1280px-Motor_TEPREL-C_durante_el_lanzamiento_exitoso_del_cohete_MIURA_1.jpg",
+                "alt": "Motor de PLD Space encendido durante el despegue del cohete Miura 1",
+                "credit": "PLD Space / Wikimedia Commons · CC BY-SA 4.0",
+                "caption": "Imagen de archivo: el motor durante el lanzamiento del Miura 1, en 2023."
+              },
+              "link": {
+                "url": "https://satnews.com/2026/12/30/pld-space-completes-first-stage-wet-dress-rehearsal-and-120-second-teprel-c-engine-firing-for-miura-5/",
+                "source": "Satnews"
+              }
+            },
+            {
+              "kicker": "Artemis III · NASA",
+              "title": "La semana que viene, prueba de fugas en la plataforma",
+              "text": "Con el cohete ya en la 39B, sin nave ni etapa superior, la NASA cargará la etapa central para comprobar las conexiones de hidrógeno rediseñadas, que dieron problemas en las dos misiones anteriores. La agencia mantiene como meta el verano de 2027, y su administrador espera que, en cualquier caso, vuele ese año. Luca Parmitano, de la ESA, será el piloto.",
+              "link": {
+                "url": "https://satnews.com/2026/12/29/nasa-rolls-out-artemis-iii-sls-short-stack-to-launch-complex-39b-for-fueling-test/",
+                "source": "Satnews"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "143 días",
+            "text": "Los que faltan para las elecciones municipales del 23 de mayo de 2027, contando desde hoy."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              { "when": "1 ene", "what": "SMI nuevo, presidencia lituana de la UE, relevo en la ONU y veto al gas licuado ruso" },
+              { "when": "5–7 ene", "what": "Tercera tregua anunciada en Ucrania" },
+              { "when": "7 ene", "what": "Apertura de ofertas para las gigafactorías europeas de IA" },
+              { "when": "12–13 ene", "what": "Debate de investidura de Feijóo" }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Añade a tu marco las operaciones de proximidad. Muestran que la norma va por detrás de la técnica igual que con los recursos lunares, y permiten comparar cómo responden la COPUOS, la UE y los bloques de Artemis y la ILRS."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "El servicio en órbita abre hueco a interfaces de repostaje, sensores de aproximación y servicios de vigilancia para operadores. Una acción concreta para enero: listar las empresas europeas de cada eslabón y preguntar cuáles venden ya a clientes de defensa."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: The Kyiv Independent y BBC (30–31 dic), The Moscow Times (30 dic), ABC News vía Yahoo (30 dic), Al Jazeera (23 y 31 dic), Europa Press (30 dic), BOE, Euronews (8 dic), Security Council Report (21 dic), elDiario.es (30 dic), Diari de Tarragona (30–31 dic), Satnews, SpaceNews y DefenseScoop (28–30 dic), Global Times y CNSA. Las reivindicaciones militares proceden de las partes y no están verificadas de forma independiente. El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 31.12.2026."
+}
