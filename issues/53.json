@@ -1,0 +1,283 @@
+{
+  "number": 53,
+  "week": 53,
+  "date": "2027-01-01",
+  "dateLabel": "Viernes, 1 de enero de 2027",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Europa estrena 2027 sin gas natural licuado ruso, mientras la tregua de Año Nuevo en Ucrania aguanta a medias y Washington sopesa volver a bombardear Irán.",
+      "España arranca el año con la jubilación ordinaria en los 67 años, dos presupuestos prorrogados —el del Estado y el de la Generalitat— y una investidura a once días vista.",
+      "En el espacio, Estados Unidos convierte en ley la base lunar y 2027 trae la cita que más pesa para tu TFG: los principios de COPUOS sobre recursos espaciales."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "UE · Energía · 1 de enero",
+        "title": "Europa cierra la puerta al gas ruso que llega en barco",
+        "dek": "Desde hoy queda prohibido importar gas natural licuado de Rusia, también con los contratos largos que seguían vivos. El gas por tubería tiene hasta el otoño.",
+        "body": [
+          "La prohibición forma parte del reglamento 2026/261, aprobado hace un año. Los contratos cortos cayeron en abril de 2026; hoy les toca a los largos firmados antes del 17 de junio de 2025, con algunas excepciones. La Comisión asegura que gobiernos y empresas han confirmado que están preparados.",
+          "El corte llega tras una carrera de última hora. Según los datos que recoge la prensa, la UE importó 17.000 millones de metros cúbicos de gas licuado ruso entre enero y noviembre, más que en todo 2021. La campaña Urgewald calcula que Rusia ingresó 11.000 millones de euros por ese gas en 2026 y que su flota ártica apenas tiene clientes alternativos.",
+          "No es el final de la dependencia. Siguen entrando gasoducto y petróleo hacia Hungría y Eslovaquia, que han recurrido la norma ante la justicia europea. El gas por tubería se prohíbe el 30 de septiembre, con un margen hasta el 1 de noviembre si peligra el suministro."
+        ],
+        "quote": {
+          "text": "El gas natural licuado ruso queda vetado en la UE para siempre.",
+          "author": "Dan Jørgensen · Comisario europeo de Energía, 1 ene 2027"
+        },
+        "link": { "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/", "source": "The Kyiv Independent" },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/LNG_Tanker_ARCTIC_PRINCESS_vor_Hammerfest_%28N%29_-_Juni_2015.jpg/1280px-LNG_Tanker_ARCTIC_PRINCESS_vor_Hammerfest_%28N%29_-_Juni_2015.jpg",
+          "alt": "Buque metanero rojo con cuatro depósitos esféricos fondeado en aguas del norte de Noruega",
+          "credit": "Wikimedia Commons · JoachimKohler-HB · CC BY-SA 4.0",
+          "caption": "Un metanero, el noruego Arctic Princess, frente a Hammerfest en 2015. Imagen de archivo."
+        }
+      },
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Del tubo al barco: el gas ruso en la UE",
+          "note": "Miles de millones de metros cúbicos",
+          "bars": [
+            { "label": "Gasoducto 2021", "value": 137, "display": "137" },
+            { "label": "Gasoducto 2026", "value": 16, "display": "16" },
+            { "label": "Licuado 2021", "value": 15, "display": "15" },
+            { "label": "Licuado 2026", "value": 17, "display": "17", "highlight": true }
+          ],
+          "footnote": "2026: de enero a noviembre. Cifras de la Comisión y DW recogidas por LB.ua (1 ene 2027); el licuado de 2021 se deduce de la diferencia indicada."
+        },
+        {
+          "type": "analysis",
+          "title": "Menos Rusia, pero no todavía autonomía",
+          "columns": [
+            { "label": "Contexto", "text": "La cuota rusa en las importaciones de gas de la UE ha pasado del 45 % en 2021 al 13 % en 2026. El desplome es sobre todo del gasoducto; el licuado, en cambio, había crecido. Estados Unidos suministra ya el 63 % del gas licuado que compra Europa, y Rusia el 15 %." },
+            { "label": "Qué vigilar", "text": "Tres cosas: si el invierno obliga a Bruselas a usar la cláusula de emergencia, con el estrecho de Ormuz minado; si aparece gas ruso reetiquetado, porque los importadores deben acreditar el origen y se arriesgan a multas; y qué hacen Budapest y Bratislava en los tribunales." }
+          ],
+          "key": "Es un buen contraste para tu TFG: Europa ha tardado casi cinco años en soltar una dependencia de la que quería salir. En órbita, sustituir a un proveedor dominante exige además construir la alternativa."
+        },
+        {
+          "type": "analysis",
+          "title": "Irán: «no nos amenacéis»",
+          "columns": [
+            { "label": "Contexto", "text": "Trump dice que aún no ha decidido si reanuda los bombardeos, tras reunirse el miércoles con su equipo de seguridad. El ministro iraní Abbas Araghchi respondió que su país está «más preparado que nunca». La Marina iraní afirma que varios petroleros han ardido al chocar con minas al este de Ormuz; no hay confirmación independiente. EE.UU. mantiene el bloqueo de los puertos iraníes." },
+            { "label": "Qué implica", "text": "Los funcionarios estadounidenses citados por la prensa se dividen entre mantener el bloqueo con ataques limitados y volver a operaciones mayores. Con Europa recién privada del gas licuado ruso, cualquier escalada en el Golfo —de donde sale el de Catar— se notaría en la factura de este invierno." }
+          ],
+          "key": "Si sigues la autonomía estratégica, mira la energía y el espacio juntos: ambas dependen de cuellos de botella que Europa no controla."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Ucrania · Tregua",
+              "title": "Una noche sin sirenas en Kyiv, no en todo el país",
+              "text": "La pausa de 48 horas, la segunda de tres pactadas con mediación de EE.UU., aguanta en líneas generales con acusaciones cruzadas. Ayer se completó un canje de 700 prisioneros. Según un análisis de AFP con datos del ISW, Rusia ganó menos de 70 km² en todo 2026, su peor año desde la invasión.",
+              "link": { "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/", "source": "RTÉ" }
+            },
+            {
+              "kicker": "Gaza · 1 ene",
+              "title": "Al menos 14 muertos en las primeras horas del año",
+              "text": "Siete eran de una misma familia, familiares de un corresponsal de Al Jazeera, alcanzada poco antes de medianoche en Ciudad de Gaza. Desde el alto el fuego de octubre de 2025 han muerto 1.866 palestinos, según las cifras que recoge la cadena. El ministro de Defensa, Avigdor Liberman, avisa de que, a partir del 15 de abril, Israel tendrá «las manos libres» si Hamás no se ha desarmado.",
+              "link": { "url": "https://aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children", "source": "Al Jazeera" }
+            },
+            {
+              "kicker": "Mar Rojo y Líbano",
+              "title": "Minas a la deriva frente a Yemen y disturbios en Beirut",
+              "text": "La coalición que dirige Arabia Saudí acusa a los hutíes de sembrar minas flotantes en el sur del mar Rojo y dice haber retirado 26; no está verificado. En Beirut, simpatizantes de Hizbulá cortaron calles en Nochevieja y una granada hirió a varios soldados. La FINUL, ya sin mandato, inicia su año de repliegue.",
+              "link": { "url": "https://wtop.com/national/2027/01/irans-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/", "source": "AP vía WTOP" }
+            },
+            {
+              "kicker": "Taiwán · China",
+              "title": "Xi baja el tono y Lai contesta: «Hecho en Taiwán» no es China",
+              "text": "Xi pidió a más taiwaneses sumarse a la «reunificación», sin plazos ni alusión a la fuerza, y sin la palabra «imparable» del año pasado. Lai Ching-te ofreció diálogo y statu quo, defendió reforzar la defensa y reprochó, sin nombrar a Trump, que se confunda a su isla con China.",
+              "link": { "url": "https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332", "source": "NBC News" }
+            },
+            {
+              "kicker": "EE.UU. · Canadá",
+              "title": "Trump sube al 35 % el arancel a los coches canadienses",
+              "text": "La proclama de Nochevieja eleva el gravamen desde el 25 % y alcanza a componentes, aún sin fecha de entrada en vigor. Mark Carney lo tacha de «totalmente injustificado», contrario al tratado con EE.UU. y México, y avisa de que responderá.",
+              "link": { "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html", "source": "CNBC" }
+            },
+            {
+              "kicker": "Cuba · Aniversario",
+              "title": "La Revolución cumple 68 años en alerta",
+              "text": "Cuatro días después del bombardeo estadounidense, Díaz-Canel advirtió en su mensaje de fin de año de que las amenazas no han terminado y pidió priorizar la defensa sin renunciar a conmemorar la fecha.",
+              "link": { "url": "https://en.cibercuba.com/noticias/2026-12-31-u1-e129488-s27061-nid349787-diaz-canel-alerta-posibles-nuevas-acciones-eeuu", "source": "CiberCuba" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "67",
+        "statLabel": "años, la edad ordinaria de jubilación desde hoy",
+        "title": "Termina la transición que empezó en 2013",
+        "body": [
+          "Quien haya cotizado menos de 38 años y 6 meses tendrá que esperar a los 67 para cobrar el 100 % de la pensión; por encima de ese umbral se mantienen los 65. Las pensiones contributivas suben un 3,5 % y las mínimas y no contributivas, entre un 8,8 % y un 14,2 %. El ingreso mínimo vital para una persona sola pasa a 837,08 euros al mes. La edad real de jubilación, según la Seguridad Social, ronda los 65 años y medio."
+        ],
+        "link": { "url": "https://www.infobae.com/espana/2027/01/01/asi-quedan-las-pensiones-la-edad-de-jubilacion-en-2027-y-el-ingreso-minimo-vital-desde-este-1-de-enero/", "source": "Infobae" }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "Un año que empieza con las cuentas prorrogadas",
+          "columns": [
+            { "label": "Contexto", "text": "Los Presupuestos del Estado de 2023 entran hoy en su cuarta prórroga. En Catalunya también rige desde hoy la prórroga técnica de las cuentas de 2026, de casi 50.000 millones, aprobada por decreto ley el 22 de diciembre. Illa sostiene que dan estabilidad hasta el final de la legislatura. Reus, en cambio, estrena presupuesto propio." },
+            { "label": "Qué implica", "text": "Lo previsible, según el <em>Diari de Tarragona</em>, es que la Generalitat funcione con suplementos de crédito negociados por partes, que debe aprobar el Parlament. Con municipales en mayo y un Gobierno central a punto de cambiar, las inversiones nuevas para el territorio tienen poco recorrido a corto plazo." }
+          ],
+          "key": "Para el Camp, la pregunta útil este año no es qué se promete, sino qué inversiones ya presupuestadas se ejecutan de verdad."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Investidura · 12–13 ene",
+              "title": "Junts no se sentará con Feijóo; le escribirá",
+              "text": "El partido dice que le hará llegar por escrito su defensa de los derechos nacionales de Catalunya y de la lengua. ERC, BNG y Compromís tampoco irán, en protesta por la exclusión de Bildu; el PSOE sí. La ronda empieza el 7 de enero.",
+              "link": { "url": "https://www.elnacional.cat/es/politica/junts-tampoco-se-reunira-con-feijoo-pero-trasladara-su-posicionamiento-sobre-catalunya-por-escrito_1747143_102.html", "source": "ElNacional.cat" }
+            },
+            {
+              "kicker": "Tarragona · Precios",
+              "title": "Suben la C-32 y el agua en alta",
+              "text": "El peaje de la Generalitat entre Castelldefels y El Vendrell se encarece un 4,41 % y el Consorci d’Aigües de Tarragona sube su tarifa un 1,5 %, hasta 0,569 euros por metro cúbico. El efecto en cada recibo dependerá del ayuntamiento, aunque también crece el canon del agua. Las subidas de las autopistas estatales no afectan a los principales tramos de la AP-7 de la demarcación.",
+              "link": { "url": "https://www.diaridetarragona.com/tarragona/279299/2027-llega-nuevas-subidas-tarragona-aumentan-peajes-c-32-precio-agua.html", "source": "Diari de Tarragona" }
+            },
+            {
+              "kicker": "Tarragona · Tasas",
+              "title": "La capital congela el bus y grava más los pisos turísticos",
+              "text": "El billete sencillo sigue en 1,60 euros y no suben aparcamientos, piscinas, museos ni guarderías municipales. El IBI de las viviendas de uso turístico tendrá recargos del 50 % al 150 % según cuántas tenga el propietario.",
+              "link": { "url": "https://www.diaridetarragona.com/tarragona/279292/quedan-impuestos-precio-museos-piscinas-bus-2027-tarragona.html", "source": "Diari de Tarragona" }
+            },
+            {
+              "kicker": "Reus · 31 dic",
+              "title": "La Grossa deja seis millones junto al Mercat",
+              "text": "El estanco de la plaza de les Oques vendió las 30 participaciones premiadas del 38065, el primer premio: 200.000 euros brutos cada una. El número coincide con la fecha de nacimiento del responsable del local, que no lo compró.",
+              "link": { "url": "https://www.diaridetarragona.com/reus/279322/primer-premi-grossa-toca-reus-38065-numero-guanyador.html", "source": "Diari de Tarragona" },
+              "image": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ajuntament_de_Reus_1.jpg/1280px-Ajuntament_de_Reus_1.jpg",
+                "alt": "Fachada del Ayuntamiento de Reus",
+                "credit": "Wikimedia Commons · Santi Gomà · CC BY-SA 3.0",
+                "caption": "El Ayuntamiento de Reus, en una imagen de archivo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "EE.UU. · Ley firmada el 30 dic",
+        "title": "La base lunar ya tiene respaldo de ley",
+        "dek": "La primera autorización de la NASA desde 2022 fija los primeros elementos de la base antes de acabar 2030 y alarga la Estación Espacial hasta 2032.",
+        "body": [
+          "La norma respalda el regreso de astronautas y una arquitectura lunar ampliable, con socios privados e internacionales. Pide además desarrollar una hora lunar coordinada y mantiene las compras comerciales de transporte a la Luna.",
+          "Autorizar no es pagar: recomienda unos 26.000 millones de dólares, pero la NASA funciona con una prórroga presupuestaria de 24.400 millones que caduca el 19 de marzo. La agencia prevé lanzar a principios de año su primera misión de la base, Moon Base-1."
+        ],
+        "link": { "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/", "source": "SpacePolicyOnline" },
+        "image": {
+          "src": "https://images-assets.nasa.gov/image/KSC-20261223-PH-CSH01-0022/KSC-20261223-PH-CSH01-0022~large.jpg",
+          "alt": "Etapa central naranja y propulsores blancos del cohete SLS vistos desde abajo dentro del edificio de ensamblaje",
+          "credit": "NASA/Cory S. Huston · Dominio público",
+          "caption": "El SLS de Artemis III en el edificio de ensamblaje, antes de salir hacia la plataforma (23 dic 2026)."
+        }
+      },
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "2027: las fechas que tocan a tu TFG",
+          "note": "Calendario previsto · sujeto a cambios",
+          "items": [
+            { "when": "Ene–feb", "title": "COPUOS entre sesiones", "text": "Nuevas reuniones del grupo de trabajo sobre recursos espaciales, sin día confirmado." },
+            { "when": "19 mar", "title": "Presupuesto de la NASA", "text": "Caduca la prórroga: primera prueba de cuánto dinero acompaña a la ley." },
+            { "when": "13–22 abr", "title": "Subcomisión Jurídica, Viena", "text": "El grupo de trabajo aspira a cerrar por consenso los principios sobre recursos.", "highlight": true },
+            { "when": "Mediados", "title": "Artemis III", "text": "Ensayo tripulado de acoplamiento en órbita terrestre, sin alunizaje." },
+            { "when": "2027", "title": "Chang’e-7", "text": "Misión china al polo sur lunar en busca de hielo; sin mes oficial." }
+          ],
+          "footnote": "Fuentes: UNOOSA, SpacePolicyOnline y prensa especializada, consultadas el 1 ene 2027."
+        },
+        {
+          "type": "analysis",
+          "title": "Washington legisla mientras Viena redacta",
+          "columns": [
+            { "label": "Contexto", "text": "La ley recoge la fecha de 2030 que ya fijaba una orden ejecutiva y la hace mandato del Congreso. China mantiene en paralelo su programa lunar y la estación de investigación que promueve con Rusia. En COPUOS, entretanto, el grupo de trabajo intenta pactar principios no vinculantes antes de que acabe su plan de cinco años." },
+            { "label": "Qué implica", "text": "Quien llegue antes con infraestructura dará contenido práctico a conceptos que los tratados dejan abiertos. La ley abre la puerta a socios internacionales: la ESA puede entrar en la base como contribuyente, pero su peso dependerá de qué capacidades aporte que otros no tengan." }
+          ],
+          "key": "Tienes un eje claro para el capítulo normativo: comparar el calendario multilateral (abril de 2027) con el calendario unilateral (base en 2030) y preguntarte cuál está fijando antes las reglas."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "COPUOS · Recursos",
+              "title": "El principio que puede decidirse este año",
+              "text": "El borrador consolidado de septiembre sostiene que extraer recursos respetando el Tratado del Espacio no constituye por sí mismo apropiación nacional. Recuerda a la sección 10 de los Acuerdos Artemis, pero mide la legalidad contra el Tratado. Aún puede cambiar: lo negocian los Estados y se decide por consenso.",
+              "link": { "url": "https://opiniojuris.org/2026/09/25/space-resources-and-the-anatomy-of-consensus-at-copuos/", "source": "Opinio Juris" }
+            },
+            {
+              "kicker": "Europa · Lanzadores",
+              "title": "La opa de ICEYE sobre Avio, otra vez en marcha",
+              "text": "El supervisor bursátil italiano reanudó ayer la revisión de la oferta finlandesa de 2.050 millones de euros por el fabricante del Vega C; el plazo vence el 7 de enero. La acción cerró el 30 de diciembre a 42,32 euros, por encima de los 41 ofrecidos. Roma aún puede condicionar o vetar la operación.",
+              "link": { "url": "https://keeptrack.space/space-brief/space-brief-2027-01-01", "source": "KeepTrack" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "< 70 km²",
+            "text": "El terreno que Rusia ganó en Ucrania en todo 2026, según el análisis de AFP con datos del ISW."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              { "when": "5 ene", "what": "Brasilia · Lula toma posesión de su cuarto mandato" },
+              { "when": "6–7 ene", "what": "Ucrania · Tercera tregua, por la Navidad ortodoxa" },
+              { "when": "7 ene", "what": "Madrid · Feijóo abre la ronda de contactos" },
+              { "when": "12–13 ene", "what": "Congreso · Debate de investidura" }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Lee el borrador consolidado de COPUOS junto a la sección 10 de los Acuerdos Artemis y anota qué cambia cuando la referencia de legalidad es el Tratado de 1967."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "Una base con fecha en la ley necesita comunicaciones, energía, navegación y una hora lunar común. Para una empresa europea, la puerta es ofrecer un componente concreto a socios de la base o vía ESA."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: The Kyiv Independent, LB.ua y Eunews (30 dic–1 ene); The Express Tribune y AP vía WTOP (31 dic); RTÉ, ABC Australia, Al Jazeera, NBC News y CiberCuba (31 dic–1 ene); CNBC (31 dic); Infobae, ElNacional.cat y Diari de Tarragona (31 dic–1 ene); NASA y SpacePolicyOnline (31 dic); UNOOSA, Opinio Juris (25 sep) y KeepTrack (1 ene). El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 01.01.2027."
+}
