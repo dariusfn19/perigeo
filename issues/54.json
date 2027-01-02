@@ -1,0 +1,400 @@
+{
+  "number": 54,
+  "week": 53,
+  "date": "2027-01-02",
+  "dateLabel": "Sábado, 2 de enero de 2027",
+  "edition": "Edición Reus",
+  "readingTime": "20 min",
+  "tagline": "Briefing diario de relaciones internacionales, política y espacio. Lo esencial del día, a la distancia más corta.",
+  "summary": {
+    "kicker": "Editorial",
+    "title": "El día, en tres líneas",
+    "items": [
+      "Estados Unidos e Israel reanudan los grandes bombardeos sobre Irán, que responde contra Israel y varios países del Golfo; la suerte del líder supremo sigue sin confirmarse y la UE pide contención.",
+      "El petróleo amenaza con llegar al surtidor justo cuando España estrena una rebaja fiscal menor para la gasolina, a diez días de la investidura de Feijóo.",
+      "La NASA prepara el llenado de combustible del cohete de Artemis III, en cuya tripulación vuela un astronauta de la ESA, mientras China cierra 2026 con 99 lanzamientos."
+    ]
+  },
+  "sections": [
+    {
+      "id": "geo",
+      "numeral": "I",
+      "name": "Geopolítica y Europa",
+      "lead": {
+        "type": "quote",
+        "kicker": "Irán · EE.UU. e Israel · 1–2 de enero",
+        "title": "Vuelve la guerra abierta con Irán",
+        "dek": "Tras meses de hostilidades de baja intensidad, Washington e Israel lanzan una nueva oleada de misiles, aviación y drones. Teherán contesta en todo el Golfo.",
+        "body": [
+          "Donald Trump anunció el viernes los nuevos ataques, una vuelta a las grandes operaciones que, según fuentes citadas por AP, podría durar varios días. El ejército estadounidense asegura haber lanzado su bomba convencional más potente, la GBU-43, sobre una isla iraní que la Guardia Revolucionaria usaba para amenazar la navegación en Ormuz. El mapa difundido por Trump y la Media Luna Roja iraní coinciden en la escala: objetivos en 27 provincias o más.",
+          "Lo que no se sabe pesa tanto como lo que se sabe. Trump dijo al <em>New York Times</em> que los ataques pudieron matar al líder supremo, Mojtaba Jameneí, y al jefe de la Guardia Revolucionaria, pero lo cifró en «50-50, quizá 70-30». Nada lo confirma. Irán sí ha confirmado la muerte del exnegociador nuclear Ali Bagheri, y medios iraníes dan por muerto a Saeed Yalilí. No hay balance nacional de víctimas: un responsable de Isfahán habla de al menos diez muertos solo allí.",
+          "La respuesta se dirigió contra Israel, Arabia Saudí, Emiratos, Qatar, Kuwait y Jordania. Kuwait notificó tres muertos y Riad dijo haber derribado cinco misiles balísticos. El presidente Masud Pezeshkian prometió una réplica «aplastante»."
+        ],
+        "quote": {
+          "text": "A la diplomacia se le dio una oportunidad, MUCHAS VECES.",
+          "author": "Donald Trump · Presidente de EE.UU., en Truth Social, 1 ene 2027"
+        },
+        "link": {
+          "url": "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+          "source": "CP24 / AP"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg/1280px-Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg",
+          "alt": "Imagen de satélite del estrecho de Ormuz, entre Irán y la península de Musandam",
+          "credit": "MODIS Land Rapid Response Team, NASA GSFC · Dominio público",
+          "caption": "El estrecho de Ormuz visto por satélite (imagen de archivo, diciembre de 2020)."
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "27",
+              "label": "provincias iraníes atacadas, como mínimo"
+            },
+            {
+              "value": "≈ 1/5",
+              "label": "del petróleo y gas licuado mundial pasa normalmente por Ormuz"
+            },
+            {
+              "value": "90,33 $",
+              "label": "el barril de Brent al cierre del 31 de diciembre"
+            },
+            {
+              "value": "+7,1 %",
+              "label": "la subida del Brent en esa sesión"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Ormuz, el Golfo y el Capitolio: tres frentes",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La guerra empezó el 28 de febrero de 2026 y el alto el fuego de abril no se sostuvo. La Casa Blanca justifica ahora la escalada con información recién desclasificada sobre supuestos planes iraníes para asesinar a cargos estadounidenses; la Guardia Revolucionaria lo niega, igual que las acusaciones sobre armas químicas. La Guardia ha prohibido además a los petroleros atracar en las terminales del Golfo desde este sábado y advierte de que las instalaciones que incumplan serán objetivo legítimo."
+            },
+            {
+              "label": "Qué vigilar",
+              "text": "Primero, la prueba de vida o de muerte de Jameneí. Segundo, la apertura de los futuros del petróleo el domingo por la noche. Tercero, el nuevo Congreso, que se constituye este domingo con mayoría demócrata: sus líderes anuncian legislación para poner fin a la guerra la próxima semana. Cuarto, la reunión urgente del Consejo de Seguridad que ha pedido Irán."
+            }
+          ],
+          "key": "Para tu TFG, fíjate en quién ve y quién comunica: las crisis de este tipo se siguen con satélites, y Europa depende en buena parte de capacidades que no controla."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "UE · Reacción",
+              "title": "Bruselas pide «máxima contención» y mira al Golfo",
+              "text": "António Costa y Ursula von der Leyen advierten de consecuencias serias para la energía y el comercio, exigen volver a negociar y recuerdan que Irán «nunca debe poseer un arma nuclear». Expresan además su apoyo a Emiratos y Arabia Saudí. Berlín pide respetar el derecho internacional y Londres dice haber instado a Trump a contenerse; la embajada rusa en Teherán habla de agresión injustificada.",
+              "link": {
+                "url": "https://www.democrata.es/en/international/the-eu-calls-for-restraint-after-attacks-on-iran-and-asks-to-return-to-nuclear-dialogue/",
+                "source": "Demócrata"
+              }
+            },
+            {
+              "kicker": "EE.UU. · Congreso",
+              "title": "Los demócratas preparan la batalla por los poderes de guerra",
+              "text": "Hakeem Jeffries anuncia que la Cámara tramitará una norma vinculante para acabar con la guerra. Los congresistas Ro Khanna y Angela Gonzales-Torres quieren ir más lejos y presentar cargos de <em>impeachment</em> el domingo. Chuck Schumer la califica de «guerra desastrosa». Anunciar no es aprobar: habrá que ver cuántos votos reúnen y qué hace el Senado.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Ucrania · Tregua",
+              "title": "Un Año Nuevo sin misiles, pero no en silencio",
+              "text": "El Estado Mayor ucraniano cuenta 9.775 violaciones rusas en las 48 horas de tregua, con 16 civiles muertos y 44 heridos, aunque sin ataques con misiles ni bombas aéreas. El mando estadounidense en Europa destaca la ausencia de golpes de largo alcance como un hito. La tercera pausa está anunciada del 5 al 7 de enero.",
+              "link": {
+                "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "Polonia · Amenaza híbrida",
+              "title": "Tusk prepara a los polacos para un 2027 «excepcionalmente exigente»",
+              "text": "En su mensaje de Año Nuevo, el primer ministro avisa de que la presión rusa puede intensificarse mucho en forma de desinformación, granjas de troles y ciberataques. Cita el dron que entró en su espacio aéreo el 26 de diciembre y un intento de incendio frustrado en Gdansk. Su conclusión: será un año difícil, pero no un desastre.",
+              "link": {
+                "url": "https://kyivindependent.com/hybrid-warfare-from-russia-may-intensify-significantly-in-2027-donald-tusk-says/",
+                "source": "The Kyiv Independent"
+              }
+            },
+            {
+              "kicker": "Venezuela · Transición",
+              "title": "Machado llama a la calle el 23 de enero",
+              "text": "La líder opositora convoca protestas para exigir una fecha para las elecciones presidenciales. Casi un año después de la captura de Nicolás Maduro por fuerzas estadounidenses, la presidenta interina, Delcy Rodríguez, sigue sin fijar calendario. Machado quedó fuera de la quinta ronda de conversaciones auspiciadas por Washington.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Cuerno de África",
+              "title": "Etiopía y Sudán, cada vez más cerca del choque",
+              "text": "El primer ministro etíope, Abiy Ahmed, acusa a «partes externas» de explotar la guerra sudanesa contra su país, y a Egipto de usar las instituciones regionales en su contra. Jartum sostiene que las milicias RSF atacan desde Etiopía, que lo niega, y militares sudaneses atribuyen a un dron llegado de allí la muerte de un cámara de Al Jazeera en Gedaref.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+                "source": "Al Jazeera"
+              }
+            },
+            {
+              "kicker": "Francia · Temporal",
+              "title": "La tormenta Eric deja 550.000 hogares sin luz",
+              "text": "Inundaciones que las autoridades locales describen como sin precedentes, alertas rojas en Landas y Gironda, trenes muy afectados y al menos tres heridos, dos de ellos graves. El primer ministro, Sébastien Lecornu, pide la máxima prudencia.",
+              "link": {
+                "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
+                "source": "Al Jazeera"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "numeral": "II",
+      "name": "España, Catalunya y Reus",
+      "lead": {
+        "type": "stat",
+        "stat": "10",
+        "statLabel": "días para el debate de investidura del 12 de enero",
+        "title": "Vox da el voto a Feijóo, pero separa la negociación del calendario",
+        "body": [
+          "Santiago Abascal da por hecha la investidura «en cualquier circunstancia», según El Español, aunque sigue sin cerrar si su partido entrará en el Gobierno o apoyará desde fuera; apunta a la semana del 11 de enero. PP, Vox y UPN suman 186 escaños, diez por encima de la mayoría absoluta.",
+          "Feijóo abre el día 7 su ronda con los grupos, salvo EH Bildu. Ni Junts ni ERC se sentarán con él; el PSOE acudirá, representado por Francina Armengol."
+        ],
+        "link": {
+          "url": "https://www.elespanol.com/espana/politica/20270102/vox-desvincula-ronda-consultas-feijoo-calendario-negociacion-apurara-final/1003744513498_0.html",
+          "source": "El Español"
+        },
+        "image": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Congreso_de_los_Diputados_-_Madrid_01.jpg/1280px-Congreso_de_los_Diputados_-_Madrid_01.jpg",
+          "alt": "Fachada del Congreso de los Diputados en Madrid",
+          "credit": "Javier Perez Montes · Wikimedia Commons · CC BY-SA 4.0",
+          "caption": "El Congreso, donde se debatirá la investidura (foto de archivo)."
+        }
+      },
+      "blocks": [
+        {
+          "type": "analysis",
+          "title": "La guerra llega al surtidor",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "La gasolina 95 cuesta de media 1,477 euros el litro y el gasóleo, 1,597. Desde ayer la rebaja fiscal de la gasolina baja de 20 a 15 céntimos —la del gasóleo se mantiene— y la OCU calcula que solo eso puede encarecerla hasta 6,05 céntimos. A ello se suma el petróleo: en la negociación de fin de semana subía casi un 8 %, según Reuters."
+            },
+            {
+              "label": "Qué implica",
+              "text": "La inflación cerró diciembre en el 3,5 % y un choque energético complicaría los primeros meses del nuevo Gobierno, que hereda unas cuentas prorrogadas. Feijóo ha expresado su «profunda preocupación» por los ataques y reclama contención. En las fuentes consultadas no he encontrado aún una posición del Gobierno en funciones sobre esta nueva oleada."
+            }
+          ],
+          "key": "En el Camp de Tarragona, con su polo petroquímico y su puerto, una crisis en Ormuz no es política lejana: sigue el precio del crudo y del transporte la semana que viene."
+        },
+        {
+          "type": "chart",
+          "title": "Carreteras de Tarragona: dos años a la baja",
+          "note": "Muertos en vías interurbanas de la demarcación",
+          "bars": [
+            {
+              "label": "2024",
+              "value": 34,
+              "display": "34"
+            },
+            {
+              "label": "2025",
+              "value": 31,
+              "display": "31"
+            },
+            {
+              "label": "2026",
+              "value": 28,
+              "display": "28",
+              "highlight": true
+            }
+          ],
+          "footnote": "Datos provisionales del Servei Català de Trànsit recogidos por Diari de Tarragona (2 ene 2027). En la AP-7, los accidentes mortales bajan de 11 a 3."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "Camp de Tarragona · Hoy y mañana",
+              "title": "Aviso por viento, con rachas de más de 70 km/h",
+              "text": "Este sábado hay aviso amarillo en el Baix Camp, el Alt Camp, el Baix Penedès y la Conca de Barberà, vigente hasta las 19 horas. Para mañana, domingo, se esperan de nuevo rachas muy fuertes en el Camp y las Terres de l’Ebre hasta media mañana, y lluvia desde última hora de la tarde. Asegura lo que tengas en balcones.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/el-tiempo/279378/domingo-3-enero-rachas-fuertes-viento.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Sucesos · Balance 2026",
+              "title": "28 muertos en las carreteras de la demarcación",
+              "text": "Son tres menos que en 2025. El Tarragonès y el Baix Ebre concentran siete cada uno. En el conjunto de Catalunya hubo 128 víctimas mortales, un 12 % menos, y 53 eran motoristas, el colectivo sobre el que Trànsit pide más concienciación.",
+              "link": {
+                "url": "https://www.diaridetarragona.com/sucesos/279381/tarragona-cierra-2026-28-muertos-carreteras-tres-ano-pasado.html",
+                "source": "Diari de Tarragona"
+              }
+            },
+            {
+              "kicker": "Congreso",
+              "title": "Diez grupos y una pelea por los recursos",
+              "text": "La nueva Cámara tendrá un grupo más que la anterior. El plazo de registro acaba el lunes 4 y la Mesa debe validarlos antes del 7. PP y Vox plantean recortar a unos 15.000 euros la asignación fija mensual de cada grupo, hoy de 30.346, algo que rechazan los pequeños.",
+              "link": {
+                "url": "https://www.infobae.com/espana/2027/01/01/el-congreso-se-prepara-para-la-investidura-de-feijoo-vox-pugna-por-desplazar-al-pnv-de-su-sitio-historico-en-el-hemiciclo-mientras-se-decide-el-reparto-de-recursos/",
+                "source": "Infobae"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "numeral": "III",
+      "name": "Espacio y cislunar",
+      "lead": {
+        "type": "split",
+        "kicker": "NASA · ESA · Artemis III",
+        "title": "La primera gran prueba del año, sin encender el motor",
+        "dek": "El SLS ya está en la plataforma 39B. No antes del 6 de enero, la NASA intentará llenar sus tanques con hidrógeno y oxígeno líquidos.",
+        "body": [
+          "Lo que llegó a la rampa el 28 de diciembre es una configuración corta: etapa central y dos propulsores, sin etapa superior ni nave Orión. El ensayo debe comprobar las nuevas conexiones de desenganche rápido, por donde entra el combustible. La cuenta atrás bajará hasta 30 segundos antes del final, se detendrá y volverá a T-10 minutos para probar más cosas.",
+          "La tripulación de Artemis III la forman Randy Bresnik, Andre Douglas, Frank Rubio y Luca Parmitano, de la ESA. En una misión de unos 14 días en órbita terrestre ensayarán el encuentro y acoplamiento con versiones de prueba de los aterrizadores de Blue Origin y SpaceX."
+        ],
+        "link": {
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+          "source": "NASA"
+        },
+        "image": {
+          "src": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0009/NHQ20261228_admin_0009~large.jpg",
+          "alt": "Dos personas conversan en el edificio de ensamblaje frente a la etapa central naranja del cohete SLS",
+          "credit": "NASA · Dominio público",
+          "caption": "La etapa central del SLS de Artemis III, el día de su salida hacia la plataforma (28 dic 2026)."
+        }
+      },
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "99",
+              "label": "lanzamientos de China en 2026, récord nacional"
+            },
+            {
+              "value": "≈ 2/3",
+              "label": "de ellos, comerciales"
+            },
+            {
+              "value": "> 100",
+              "label": "los que prevé para 2027"
+            },
+            {
+              "value": "8",
+              "label": "misiones del programa tripulado y lunar en 2027"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "title": "Un asiento europeo en una nave ajena",
+          "columns": [
+            {
+              "label": "Contexto",
+              "text": "Europa participa en Artemis III con un astronauta y, en el programa, con el módulo de servicio de Orión. China, por su parte, encadena récords y pone en su calendario de 2027 tanto Chang’e-7 como ensayos de la nave Mengzhou, el cohete Larga Marcha 10 y el módulo lunar Lanyue."
+            },
+            {
+              "label": "Qué implica",
+              "text": "Los dos bloques llegan a 2027 con pruebas concretas en el calendario. Europa está dentro de uno de ellos, lo que le da acceso e influencia, pero no el control del cohete, del aterrizador ni de las fechas. Es la diferencia entre participación y autonomía."
+            }
+          ],
+          "key": "Úsalo en tu TFG como caso: Europa tiene tripulante y aporta una pieza crítica al programa. Pregúntate qué margen de decisión compra esa contribución."
+        },
+        {
+          "type": "briefs",
+          "items": [
+            {
+              "kicker": "China · Calendario 2027",
+              "title": "Chang’e-7 reaparece en la lista oficial",
+              "text": "La agencia tripulada china enumera ocho misiones para 2027: dos vuelos tripulados a la estación, el carguero Tianzhou-11, Chang’e-7 y cuatro vuelos de prueba. La sonda, aplazada en 2026, sigue aquí sin fecha concreta. La administración espacial quiere además acelerar la reutilización de lanzadores y desarrollar cohetes pesados.",
+              "link": {
+                "url": "https://en.kabar.kg/news/chinas-space-launches-hit-record-99-in-2026/",
+                "source": "Kabar / Xinhua"
+              }
+            },
+            {
+              "kicker": "Acceso al espacio",
+              "title": "Un cubesat checo cambia Falcon 9 por Vega C",
+              "text": "El satélite BRNOsat, del observatorio de Brno, iba a viajar en un vuelo compartido de SpaceX y ahora lo hará en Vega C, a finales de 2027 o principios de 2028. Según un documento municipal, SpaceX ha limitado las nuevas reservas de cubesats a órbita baja. «Conseguir plaza en un cohete es casi un pequeño milagro», resume el director del observatorio.",
+              "link": {
+                "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+                "source": "European Spaceflight"
+              }
+            },
+            {
+              "kicker": "Polonia · Suborbital",
+              "title": "SpaceForest se ofrece a pagar su propia base",
+              "text": "La empresa propone financiar un centro permanente de vuelos suborbitales en Ustka, en la costa báltica: una hectárea, una pequeña rampa y una nave de montaje de 300 metros cuadrados. No da coste ni plazos, y Defensa había señalado trabas administrativas, de financiación y de seguridad.",
+              "link": {
+                "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+                "source": "European Spaceflight"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "numeral": "IV",
+      "name": "Agenda y lecturas",
+      "blocks": [
+        {
+          "type": "agenda",
+          "fact": {
+            "label": "Dato del día",
+            "value": "48 %",
+            "text": "Lo que se encareció el barril de Brent a lo largo de 2026, antes de la nueva oleada de ataques sobre Irán."
+          },
+          "radar": {
+            "label": "En el radar",
+            "items": [
+              {
+                "when": "3 ene",
+                "what": "EE.UU. · Se constituye el nuevo Congreso"
+              },
+              {
+                "when": "6 ene",
+                "what": "NASA · Llenado de combustible de Artemis III, como pronto"
+              },
+              {
+                "when": "23 ene",
+                "what": "Venezuela · Protestas convocadas por Machado"
+              },
+              {
+                "when": "26–27 ene",
+                "what": "19.ª Conferencia Europea del Espacio"
+              }
+            ]
+          },
+          "notes": [
+            {
+              "label": "Para el TFG",
+              "paragraphs": [
+                "Abre una ficha para la Conferencia Europea del Espacio del 26 y 27 de enero y anota qué se dice sobre IRIS², lanzadores y vuelo tripulado. Es un buen termómetro de cómo define hoy Europa su autonomía."
+              ]
+            },
+            {
+              "label": "Ángulo de negocio",
+              "paragraphs": [
+                "El caso checo señala un hueco: intermediar plazas y planes alternativos de lanzamiento para cubesats de universidades y centros que dependen de un solo vuelo compartido. Primer paso: preguntar a tres integradores europeos qué ofrecen cuando una reserva se cae."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "Fuentes: CP24 / AP, Al Jazeera, The Kyiv Independent, Demócrata, France 24 (1–2 ene); El Español, Infobae España, Diari de Tarragona (1–2 ene); NASA (30 dic), Kabar / Xinhua (30 dic), European Spaceflight (31 dic y 2 ene), SpaceNews (calendario). El análisis y las notas «Clave para ti» son interpretación editorial. Redactado el 02.01.2027."
+}

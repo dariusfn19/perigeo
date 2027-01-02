@@ -370,6 +370,13 @@
       "week": 53,
       "date": "2027-01-01",
       "dateLabel": "Viernes, 1 ene 2027"
+    },
+    {
+      "number": 54,
+      "file": "54.json",
+      "week": 53,
+      "date": "2027-01-02",
+      "dateLabel": "Sábado, 2 ene 2027"
     }
   ]
 }
